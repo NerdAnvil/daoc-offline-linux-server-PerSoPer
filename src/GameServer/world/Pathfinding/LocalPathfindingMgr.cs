@@ -13,6 +13,13 @@ namespace DOL.GS
 {
     public sealed partial class LocalPathfindingMgr : PathfindingMgrBase
     {
+        // Counters for the SERVER_MEMORY line: every worker thread makes one native query per zone it paths in.
+        private static long _navQueriesMade;
+        private static long _navQueriesFreed;
+        public static long NavQueriesMade => Interlocked.Read(ref _navQueriesMade);
+        public static long NavQueriesFreed => Interlocked.Read(ref _navQueriesFreed);
+        public static int LoadedNavMeshes => _navmeshPtrs.Count;
+
         private class NavMeshQuery : IDisposable
         {
             private IntPtr _query;
@@ -21,12 +28,18 @@ namespace DOL.GS
             {
                 if (!CreateNavMeshQuery(navMesh, ref _query))
                     throw new Exception($"Can't create {nameof(NavMeshQuery)}");
+
+                Interlocked.Increment(ref _navQueriesMade);
             }
 
             public void Dispose()
             {
                 if (_query != IntPtr.Zero)
+                {
                     FreeNavMeshQuery(_query);
+                    _query = IntPtr.Zero;
+                    Interlocked.Increment(ref _navQueriesFreed);
+                }
             }
 
             public static implicit operator IntPtr(NavMeshQuery query)

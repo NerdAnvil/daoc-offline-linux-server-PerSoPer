@@ -101,6 +101,9 @@ namespace DOL.GS
             _lastReportTicks = Stopwatch.GetTimestamp();
             RegisterCache("zoneRoutes", () => AutonomousZoneRoads.RememberedRoutes);
             RegisterCache("zoneSteps", () => AutonomousZoneItinerary.RememberedSteps);
+            RegisterCache("navQueriesMade", () => LocalPathfindingMgr.NavQueriesMade);
+            RegisterCache("navQueriesFreed", () => LocalPathfindingMgr.NavQueriesFreed);
+            RegisterCache("navMeshes", () => LocalPathfindingMgr.LoadedNavMeshes);
             RegisterCache("npcObjects", () => CountNpcs(_ => true));
             RegisterCache("npcDetached", () => CountNpcs(npc => npc.ObjectState != GameObject.eObjectState.Active));
             RegisterCache("botDetached", () => CountNpcs(npc => npc is GameBot && npc.ObjectState != GameObject.eObjectState.Active));
