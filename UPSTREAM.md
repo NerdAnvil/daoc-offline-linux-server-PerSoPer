@@ -84,6 +84,20 @@ tools, build scripts, docs) are not listed.
    - Files: `ECS-Components/EffectListComponent.cs`, a new test.
    - Commit: the 2026-11-01 effect leak fix. Made by: PerSoPer fork. Seen in: v0.37c.
    - Status: open upstream.
+8. **`&tc` is registered twice, so one alias throws at every start.** `/transfercorpse` listed
+   `&tc` as an alias, and the Realm Exchange teleport (`/tc`) uses it as its own command name.
+   `ScriptMgr.LoadCommands` threw "An item with the same key has already been added" on the alias.
+   The alias is removed; `/transfercorpse` still works.
+   - Files: `scripts/commands/TransferCorpse.cs`.
+   - Commit: the 2026-11-26 bug-fix branch. Made by: PerSoPer fork. Seen in: v0.37c.
+   - Status: open upstream (only matters where `/tc` is also used).
+9. **Group support bots crash the NPC service when they leave a group mid-tick.** The resurrect
+   and heal code read the bot's group, then read it again; if the bot had left in between, the
+   shared-support scope was null and a dictionary lookup threw "Value cannot be null (key)".
+   Each throw cost that tick for every NPC.
+   - Files: `bots/BotGroupSupport.cs`, `bots/BotBrain.cs`.
+   - Commit: the 2026-11-26 bug-fix branch. Made by: PerSoPer fork. Seen in: v0.37c.
+   - Status: open upstream.
 
 ## World data and navmeshes (from the v0.37 release)
 
