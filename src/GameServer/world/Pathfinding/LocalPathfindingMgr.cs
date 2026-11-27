@@ -34,10 +34,12 @@ namespace DOL.GS
 
             public void Dispose()
             {
-                if (_query != IntPtr.Zero)
+                // Exchange, so a thread and the finalizer can never both free the same query.
+                IntPtr query = Interlocked.Exchange(ref _query, IntPtr.Zero);
+
+                if (query != IntPtr.Zero)
                 {
-                    FreeNavMeshQuery(_query);
-                    _query = IntPtr.Zero;
+                    FreeNavMeshQuery(query);
                     Interlocked.Increment(ref _navQueriesFreed);
                 }
             }
@@ -58,7 +60,24 @@ namespace DOL.GS
         private static readonly Dictionary<GameDoorBase, ulong[]> _doorPolyRefs = new();
         private static readonly Lock _doorPolyRefsLock = new();
 
-        private static ThreadLocal<Dictionary<ushort, NavMeshQuery>> _navmeshQueries = new(() => []);
+        // One thread's queries. A ThreadLocal never disposes the values of a thread that has ended, and the
+        // native query has no finalizer of its own, so without this its memory leaked (about 0.8 MB each).
+        private sealed class ThreadQueries
+        {
+            public readonly Dictionary<ushort, NavMeshQuery> ByZone = new();
+
+            ~ThreadQueries()
+            {
+                // An exception escaping a finalizer ends the process, so swallow anything here.
+                foreach (NavMeshQuery query in ByZone.Values)
+                {
+                    try { query.Dispose(); }
+                    catch { }
+                }
+            }
+        }
+
+        private static ThreadLocal<ThreadQueries> _navmeshQueries = new(() => new());
 
         private static readonly float[] _defaultHalfExtents = GetRecastFloats(new(32f, 32f, 64f)); // 1f, 2f, 1f in recast space.
         private static readonly EDtPolyFlags[] _doorMask = [EDtPolyFlags.Door, 0];
@@ -333,10 +352,12 @@ namespace DOL.GS
                 return false;
             }
 
-            if (!_navmeshQueries.Value.TryGetValue(zone.ID, out query))
+            Dictionary<ushort, NavMeshQuery> queries = _navmeshQueries.Value.ByZone;
+
+            if (!queries.TryGetValue(zone.ID, out query))
             {
                 query = new(ptr);
-                _navmeshQueries.Value.Add(zone.ID, query);
+                queries.Add(zone.ID, query);
             }
 
             return true;
