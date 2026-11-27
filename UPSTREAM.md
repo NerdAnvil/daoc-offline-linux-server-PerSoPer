@@ -98,6 +98,23 @@ tools, build scripts, docs) are not listed.
    - Files: `bots/BotGroupSupport.cs`, `bots/BotBrain.cs`.
    - Commit: the 2026-11-26 bug-fix branch. Made by: PerSoPer fork. Seen in: v0.37c.
    - Status: open upstream.
+10. **Native memory leak: pathfinding queries of ended threads are never freed.** Each worker thread
+   keeps one native Detour query per zone (about 0.8 MB each) in a `ThreadLocal<Dictionary<ushort,
+   NavMeshQuery>>`. `ThreadLocal` does not dispose the values of a thread that has ended and
+   `NavMeshQuery` has no finalizer, so every short-lived thread that paths leaks its queries. Seen as
+   a working set climbing about 280 MB/h with a flat GC heap (queries created 505 to 2324 in 5 h,
+   none freed). After the fix the same server grew about 33 MB/h.
+   - Fix: keep each thread's queries in a small holder class whose finalizer disposes them, and make
+     `NavMeshQuery.Dispose` an atomic swap (`Interlocked.Exchange` on the pointer) so a thread and the
+     finalizer can't both free one. Counters `navQueriesMade`, `navQueriesFreed` and `navMeshes` in the
+     `SERVER_MEMORY` log line show whether it still leaks (freed should keep rising).
+   - Files: `world/Pathfinding/LocalPathfindingMgr.cs`, `Managers/GameLoop/ServerMemoryDiagnostics.cs`
+     (counters only).
+   - Commits: `d4af63c` and `e25d8fd` (2026-11-26/27). Made by: PerSoPer fork. Seen in: v0.37c.
+   - Status: open upstream.
+   - Not fixed: `UnloadNavMesh` frees a zone's mesh but not the cached queries for it, so a query kept
+     by a long-lived thread would point at a freed mesh after a reload. Only the unit tests call
+     `UnloadNavMesh`; the server never does.
 
 8. **Bots stay tied to a group whose player logged out.** When the last real player left a group
    with two or more bots, the group lived on with only bots, each still following the player who
