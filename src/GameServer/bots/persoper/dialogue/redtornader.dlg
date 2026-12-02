@@ -17,69 +17,397 @@ I did 1,247 points of damage on that last mob. That's 7% more than anyone else h
 Respec points in my head. Just for fun. Fully optimised, of course.
 Paper armour, as calculated. It's meant to break.
 
+For a second I thought someone had come back to say I did well. They'd left a glove. I kept it safe for exactly nine minutes.
+Strange how quiet it gets after a good fight. I counted four people who saw that last cast. I only needed one to say something. [if recent kill]
+I put a little star by my best round. In the margin I wrote who was there. Three names seemed like enough at the time.
+Come morning I'll tell the story again and give everyone a chance to get the reaction right. I've trimmed it by 22%. [if time_of_day night]
+I tried saying well done to myself. Took two tries to make it sound like I meant it, and I knew what I'd done.
+I've polished the nick right out of this horn. Pity. It was the only bit I could point to when I got to the good part.
+That little claw goes on the top shelf. It's from the first kill anyone cheered for. I'm fairly sure they were cheering for me.
+I turn the dented side out when I dust the shelf. Everyone who knew how it got that way has heard the story enough.
+This tooth gets the good cloth. I used the good cloth on my armour once and it came away with more armour than dirt.
+I hung the trophy low enough for visitors to lift. So far all I've had to do is dust the handle.
+Luck won by one cast. I'll drill the first two till I can get them off while I'm still annoyed about it.
+Funny how luck never asks for a rematch. I'll do ten practice pulls before breakfast and ask on its behalf. [if time_of_day night]
+The figures said I had room to spare. Luck used the room. I'm drilling that turn until there's barely space for my own boots.
+Nobody saw me dodge that branch. The branch has declined to comment. [if not in_combat]
+I practised sidesteps behind a wall. The wall won on contact.
+Waited till the camp emptied to drill my footwork. I tripped over my own marker.
+My private dodge drill went 18% faster once I started falling.
+I watched that healer catch a falling health bar without looking up. Kept my mouth shut for once.
+Between pulls, I count who goes straight back to work. That healer hasn't sat down yet. [if not in_combat]
+I've seen that healer wait till the last safe breath. I would've wasted the cast.
+Six scratches on the buckle. I can polish out five and point to the good one.
+I found fourteen nicks under the mud. The mud had been doing a lovely job.
+Three scrapes across the cuff. I remember earning one of those on a door latch.
+I'd settle for one well done. Two would skew the average. [if not in_combat]
+Nobody has to clap. I did leave a three-second gap after the last cast. [if not in_combat]
+I polished the back of this trophy today. That's the side only I ever see. [if not in_combat]
+I asked this claw whether the fight looked good from its end. It had no notes.
+Luck keeps winning the first cast. I'll drill the opener until it has to win the second too. [if not in_combat]
+I lost to a lucky hit again. Tomorrow I start practice 23 minutes before luck gets up.
+One lucky streak beat a week's arithmetic. Fine. I'll spend next week practising on a moving target.
+I reckon she'd pick a shield for the hall. Mine still has the price on it. [if not in_combat]
+A dented helm would make a fine planter. I'd have to tell visitors how the dent got there.
+Something for above the door, maybe a claw. I'd measure the door before I picked the fight. [if not in_combat]
+She'd put a horn by the hearth. I'd angle it so the curve pointed at my chair.
+That heal landed between two blows. I counted the gap twice and kept my mouth shut. [if not in_combat]
+I've polished around thirteen scratches. Number nine stays. It makes the other twelve look survivable. [if not in_combat]
+
 ~ reply greeting
 {0}! Perfect timing. I was just about to tell someone my numbers.
 Hello, {0}. Fully optimised and ready. You?
 Hello, {0}. How's your damage today? I hope it's less than mine.
 
+Hello, {0}. My best hit is 1,386. I left room on the plaque for another digit.
+Good to see you. I hit 972 on one cast. The witness blinked, so I wrote it down.
+Welcome, {0}. My best pull was 4,208 damage, including the bit I cast while backing away.
+Ah, {0}, hello. My record's 763 before the target even turns. The turning still worries me.
+Come in. My best fight came to 6,041 damage. That's the short version, if you're in a hurry.
+Morning, {0}. I'm six practice casts in and the dew still hasn't lifted. Lazy stuff. [if time_of_day morning]
+You're up early. I've counted eleven ways to open a fight and crossed out ten. [if time_of_day morning]
+Good morning. I've tallied seventeen cracks in my armour. Funny how they all face forward. [if time_of_day morning]
+Rise and shine, {0}. I'm on lap four. I call it range practice when I pass anyone. [if time_of_day morning]
+Up with the sun, are you? I've counted eight empty hooks. Ambitious morning. [if time_of_day morning]
+Hello, {0}. I'm at 93% readiness. The other seven is me hoping you'd turn up.
+Good to see you. Three clean pulls today. I'm still a bit sore nobody saw the last one.
+Ah, {0}. I'm on eleven straight hits. I'm rather pleased you asked.
+Fancy seeing you. I'm two casts behind my usual pace. A little rattled, honestly.
+Welcome back. I've had zero close calls today. I'm starting to feel a bit restless.
+Evening, {0}. Seen the damage board? I asked them to leave the good lamp on. [if time_of_day evening]
+Have you passed the damage board tonight, {0}? I'm curious how far away you can read my lead. [if time_of_day evening]
+Before it gets dark, {0}, have you checked the damage board? I left a little room for second place. [if time_of_day evening]
+Good evening, {0}. Did you see the damage board before someone rubbed out my underline? [if time_of_day evening]
+Welcome back, {0}. It's been 437 minutes. I stopped looking at the path after 400.
+There you are. 612 minutes, {0}. Your spot's free because I told everyone it was taken.
+I had 289 minutes to think of a welcome, {0}. Hello seems to be winning.
+Been 903 minutes, {0}. I put our rematch down as postponed in ink.
+Hold still, {0}. I need to cross 1,046 minutes off a perfectly normal tally.
+
 ~ reply grouping
 Group, {0}? Yes. Stand behind me. Not too close, I'm fragile.
 I'll join, {0}. You'll want to watch the damage meter. It's mostly me.
 
+Count me in, {0}. I want the damage totals before anyone starts calling it a group effort.
+I'll join. Give me a clear shot and keep the way back even clearer.
+Save me a spot, {0}. If the meter rounds down, I'm bringing my own tally.
+You've got me. First pull is a timing run, so please die somewhere convenient.
+Make room on the flank, {0}. I need an angle the healer can see.
+I count four casts to kill it and three before I fold. Who's buying me the fourth?
+Zero heals. Right. How much damage can the rest of you do while I'm running away?
+Put me down for one pull, {0}. That's also my estimate of how long I'll last.
+Give me a six second head start and I can make the lack of a healer look deliberate.
+The sum works if I take one hit. Could somebody tell the monsters that?
+Six already? Good. I want a pull big enough to make second place respectable. [if group_size = 6]
+Deal me in, {0}. If we're pulling that many, I want the standings read aloud.
+I'll take the far side of the pack. I'd hate to win with the easy half.
+Draw up the rankings now, {0}. Leave the names blank below mine.
+That's all the notice I get, {0}? Fine. I've been at the meeting spot for three minutes.
+You left me eighteen seconds to decide. I used six and beat you to the door.
+Next time warn me sooner. I've had to spend my early arrival pretending I meant to browse.
+Six of us? Pull enough to keep five people busy while I take first.
+That's short notice, {0}. I've been at the muster point long enough to pick my spot.
+You could've given me a minute, {0}. I got here with half of it left.
+
 ~ reply compliment
 Well done? Me? ...I mean, yes. As calculated. Thank you, {0}.
+
+Of course I hit hard, {0}. That last one was 9% over my boast.
+Exactly. I had 742 written down before the pull. I owe myself an apology.
+I know. I added 14 damage and now I have to reschedule the victory speech.
+Good ear, {0}. That extra 31 made a different sound when it landed.
+Yes, and there's another 2% in there if I stop turning round to see who noticed.
+...I felt that last heal, {0}. Best fight I've had. I could finish a cast without flinching.
+Give me a second. I think that was my best fight, and I couldn't tell you my damage.
+I had my exit picked out. Then the heal landed and I just stood there. Best fight yet.
+That heal... I've never had a better fight. Can you tell the healer? I'd make it sound like arithmetic.
+See that cracked shield? Mine was the last hit. The hook did a surprising amount of damage afterward.
+My favourite is that buckle, {0}. I had to hang it at eye level or nobody noticed.
+Look at the scorch mark on that helm. That's my signature. The plaque seemed excessive.
+Mind that claw. I polished it for display and now it's sharp enough to collect me.
+This dented cup took nine pulls. I set it straight every morning and it leans by dinner.
+Oh. I think that was my best fight, {0}. I only checked my health twice.
 
 ~ reply thank
 You're welcome, {0}. It was nothing, really. Just 24% of my spec, though.
 
+Think nothing of it, {0}. On second thought, call it 9% of my reserves.
+Barely lifted a finger. That finger did 36% of the work, mind.
+Oh, it was nothing. Put 28% under my name if anyone's keeping score.
+Save your thanks, {0}. It cost me nothing. Well, 61% of my composure.
+The trophy's thanks enough, {0}. Want to see where I had to fold it to get it home?
+Keeping this is payment enough. Shall I show you the dent I made or the one I'm taking credit for?
+This trophy will do nicely, {0}. Want a look at the underside? That's where my signature fits.
+Call the trophy my thanks. Which side do you want to see? I've worked out which one looks bigger.
+You're welcome, {0}. I priced it at 38 silver and figured you'd get more out of it. [if recent loot]
+As calculated. That loot was worth 71 copper to me and one empty slot besides.
+I reckoned 24 silver, {0}. Keeping it would've cost me a whole walk to market.
+Glad you took it, {0}. I make that 46 copper per grin, assuming you only grin once. [if recent loot]
+Hardly worth counting, {0}. I counted anyway. Call it 19% of the fight.
+As calculated. The loot was worth 46 silver, {0}. I rounded the generosity up.
+
 ~ reply trading
 Looking to trade, {0}? I only take items that add to my damage. Let's see what you've got.
+
+Put your offer beside mine, {0}. I want to see both numbers on the same target.
+I'd like a cast with each piece of gear. Then you can tell me how rare yours is.
+Show me what it does on a bad hit. I can produce a flattering one myself.
+Before we shake, how much damage do I gain per cast? I can polish what I've got.
+Eighty silver, {0}. That's 10% off if you carry it out without asking where I got it.
+I want forty coppers plus 6% for having to find a new favourite.
+For you, twenty-four silver. I've taken 8% off because you asked before touching it.
+I'd rather keep mine, {0}. I checked the stats twice and it still feels like an ambush.
+Hold the swap. I read the figures once for damage and again for whatever they're hiding.
+Read me those stats once more. The first time I was busy mourning a perfectly good buckle.
+Rare, you say? Lay it out, {0}. I can look unimpressed from much closer.
+What are the stats, {0}? I only asked before you finished because I value your time.
+I suppose I could make room. I've already cleared the slot as a precaution.
+How rare are we talking? I've put the coin away, {0}. It's still in my hand.
+Twelve silver, {0}. That includes 8% for having to admit I'd sell it.
+Hand it over, {0}. I'll check the stats twice. The first pass is usually wishful thinking.
+Rare, you say? I can spare a glance, {0}. Hold it where the light catches.
 
 ~ reply rvr
 Enemy players? The best trophies, indeed, {0}. Let's see if they can withstand my spec.
 
+Put two captains on my tally before we leave. I'll carry the blank page with confidence.
+I want the three biggest names out there, {0}. I've already practised sounding surprised.
+Four top kills is my frontier estimate. I've left the line for my own deaths very wide.
+Give me the highest bounty first. I've pencilled in a second in case the first feels lonely.
+Before we take it, {0}, I want the wall height. I'm willing to measure from back here.
+I'll count the stone courses. At last, a target that stands still for the measurements.
+Can you pace the wall, {0}? I'll check your count from a distance I consider scientific.
+Look at all those trophies coming to me! {0}, please tell me the healer came too.
+I make that five for the wall. Where's the person who keeps me off theirs?
+Save me the biggest one! Which way do I turn if I need the healer in a hurry?
+Famous for what, {0}? Give me their damage and I'll see if I've heard of it.
+Get me their best total, {0}. I'd like to know what the crowd is rounding up from.
+Did anyone count their casts, {0}? A big number gets less impressive if you stand there all afternoon.
+I'll learn the name when I see the damage. How much did they do on a bad fight?
+How close is that keep, {0}? I want to measure the walls before anyone shortens them.
+Incoming trophies! Where's the healer, {0}? I'd like to be there for the unveiling.
+Famous on how much damage, {0}? Give me their best fight. Spare me the ballad.
+
 ~ reply banter
 More damage? {0}, show me the numbers. I did 4% better last time I checked.
+
+Paper? Good eye, {0}. I spent the whole armour budget on what hits back.
+First down means first to see the damage from a safe distance. Best view I never paid for. [if not in_combat]
+I'd wear thicker armour, but then you'd have to find something else to admire about me.
+They went straight for me, {0}. I count that as a unanimous vote on who mattered.
+One lucky hit can look enormous if you stop counting right there. Hand me the whole tally.
+I have six columns, {0}. The seventh is for people who think six is excessive.
+That sheet saved me eleven casts last fight. I spent two of them getting your attention.
+Keep laughing. I've timed it, and I can explain my spec in nine seconds less than it takes you to get away. [if not in_combat]
+There's a 2% margin for error, {0}. I left it there so you'd have somewhere to stand.
+From back here I can see the whole fight, {0}. Mostly I can see where you should have stood.
+The back is wherever I stop walking. I stop at the first spot where my nuke reaches and their teeth don't.
+Go on, take the front. If I have to move to keep you in view, I'll add the walk to your share of the damage. [if in_combat]
+I like a clear line to the target. If you turn sideways, {0}, I can admire your armour and do my job.
+I stand forty-three paces back, {0}. Forty-two is where my confidence ends.
+Mark that spot. I tried forty-six paces and my nuke hit fresh air.
+Standing still took practice. I used to stop exactly one boot inside claw range.
+At thirty-eight paces I can cast and hear the healer sigh. That's my mark.
+Give me three casts and I'll beat that. Give the healer credit for all three.
+I could beat those numbers, {0}. I'd prefer they kept making mine possible.
+Against the healer? I'd win by nineteen. I'll concede if it earns me another heal.
+I fear no chicken, {0}. Eleven paces is simply good manners around a beak.
+Four feathers fell off that chicken. I counted from a perfectly dignified distance.
+Give me two witnesses and I'll walk right past that chicken. One on either side.
+That cracked horn took seventeen casts. I keep the crack facing out.
+See that buckle, {0}? I earned it before I owned a belt worth buckling.
+The claw holds the shelf level. Show me another trophy that pulls its weight.
+Leave the bent shield where it is. That's the one dent I actually meant to make.
+Laugh at the sleeves, {0}. They're cut wide enough for a clean cast and a hurried exit.
+I paid for freedom of movement, {0}. The little flapping noise came free.
+It's light enough to forget I'm wearing it. Enemies tend to remind me.
+Go on, judge the fit. I had it tailored for the standing portion of the fight.
+Three deaths today. Efficient, considering I found the bad pull on the first try every time.
+Five, {0}. I've got the recovery route down to a walk. That's efficiency.
+Seven, {0}. I saved time by leaving the cause blank after the fourth.
+Paper, yes. If they're taking me out first, someone's been reading my damage totals.
+Show me the tally, {0}. I want to see where guessing goes on the sheet.
+Which hit put them ahead? I'll need a witness who can count past ten.
+Leave the lucky hit in the total, {0}. I want to see how much work it did.
+Whose handwriting is that? I want the original before I start disputing the arithmetic.
+That spreadsheet has caught 17 mistakes, {0}. I just added yours.
+I stand one step inside my range, {0}. The front is where people pay for the extra step.
+Put our damage side by side, {0}. Actually, count every cast I got because the healer was there.
+Scared of chickens? I give them eleven paces because I respect anything with that much confidence.
+Seven deaths today, {0}. Efficient. I got the last three done before lunch. [if deaths_today = 7]
 
 ~ reply abuse
 Rude, {0}. Low damage, though. I checked.
 Rude, {0}. My damage is the only opinion that matters.
 
+Presentation is a skill, {0}. I have timed applause from three separate fights.
+Check the practice sheet. I've shaved half a second off looking like I meant it.
+My best flourish has a footnote. That's where I admit I missed the first time.
+Show-off will do for the title. The subtitle is Twelve Demonstrations with Witnesses.
+Useless? I did 2,846 damage, {0}. The last six were for emphasis.
+Read the tally back to me. I did 917, and I want to hear the seventeen.
+I did 3,208 damage from the doorway. Imagine the work I'd do if you let me in.
+Put 1,653 beside my name, {0}. There's room for your review in the margin.
+My share was 4,071. Shall I mark which hits you'd have preferred to do without?
+Fine. I had 27 words left. You can have those back.
+Say no more, {0}. I allowed 4 seconds for questions anyway.
+Right. I'll record that as 11% audience engagement.
+I can stop. I've got 18 other things to say and nowhere urgent to say them.
+Understood, {0}. I'll give the wall the remaining 32 damage figures. It usually waits.
+I hold range on purpose, {0}. I can also tell the healer when a death was mine to own.
+Try keeping thirty-four paces on a moving target. Then try admitting out loud when you got greedy.
+I can keep a clean casting distance and ask for a rescue in the same breath. Try the second one.
+Oh. I thought you liked the running count, {0}. I can cut it by 37%.
+Fair enough, {0}. Give me 12 seconds and I'll find a stat I still lead.
+That one got through. I'd estimate 9 points, {0}, if we're keeping score.
+Annoying is a wide category, {0}. I'd put myself near the top, by 4 points.
+I have a time sheet for showing off, {0}. My best flourish costs less than a breath.
+Holding maximum range takes practice, {0}. So does wearing this little armour where people can see me.
+I can judge range by eye, {0}. I also let people read my damage tally unsupervised.
+You could've said a little annoying, {0}. I can work with 6%. [if mood cool]
+
 ~ reply help
 Help, {0}? I do 30% more damage than anyone here. That's help.
 Sure thing, {0}. I'll help, but I need to stay at the back and deal the damage.
 
+I'll take the ridge, {0}. You take the hits. If it starts uphill, I take a different ridge.
+Deal. Hold it in the doorway and let it hit you. I'll cast through whatever gap you leave.
+I can do it from across the stream. You take the blows and I'll try to look reachable.
+Count me in. Pin it against the wall and take the hits. I want the open side for retreating.
+I open in two breaths and finish in five casts. Loud openings are a feature. Saves introductions.
+My nuke reaches the far target and my rotation saves 13% effort. Thin sleeves are a ventilation feature.
+Give me four targets and I'll rank them in seconds. The unsolicited lecture is a feature.
+I've got nine clean finishes and one wasted cast all week. Forgetting to duck is a focus feature.
+I can keep pace for 32 casts and spot a bad spec in one glance. Sulking's a recovery feature.
+Sixty-eight. Sixty-nine. Right, {0}, I'm coming. I'd have heard about that missing cast all day.
+Let me count this last one, {0}. Then I'll come over and make your problem shorter. [if in_combat]
+I'm on nineteen, {0}. Twenty makes the tally neat enough to leave. Coming.
+Give me one breath. That's fifty-three, {0}, and now I can hear what you need.
+I'll take the long angle, {0}. You take the hits. That's how I stay useful past the opening cast.
+Thirty-eight, thirty-nine, forty. Coming, {0}. If I start counting again, interrupt me at forty.
+
 ~ reply joke
 That joke had a 12% crit chance, {0}. It didn't crit.
+
+Ha! Eight out of ten, {0}. You made me lose count, which costs you a point.
+You got a laugh out of me. Six out of ten. The pause did most of the damage.
+Heh. That's nine out of ten, and I'm docking the last point for making it look easy.
+I'll admit I laughed. Seven and a half out of ten. The half is for keeping a straight face.
+That's a proper laugh from me, {0}. Ten out of ten. I'd have opened with the ending and ruined it.
+Ha, naturally. Give me the punchline as a percentage, {0}. I want to check where I laughed.
+Very good. Now put the punchline in damage numbers so I can tell exactly how hard it landed.
+I saw that coming. What does the ending come to per person? I may have divided by the wrong thing.
+Clever, {0}. Read me the last part as a tally. I want to see which column the laugh goes in.
+I just groaned for 2.7 seconds, {0}. Most jokes let me breathe sooner.
+Put that pun down as 14 points of damage to whoever was closest.
+Oof. Three words, four groans. You got more out of that sentence than I'd budgeted.
+That's 19% of my patience gone on a word with two perfectly good meanings.
+I got it, {0}. Give me the punchline as a fraction so I can laugh in the right place.
+Ugh. I make that a nine-second groan, {0}. The pun took two.
 
 ~ reply travel
 Lead the way, {0}. I've worked out the fastest route, but go on.
 Sure, {0}. Lead the way, but if a bear shows up, I'm not splitting that trophy.
 
+Which road, {0}? I can spare seventeen minutes. Eighteen if there's a good reason uphill.
+Tell me where we're crossing. I'll time the ford separately so wet boots get proper credit.
+Are you taking the ridge? I can clock it by how long it takes to regret the climb.
+I'll come, {0}. Let me set the pace or I'll spend the walk counting your pauses.
+We can share the road. Put me in front and I'll get us there before I start narrating.
+Yes, follow my stride. I've worked out a pace I can maintain while sounding unbothered.
+I've counted nine hundred steps, {0}. Unfortunately I counted all the ones in circles too.
+That rock is precisely waist high. I was hoping it would narrow things down.
+Our last turn was sixty degrees. I'd have written down which way if I'd known we'd need it.
+Show me the bend everyone avoids, {0}. That's where I'd look for something worth mounting.
+Those claw marks go up eleven feet, {0}. I'm already picturing the plaque.
+Take the safe turn if you like, {0}. I'll catch up once I've measured what scared the cart drivers.
+Which road, {0}? I want a time to beat on the way back.
+Come along, {0}. I'll set the pace. My leisurely walk has split times.
+We've walked 816 paces since I last knew where we were.
+Dangerous road? Good. The easy ones only ever put mud on my mantel.
+I'd take the risky road, {0}. Anything worth hanging tends to object when I pick it up.
+
 ~ reply farewell
 Bye, {0}. Tell people about my numbers.
 Good night, {0}. I did the damage, but you kept me alive, and that's 12% of a trophy. Don't tell anyone, but you were a better group than I thought.
 
+Good run. I finished first and you second, {0}. Come back and make me work for it.
+Off already? You placed third and I took first. Come back, {0}. Second looks very attainable.
+I had us tied for first. Come back and we'll settle what my handwriting couldn't.
+Sleep well, {0}. I'll practise casting after a sidestep. The step still takes me two tries.
+While you're asleep, I'll drill turning to the next target. One of these days I'll turn the right way.
+Rest easy. I'm practising the first cast from a dead stop. The local rocks have asked for a head start.
+Turn in, {0}. I'll drill backing up between casts until I can do it without counting my feet.
+Night. I'll rehearse stopping a cast mid-breath. It's the only drill where doing less counts as progress.
+That went well. Tell the healer I noticed the timing. I was busy pretending I didn't need it.
+Safe travels, {0}. Good fight. I think the healer had a harder job than I did. There, I said it.
+I'll remember that one. The healer should get first telling. I missed the bit where I was face down.
+Already leaving? Fine fight. I owe the healer a word of thanks, assuming I can get it out.
+By tomorrow, {0}, I'll have a fresh damage total. I've left space for the extra digit.
+Same time tomorrow? I'll bring my new hit rate, {0}. I left the misses in this time.
+Off you go, {0}. Tomorrow I'll know the most casts I can count before you tell me to hush.
+First place is mine by 61 damage, {0}. Come back and make it closer. [if not in_combat]
+Before you go, {0}, I finished top and you came second. Come back before I frame it.
+Good fight, {0}. Give the healer a share of my first place. Say I volunteered it. [if not in_combat]
+Tomorrow, {0}, I'll have a new personal best. I can always narrow the category.
+Sleep well. By tomorrow I'll know exactly how much damage I lose when you take a day off.
+
 ~ opener xp
 Leveling's an art. I can get you to level 20 in 3 hours, 17 minutes flat. Not a second more.
+
+I priced the next level at nine coppers. Eight if I walk past the repair bench.
+My cheapest route to a level has one rule. Fight things too slow to send me a repair bill.
+I can earn a level on half a pack of supplies. The other half is for confidence.
 
 ~ opener gear
 I'd trade any armour for one more point of damage.
 
+If a breastplate adds nothing to my nuke, I've spent points learning to carry a tray.
+I checked the damage twice. Turns out those bracers only improve the part where I get hit.
+If the armour adds zero damage, I've spent points on a very expensive bruise.
+
 ~ opener zones
 {zone} has the biggest health bars, and that's where my trophies come from.
+
+There's a monster in {zone} I've had my eye on. I've moved the smaller trophies already.
+I know which monster I'm taking in {zone}. I measured the mantel before I measured its health.
+Once I get to {zone}, a certain monster and I are settling who gets to keep its horns.
 
 ~ opener dungeons
 Every boss is just a trophy that hasn't fallen over yet.
 
+I call it a trophy room with the lamps out. Listen to the exhibits breathing.
+Put a torch in my hand and a dungeon becomes a showroom. The prices are mostly bruises.
+A dungeon's a trophy room with the lights off. I do the hanging on my way out.
+
 ~ opener fun
 My idea of fun is watching a big health bar go down faster than anyone else's.
+
+I like the little pause before a health bar empties. Sometimes I say my own name.
+When nobody's around, I put my best tally at the top and practise looking surprised.
+I enjoy packing for a fight. Everything has a place except the bandages I keep pretending I won't need.
+The last cast of a clean rotation makes a lovely sound. I miss it most when someone else lands it.
+Sometimes I redraw a crooked tally mark. It's the only kind of miss I can fix afterward.
+I turned my trophy a quarter inch. Now it catches the light before I do.
+My boot finally stopped squeaking. I took another lap just to hear it stop.
+I got my tally to end on a round number. Took two extra casts and a very patient target.
+I sharpened my pencil down to a perfect point. Now I need something worth counting.
+I like polishing a trophy just enough to see who's admiring it behind me.
+I polished the underside of the trophy today. In case I admire it from the floor.
+I practised accepting applause. Once I cut the speech to eight seconds, it felt almost modest.
 
 ~ opener questions
 Why would you waste a point on anything but damage?
 
+What's the correct number of healers? I had an answer before I put this robe on.
+Would three healers be excessive? I'd like one of them free to watch my damage.
+
 ~ opener classes
 Every {class} I meet has their spec wrong. I could fix it, but where's the fun in that?
+
+Most {class} I've met could use my spec advice. Two got away before I finished the first sentence.
+I make it nine in ten {class} who could use my spec notes. The tenth asked for a shorter version.
+Most {class} I meet could use my spec advice. I can tell before they finish casting.
 
 ~ opener life
 Chickens give me the jitters, even the tame ones.
@@ -89,29 +417,347 @@ Chased the same rare drop for months. I have the drop rate. It doesn't care.
 # Off-game (the player): own lines, for a later [ooc] switch.
 Back at launch this took twice as long. You lot have it easy.
 
+Every penny goes in the purse. I can tell you exactly what I'm saving, right down to the missing reason.
+My savings have outgrown the small pouch. Buying a bigger one feels like giving in.
+I save every penny. I'll know what for when something finally looks better than the pile.
+
 ~ ding
 Level {level}. Three more points, and I already know where they go.
+
+Ding. 9:07:51, 4.3% quicker than last level. I even sat down once.
+Mark 10:21:08. That's a level and a 6.8% improvement over my warmup pace.
+At 7:32:16 I levelled, 3.1% behind schedule. The celebration can spare me a second.
+Ding. Two hours, eleven minutes, six seconds. I beat my estimate by 3.8%.
 
 ~ grats
 Grats, {0}. Now spend those points properly. I'll send you a list.
 
+Nice level, {0}. Which stat got the points? I can hold this smile awhile.
+Well earned, {0}. Where'd the points go? I had a guess riding on it.
+That level suits you, {0}. Any points left over, or did you find homes for all of them?
+
 ~ own_death
 Dead. That was calculated. The calculation was wrong.
 Top damage, but dead. Glass cannon, emphasis on cannon.
+
+The door swung the wrong way. My escape route was excellent on paper.
+I counted four enemies. The fifth showed up after I'd closed the book.
+My nuke landed beautifully. I paused to admire it, which turns out to take one hit.
+Someone yelled duck. By the time I'd ruled out a bird, I was dead.
 
 ~ other_death
 {0}'s down. I'd have healed you, but I put zero points in that. Sorry.
 {0} fell. I'll avenge them with a big hit and keep the trophy. As calculated.
 Without you, I'm next on the list, {0}.
 
+Stay with me, {0}. I'll make the next four casts loud enough to hear from down there.
+That thing had 9% left, {0}. I'll finish it and give you the last word.
+You held the line for thirty breaths, {0}. I'll make sure the story starts there.
+Easy, {0}. I'll count to five before I avenge you. That's four more than usual.
+You took eleven hits, {0}. I'll tell them eleven, even if nobody asks.
+
 ~ drop
 {item}! That's going on the wall.
 {item}? Hmm, no damage boost. Figures.
+
+I tested {item}. Zero extra damage, so it's going on the wall at casting height.
+Held {item} through my rotation. Same totals, better outline. I'll clear a hook.
+The tally stayed flat with {item} equipped. I measured the wall next.
+Nothing on the damage sheet for {item}. Its plaque can say I checked.
+I'll take {item}. I measured the rest in paces and had to start again around the bend.
+Pocketed {item}, then measured what was left. I can write the whole kill down much smaller.
+I freed {item} and stretched my cord along the rest. I ran out of cord before carcass.
+The rest measured seventeen handspans across. I took {item} and called my carrying capacity a separate problem.
+All I could carry was {item}. I measured the rest twice so nobody could accuse me of rounding up.
+{item} adds exactly zero damage. I'll hang it at eye level so nobody asks for the figures.
+Would {item} look good over the hearth? I can tell the story from a chair.
+I could bring {item} for the house. I'd better fit the hook before anyone measures it.
+There's a bare spot by the door. Would {item} fill it, or would I have to fetch a pair?
+Maybe {item} belongs in the house. Can I put my name on the side that faces out?
+I wonder if there's room for {item} on the mantel. I'll offer to dust around it.
 
 ~ cheeky_reply banter [if tone_down off]
 {0}, I'm going to pretend you didn't say that. My spreadsheet won't.
 
 # Midgard: Redtornader, Norseman Spiritmaster, from Audliten. The red tornado; a spirit pet he mostly forgets about.
+I'll give that three out of ten, {0}. My eyebrow did most of the lifting.
+That's a 12% chance you meant it the way I'm choosing to hear it.
+Two marks for nerve. The sentence itself can wait outside until it learns to behave.
+A four, and I'm rounding up because you managed to keep your face straight.
+Careful with that verb. I'd give it one point in this company and six in a barn.
+That's a 0.5 for phrasing. I've docked the rest from my willingness to ask a follow-up.
+Generous of me to give that 19%. I had to find the respectable meaning myself.
+Three out of ten, {0}. My eyebrow did most of the lifting.
+
+~ reply dungeon
+Dungeon sounds good. I want the spot behind the thickest shield and whatever we have to turn sideways to get through the exit. [if group_size >= 4]
+I'm in if I get the top stair and the trophy. Anyone who wants the top stair can show me their damage first.
+I'll take the bend in the passage, {0}. You get whatever shines. I'll take the ugly piece everyone asks about.
+A monster that healthy ought to leave something worth mounting. Allow me one hit to learn its reach and zero to confirm it.
+I make it nine steps to the bend and twelve back at a run. Funny what a limp does to the distance. Send someone else.
+Solo? My estimate gives me a full second to spot trouble and half of one to discover it spotted me first. I'll wait here.
+I'd need three hands, {0}. One for the torch, one for my nuke, and one to point out where the shield should have been.
+Scouting from here, I've already counted two places I'd get cornered. That's a perfectly good report for zero steps.
+At this health I'd have to count a stiff breeze as company. I'm staying put, {0}. [if health < 30]
+Which bit of the boss am I allowed to keep? I've only cleared one shelf.
+Does the boss have a horn, {0}? I'd like a trophy that doubles as a coat hook.
+Who gets the crown if it comes off halfway through? I want that settled before my first cast.
+Would a scale count? I'd rather bring home one shiny bit than explain why I couldn't lift the rest.
+Afraid? No, {0}. Hold the torch lower. I'd like to see where the floor ends.
+Dark doesn't bother me. A lantern would help me aim at something besides breathing.
+No fear here. I brought two candles because the first one looked unreliable.
+I've got steady hands in the dark, {0}. Strike a light and I'll let you verify.
+I'll come, {0}. Give me a clear shot from the stairs and first claim on whatever needs a hook.
+Count me in. I cast over your shoulder, and the trophy comes home over mine.
+Lead on, {0}. I'll take the rear and the trophy. That should balance the march back.
+Dangerous? Good. That health bar promises a shelf-breaker. I can take one hit if it glances.
+That's a mantelpiece kill. I can survive two hits if the second lands on my cloak.
+Look at that health bar, {0}. Clear the wall. I can afford half a hit.
+For a trophy that size, I'll risk one full hit. I've allowed for a very small full hit.
+Excellent. I've got room for that trophy and enough armour for three hits from something much smaller.
+A health bar like that deserves its own wall. My hit budget is zero. Shall we?
+Send me alone and you'll get one measurement, {0}. Distance from the door to my body.
+Which bit of this boss am I mounting, {0}? I've only got one hook free.
+Afraid of the dark? No. I just prefer a torch so I can see what I'm impressing.
+
+~ reply smalltalk
+Bit damp today. My spec still hits hard, and the trophy I brought home doubles as a rain gauge.
+Fine breeze. I trimmed every spare point from my build. Now my best trophy needs a paperweight.
+Clear skies suit my rotation. I can see the kill from here. Shame I brought such a small bag.
+Warm out, {0}. My build saves me a cast. I spent the time finding a shady spot for the trophy.
+If the weather holds, my spec should earn me another trophy. I've brought a cloth in case it's muddy again.
+Long day. I've refined my rotation to save a breath. Good thing, too. The trophy's uphill from here.
+
+~ reply question
+Absolutely, {0}. I put the odds at 84%, and I reserve the other sixteen for people who improvise.
+The answer's yes. My tally says it works seven times in nine. I remember both interruptions by name.
+I'd rule it out. I make the odds 3%, and I only went that high because you asked nicely.
+Depends on timing. I'd give the first attempt a 71% chance, provided I'm the one counting.
+What you're really asking is whether my spec could handle it. I solved that on paper, mostly.
+Let's put it in terms of casts, {0}. I can answer how many, once we decide what counts.
+If you mean who finishes first, that's settled. I may need you to supply the event.
+If you mean where I'd put the spare point, {0}, I solved that before breakfast.
+
+~ reply agree
+Exactly! I can stop calling it my opinion now that I've got a witness.
+Oh, that's good, {0}. Say it once more so I can remember how proof sounds.
+There it is. Independent confirmation, and I barely had to explain it a third time.
+Hear that? That's the sound of my side gaining a majority. I counted myself.
+Right. One less detour and two more pulls before anyone gets to call a break.
+That's three casts saved already. I intend to spend all three showing why this was my idea.
+Excellent, {0}. We buy six seconds on the approach. I only need five of them to look composed.
+Agreed, then. Four fewer corners to check. I might even reach the fight with my dignity.
+I'll mark you down as a yes. That doubles the number of people keeping me from getting hit.
+You agree? Excellent. I can move that from my opinion to confirmed, {0}.
+
+~ reply grumble
+That was 21% rougher than my estimate. Someone else's damage arrived in installments.
+I'll grant you that. It took seven extra casts because someone mistook watching for hitting.
+Felt every bit of it, {0}. We were 314 damage short, and I know whose column was empty.
+I'd rate that an eight for difficulty. Take away the missed swings and I'm barely awake.
+Tired means your rest needs work, {0}. Sit for twelve minutes. I'll handle the difficult part of staying quiet.
+You've spaced your rests badly. Take five now and five after the next pull. I'll pretend they were planned.
+Your break's overdue by my count. Rest for nine minutes, stretch for one. Being horizontal isn't wasted motion.
+
+~ reply quote
+I know that speech. Eight for delivery. My version ends when the health bar does.
+Good line, {0}. You rushed the pause. Give me that long and my nuke can carry the scene.
+I've heard that one. Full marks for menace. Allow me a reply from just outside striking distance.
+Recognised it on the first word. Seven for conviction. If we're taking parts, I want the last hit.
+That's the bit everyone quotes. You got the timing right. I'd have saved the speech until I was safely uphill.
+I know that one. Nine for delivery, {0}. All the world's a stage, and I want top billing.
+
+~ fallback
+Say that again, {0}. I got the first word and I'm refusing to estimate the rest.
+Could you repeat it at half speed? My count and your sentence reached the end at different times.
+Give me another reading. I saw your mouth move and somehow came away with a damage total.
+Take it from the top, {0}. I got two syllables and neither one belonged where I put it.
+Run that past me again once I finish this cast. I'm trying to count both. [if in_combat]
+Can I hear the last bit again? I've left a gap exactly one word wide.
+Whatever that comes to, {0}, I can make a health bar shorter. There's a result we can both read.
+I'll leave that one to the scholars. My spec has one setting they all understand when it lands.
+You lost me somewhere in there. Want to see a trophy I had to carry sideways?
+I had a point to spare once. I spent it so I could solve fewer things by talking.
+My nuke is less open to interpretation. You can usually tell which end of the argument you're on.
+I'd give that topic a shelf of its own. Mine are occupied by things I've actually knocked over.
+If there's an answer in there, it can wait until I've finished this rotation. I was on five. [if in_combat]
+
+~ reply grinding
+I make it sixty-three kills an hour if I tell the short version of each victory.
+Budget forty-eight an hour, {0}. The last six depend on me remembering to sit down.
+My target's fifty-six an hour. Anything over that goes under tomorrow's name so I can quit early.
+Eighty-six percent, {0}. I counted the time I spent explaining how fast I was.
+My nuke is doing 104% of what I budgeted. My boots are doing about half.
+By my count we're at 78%. I might have picked a route with too many views.
+Bored? Give me one more kill. The last one made my neat little chart crooked.
+I count every kill, {0}. Even the one that died while I was sharpening my pencil.
+Each kill gets a mark. The slow ones get a circle and a very personal grudge.
+I make it 73 kills an hour, {0}. We can talk between targets if you walk briskly.
+We're at 86% efficiency, {0}. I lost most of the rest waiting for you to ask.
+Every kill is a data point, {0}. I'm having a lovely evening with the sample size.
+
+~ opener trading
+I'd swap the whole wall for that drop. After six months I'd throw in the hooks.
+Five months chasing it. I'd trade my best gear and deal with the obvious problem immediately after.
+I've chased that drop for months. I'd trade anything for it, including the boots I'm standing in.
+
+~ opener rvr
+Enemy players make the best trophies. I still tell one story about a fight that lasted seven breaths.
+I rate a frontier kill eleven out of ten. The extra point is for someone arguing the score.
+Nothing looks better on my wall than a kill that took fourteen casts and tried to leave twice.
+
+~ opener gripes
+One full second late again. I had time to form an opinion of the floor.
+The heal missed me by a second. I wish my armour could cover that kind of gap.
+A full second late on the heal again. I had time to price a headstone.
+
+~ reply orderfollow
+Two paces back on your left. Any faster and I'll have to admit you're setting a good pace.
+Behind your shield, {0}. Keep this speed and I can watch the road instead of your elbows.
+I'll trail on the right and count your strides. If I start counting breaths, ease up.
+I'll trail two paces off your left, {0}. If that becomes one, I'll call the split.
+
+~ reply orderstay
+I'll hold the near corner. Anyone coming round it owes me a cast.
+Leave me the high side, {0}. I can see both approaches and duck behind the same rock.
+I'll hold the corner, {0}. Best angle for my nuke and only one side to get hit from.
+
+~ reply ordercome
+Made it in six breaths, {0}. I'd have shaved one off if you'd waved sooner.
+Four seconds from there to here. I spent the last one trying to look unhurried.
+Made it, {0}. Nine seconds, including the one I spent deciding whether you'd timed me.
+
+~ reply orderassist
+Mark it, {0}. I'll put 680 damage where you're pointing and let you take the bow.
+I'm on yours. Give me three casts and I'll take a quarter off its health bar.
+Yours gets my nuke next. Pencil in 910 damage and leave room for a correction upward.
+I'll match your target, {0}. Call it 540 from me, plus whatever damage your pride takes.
+
+~ reply orderrest
+I'll sit for twelve breaths. You can have the thirteenth if you're enjoying the quiet.
+Twenty seconds on the ground. I budgeted the last two for getting up with dignity.
+I'll take half a minute. Check on me at fifteen seconds and I'll charge you for the interruption.
+Fine, {0}. Twenty seconds sitting, then five standing so nobody mistakes me for rested.
+
+~ reply orderleave
+Understood, {0}. I'll go. My 9,420 damage leaves with me, if you're balancing the books.
+Very well. I take 6,180 damage and the stool I brought. Both were doing good work.
+Very well, {0}. I leave with 2,614 damage. You can keep the quiet.
+
+~ reply orderpull
+I'll pull it, {0}. How many hits can it take before we have to walk over to it?
+On it. Will it survive two hits, or should I open with something less embarrassing?
+Give me its hit count and I'll bring it over at a brisk walk. Mostly intact.
+
+~ reply orderno
+I'll pass, {0}. I count three ways in and one way out, and that one's uphill.
+I'd rather decline. That's seven seconds in reach of something I can survive for four.
+No, thank you. I'm down to 9% power, and I'd like to spend it on surviving. [if in_combat]
+Please give that to someone else. At 18% health, I'd lose an argument with a stiff breeze. [if health < 19]
+
+~ reply orderbusy
+One cast left in this fight, {0}. You'll have my full attention if it lands. [if in_combat]
+I'm riding. Give me thirty yards before you ask for anything that takes both hands.
+Three things are hitting me. Your order can have the next available slot. [if in_combat]
+I'm two casts from finished here, {0}. Make that three. This one's got opinions. [if in_combat]
+
+~ reply ordernot
+Our leader is over there, {0}. I checked before going to all the trouble of standing still.
+I take orders from the person leading my group. You did get the volume right.
+There's one leader's spot in this group. I see you've put yourself down as a reserve.
+
+~ reply ordernotarget
+Pick something first, {0}. A blank target is a fine place to waste a perfect rotation.
+Point at the one you want gone. I like to assign my damage as carefully as my spec points.
+Pick a target, {0}. I need somewhere to put the damage, same as any spec point.
+
+~ reply orderfull
+Health and power both at 100%, {0}. I can sit down if the rock needs company.
+Both bars are at their caps. Give me a third bar and I'll consider sitting down.
+Health and power both 100%, {0}. The only thing I can refill is your patience.
+I've checked both bars, {0}. Two hundred percent between them. Where exactly would the rest go?
+
+~ reply orderaway
+I'll do it, {0}. I've still got eleven seconds of silence budgeted for what you said earlier.
+Going now. That's the second order I've followed since you called my nuke adequate.
+Fine, I'll see to it. I'm charging one extra sigh for having to be gracious.
+Consider it done. I can get there in five strides and stay offended for all five.
+
+~ reply orderpullwhat
+What am I pulling, {0}? Point me at something that can spare its first 400 health.
+Show me which one gets my opener. I'd like the damage to go on the right account.
+Which one do you want brought over? I'll do enough damage to make it come complain.
+
+~ reply orderpulleasy
+That grey thing? I'd spend twelve times longer dusting its trophy than earning it.
+I give that pull two points, {0}. One for finding it and one for leaving it alone.
+It's grey. Even the little brass plate would take more effort than the kill. I budgeted six letters.
+
+~ reply jokeask
+Why did I hang my trophy crooked? So people would ask about it twice.
+Why do I count my casts aloud? It's cheaper than hiring someone to applaud between them.
+I entered a damage competition. They gave me a participation trophy for surviving the judging.
+
+~ reply jokeguess
+I'll give that seven out of ten. You found the answer by a route I refuse to endorse.
+Correct, {0}. Full marks for the answer and a small deduction for how pleased you look.
+Close enough for half credit. I'll keep the other half until you can explain your own answer.
+Nine points. I reserve the last one for anyone who takes longer than I did.
+Seven out of ten, {0}. You got the answer and missed the part where I'm clever.
+
+~ reply jokelaugh
+Hah! Keep talking, {0}. I'm sure whatever happened to my face will pass.
+Heh. I was testing the echo. You've got a rather smug echo here.
+Ha! If anyone asks, I was clearing my throat between casts.
+Hah. I dropped exactly one syllable. You can keep it if you stop looking so pleased.
+Ha! That was a cough. I get one when the timing's annoyingly good.
+
+~ reply groan
+Ugh. Two out of ten, and both points are for remembering where you were going.
+Oh, that hurt. I give the punchline 14%. The pause before it did most of the work.
+Urgh. One mark for ambition. I'd have stopped halfway and called it a riddle.
+Oof, {0}. Three points, all awarded to the person who had to stand here and hear it.
+Oogh. That's a zero. I was saving it for a special occasion and you've earned it.
+
+~ reply jokeback
+Why did I buy two mirrors? Someone had to witness my personal best.
+How many people does it take to hang my best trophy? One to hold it. Four to ask how.
+Why do I wear paper armour? After one hit, postage is cheaper than a stretcher.
+
+~ reply jokequit
+I'm leaving, {0}. My nuke did 780 last fight and took less setup.
+You can finish the next one without me. I took 315 falling off a ledge and laughed harder.
+I'm going. My last fight ended in 2,060 damage. Your last joke still hasn't ended.
+I'm leaving. Those punchlines cost me 83 damage per minute and I was standing still.
+
+~ reply jokereturn
+I'm back. I allowed exactly enough time for you to find a better ending.
+Right, I'll resume my spot. I budgeted the walk back before I slammed the door.
+I'm back. I budgeted just enough time for you to run out of material.
+
+~ reply laugh
+Ha! Eight out of ten, {0}. I'm a tough judge.
+Heh. Timing was off by a second. Still funny.
+Hah! I'm writing that down. In the margin.
+Good one. I'd have said it 12% faster.
+That's a nine, {0}. I never give tens.
+
+~ cheeky_reply greeting [if tone_down off]
+Hello, {0}. Six for confidence. One for making it sound like a greeting.
+Afternoon. I'll put that at 24%. A plain hello would have left you room to improve. [if time_of_day day]
+Good evening. That's a three from me. I save the higher marks for introductions I can repeat. [if time_of_day evening]
+Well met, {0}. Five points for making an entrance, minus four for lingering in the doorway.
+Six for the greeting, {0}. Bold delivery. I presume there's a second verse.
+
+~ cheeky_reply grouping [if tone_down off]
+I'll group, {0}. Six paces between us keeps me within reach of the healer. That was the question.
+Make that four in the group. I'm assuming all this fuss was about filling a slot.
+Put me third in the marching order. That's what I assume you meant by position.
+I can commit to twenty minutes, {0}. In that time I expect two pulls and a short rest.
+Yes, I'll join. If we're talking about a tight group, I allow one pace at a doorway.
+Pair up? Certainly. I'll be the one doing 720 damage before we discuss who takes the lead.
+Room for one more, {0}. I like a group with two exits and exactly one damage lead.
+
 === midgard
 ~ ambient
 Red tornado, red tornado, red tornado. That's the rotation. It's perfect.

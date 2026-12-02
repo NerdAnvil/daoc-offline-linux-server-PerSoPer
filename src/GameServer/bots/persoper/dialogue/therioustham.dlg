@@ -6,11 +6,12 @@
 names: Tham
 
 ~ ambient
+{bot:spyburd} was still buffing when I left. I heard "thanks" in my head. That counts.
+{bot:shnacksize} is one ahead again? Next kill counts double! That one counts double, I swear!
 Kill count today: forty-one. {bot:shnacksize} says her joke count is forty-two. That last one counted!
 Lost half my health back there. Just a scratch! CHARGE!
 Somebody was explaining a plan. I think. I'd already gone.
 Mister Skippers would have loved that fight. He'd have gone in first. Then me.
-{bot:spyburd} was still buffing when I left. I heard "thanks" in my head. That counts.
 Somebody did sums on that pack. I counted eleven and ran. Who's faster?
 Right, the planning bit is over. Good. Now the bit I'm good at.
 Stood still for a whole minute. Worst minute of my life. Going again!
@@ -23,88 +24,312 @@ Mister Skippers once chased off a wolf with just a glare. I aim to be that brave
 Kobaldjovi's song was so short, I think it was just my battle cry twice!
 Mister Skippers would have loved this place. He'd have run right in, beaks wide. I miss him more each day, even if I don't say it out loud.
 Lost both arms, still said I was winning. That's the spirit!
-{bot:shnacksize} is one ahead again? Next kill counts double! That one counts double, I swear!
 Persoper heals me, I charge again. Best healer alive, no doubt!
+
+Best charge I ever made started downhill! Took me half the fight to stop.
+Seven! I'm still one behind, and I counted the one that tripped over me! [if recent kill]
+Give me a low ceiling and I'll show you how loud I can get!
+Somebody drew arrows on the plan. I followed the biggest one!
+Last buff got my left boot! Right boot was halfway up the hill.
+I put a nick in my shield for that kill. Now which nick was it? [if recent kill]
+THERIOUS THAAAM! Good, my voice still works. Now where's the next fight?
+Any countdown past one is showing off.
+I hate a shut gate with a little window. I can see the fun I'm missing!
+Who put a buckle on my back? That's a whole extra person I have to wait for!
+Quit splitting hairs over the score! I've got enough trouble counting whole things.
+That gate used to stick. I opened it with my shoulder! Swings both ways now.
+I can carry a pack uphill without breathing hard. I breathe loud for fun!
+I drew my sword so fast the scabbard came up to see where it went!
+I hate how quiet it gets when nobody follows. Good thing I can shout for six!
+For a second back there I wanted someone else to go first. Second's up!
+Sometimes I forget what I sound like when I'm scared. Loud still, I bet!
+My hands shook when it was over. Well, they can shake my sword clean! [if recent kill]
+I'm carving a spoon big enough for a proper bite. Started with a plank!
+My spare cloak's for whoever comes back cold. I call it my victory cloak anyway!
+I keep every buckle I've bent. Going to make a belt that scares the next buckle straight!
+Mist's thick enough to lean on! I tried. Keep walking.
+Sun's barely up and my shadow's already halfway to the next fight! [if time_of_day morning]
+Moon's out! Fine by me. I only need enough light to see which way is forward. [if time_of_day night]
+Listen to that rain on my shield! Finally, somebody who claps as loud as I do.
+That's a narrow trail. Good! Means I can't take a wrong turn at speed.
+Mister Skippers used to follow me all the way home. Best sound behind me was those little feet.
+A stable master once heard me out about chicken pets. Then pointed at the horses!
+I remember my score rival going one up again. I yelled so loud you'd think I'd done it!
+I once charged while they were still working out our odds. Saved them a lot of adding!
+I like a smith who asks how I bent it. Finally, somebody wants the whole story!
+Give me a healer who can shout while running. I can hear that one!
+Every group has somebody who packs spare socks. I laugh right up until the creek.
+My boot came off halfway through that fight! Funny how much faster the other foot got.
+The loudest thing in that fight was my belt giving up. I heard it over me!
+I ducked once and saw three swings go over. So that's where they all go!
+That last one turned to run before I shouted. Word's getting round! [if recent kill]
+Best charge I ever had was downhill. Took me half the hill to overtake my own shield!
+Nine! Still one behind? I heard the last one hit the ground, and I'm keeping it!
+I hate a countdown. By the time they get to one, I've cooled off!
+I can get a stuck boot out of mud without taking my foot out. Watch!
+Sometimes I look back to make sure someone's there. Once per charge, mind!
+See this dent? I wax it with the rest of the shield. It's earned a shine!
+Back home my chicken followed me everywhere. Try keeping up with that, you lot!
+Map folk always say I'm holding it wrong. The path's right there, friend!
+That last one went around the puddle to get at me. Very tidy for a beast! [if recent kill]
 
 ~ reply greeting
 {0}! Good! Now there's two of us to charge!
 THERIOUS THAAAM! Oh, hi, {0}. Sorry. Habit.
 {0}! Ready to watch me charge again? Best one yet!
 
+Well met, {0}! Come round this side so I can wave with the free hand!
+Hey, friend! I saved you the good side of the fire. It's the side I'm on!
+Hail, {0}! That's my indoor voice. You ought to hear the other one!
+Morning! I'm lacing my boots while I walk. Left one's learning fast! [if time_of_day morning]
+Sun's up, {0}! I'm beating the dew out of my cloak. Dew's putting up a fight! [if time_of_day morning]
+Bright and early! I'm packing breakfast where I can reach it at a run.
+Up already, {0}? I'm sharpening this edge before the sun hits it. It'll flash from a mile off!
+Grand, {0}! I could crack a gate. Might sit down once first.
+Better for seeing you! Some days I go a long way without a hello.
+Ready to roar! Give me a breath, though. My throat's sore from the last one.
+Look who's back! I had to stop myself waving at somebody in your colours.
+It's been ages, {0}! I've had time to wear the toes off a pair of boots!
+Well, I'll be! I said I'd tell you about that charge later. This is VERY late.
+Been so long I nearly said well met like we'd never met. Get over here, friend!
+Hello, {0}! That was my indoor voice. Want to hear the other one?
+Morning, friend! I'm wringing the dew out of my socks. Look at that stream! [if time_of_day morning]
+Never better, {0}! Though I'd give a silver for a bench right now.
+Well, look who's back! I wore out a pair of boots while you were gone!
+
 ~ reply thank
 Thanks? For what, {0}? Oh, the charge! You're welcome! I'll do it again!
 Thanks, {0}! I was holding that fight. Honestly, mostly holding it.
 Thanks, {0}, but I was just doing my part! Still, I'll count it as a win.
+
+Easy, {0}! I had my shield up anyway. Might as well put a friend behind it.
+Glad you made it! I got to knock something over. Fair trade.
+Glad that's down! I was getting fed up looking UP at it. [if recent kill]
+You can have the quiet, {0}. I'm taking the tally mark!
+Call it even, friend! That thing gave me a reason to get off a hard bench.
+Wear it out, {0}! That's better than any thanks you'll give me.
+Good! Now I've got room in my pack to pick up something far too heavy. [if recent loot]
+Keep it, friend! If anybody asks where you got it, say I threw it. Sounds better.
+Any time, {0}! I was headed that way at a run anyway.
+Save your breath, friend! All I did was hold the door with my shoulder.
+Keep it, {0}! I like finding loot better than carrying it. [if recent loot]
 
 ~ reply help
 Help, {0}? Point at it. I'll run at it. Done.
 Help! Yes! Where? Tell me the direction, not the reasons.
 THERIOUS THAAAM! {0}, this way! ... Wait, which way was it again? Back to you, friend!
 
+I'm coming, {0}! Keep your eyes on the big one. I'll make it look at me! [if in_combat]
+Sure! Give me the side with the most teeth. I like knowing where I stand.
+On my way! If you hear me yell, start moving. That's all the warning I get too!
+Leave a gap, friend! About as wide as me at a run.
+Nobody beats me uphill! I do tend to forget there's a downhill on the other side.
+I can shout over a whole fight! Remembering what I meant to shout is harder.
+Last pull on this strap and I'm yours, {0}! There. It'll hold if I don't breathe deep.
+One bite left! Gone. Right, friend, point me at the trouble.
+This buckle's finally through the hole! Come on, {0}, before it changes its mind.
+Give me anything heavy and I'll lift it! Getting it down gently takes practice.
+There, strap's buckled! Now show me what's giving you trouble, {0}!
+
 ~ reply grouping
 In, {0}! Rules: I go first. That's all the rules.
 {0}, group? Brilliant! Front of the line's mine. Don't wait, come on!
 CHARGE! Group's ready, {0}! Let's take on the world!
+
+You've got me, {0}! If there's a vote on where to go, get mine while I'm still here.
+Aye! Put me next to whoever laughs loudest. I like a fair contest.
+I'll join! If we stop for a head count, count mine while it's moving.
+Make room, friend! I take up one spot standing and about three turning round.
+Yes! Everybody gets a turn at the battle cry. I get mine on the way in.
+I'll join! No healer means we get a real good look at whether my shield works.
+Short of a healer? Right! Anybody says scratch, I get to say how big.
+Deal! We bring bandages, and somebody with smaller fingers gets to tie the knots.
+Look at the size of this lot! I'm in. We could make a gate open just by knocking. [if group_size >= 4]
+All those boots, {0}! I'll join just to hear us cross a bridge. [if group_size >= 4]
+Room for me? Grand! I'll wave my shield so the far end knows I said yes.
+Save me a spot, friend! I've always wanted to see a whole hillside get up at once.
+No healer? I'm in! If anyone needs carrying, I've got a shoulder free.
 
 ~ reply abuse
 Ha! {0}, that's just a scratch. Say it louder, it might hurt.
 Ouch, {0}! Didn't hear a word of that. Still winning, though.
 Ha! {0}, that's just a scratch! I've got more feelings than you've got arrows!
 
+Useless? I've held a door open with my foot through an entire fight!
+Keep talking, {0}! If you've got breath to spare, I must be doing something right.
+Oh, I'm plenty useful. Stand in my shadow next time the sun's in your eyes.
+All right, {0}. I'll nod. Stand back a bit, it's a big nod.
+Fine! I'll save it up. You might want to be elsewhere when I let it out.
+Quiet, coming right up! Was that too loud? That one too?
+I'll close my mouth, friend. You'll have to have a word with my boots yourself.
+I get on my own nerves when I'm standing still. Let's walk!
+I'll give you some room, friend. How far does my voice carry round a corner?
+Fair enough! Pick one thing I do that bugs you. Bet I can do it quieter.
+I'm great ballast, {0}! Put me on your end of a tug rope and see.
+Gladly! I'll just tell everybody I'm being quiet first.
+Ah, you've had me at arm's length. I get much louder up close!
+
 ~ reply farewell
 Bye, {0}! If you see a chicken, tell it Tham says hello!
 Leaving already, {0}? Good luck. I'll win the rest for both of us.
 Saving you some mobs, {0}! But not too many. They're good practice for when you get back!
+
+That was a fine fight, {0}! My shield's still humming. See you round!
+Go on then, friend! I'll be grinning about that last turn all the way home.
+See you! I've got half the field in my boots. Keeping it as a souvenir!
+Sleep well, {0}! I'll take the first watch. Nobody said it had to be a quiet one. [if time_of_day night]
+Off you go, friend! I'll hang my socks by the fire and stand well back.
+Goodnight! I'm going to see how many laps I can do before the fire goes out.
+Rest up, {0}! I'll mend this strap by the coals. If it holds, you'll hear about it tomorrow.
+Off you go, then! Do I shake your hand or get out of the way?
+I had a fine speech ready. Well, I had the wave ready. Bye, {0}!
+Go on, friend! I'll miss you. There, I said it at full volume. [if mood warm]
+Tomorrow! Now there's a day worth getting up early for!
+I'll meet you at the gate, {0}. Listen for the gate rattling.
+First thing tomorrow? Good! I'll wear the boots that turn corners.
+Good scrap, {0}! My shield's still humming. Safe travels!
+Tomorrow! Good. I'll get the long part where I'm asleep over with quick.
 
 ~ reply joke
 HA! Good one, {0}! That counts as a kill. For you. One. I'm still ahead.
 {0}, that joke was so good I forgot to count the mob I was fighting.
 Hahaha, {0}! Was that a plan or a joke? I didn't hear the plan part.
 
+Ha! That's a belly laugh. Most jokes barely make it past my teeth.
+Full marks! I slapped my knee so hard my boot came off!
+Cracking joke, {0}! I'd pay a copper to hear that fresh again.
+Of course I got it! I always laugh a little late on purpose.
+Brilliant! Tell it again so I can laugh in the right spot.
+Ugh! I felt that one all the way through my shield.
+That pun limped in and you still made it finish. Oof!
+Spare me, {0}! I've got one good ear and you just bent it.
+Hah! That's a belt loosener, {0}. I had to let mine out a notch!
+Good one! I got it early. That's why I'm laughing a little late.
+Oof, {0}! That went right through the padding.
+
 ~ reply compliment
 You think so, {0}? I think so too! CHARGE!
 Thanks, {0}! Say it again when I reach twenty kills. Then I'll really believe you.
+
+That's practice, {0}! You don't get this good by waiting your turn.
+Glad you noticed! I put a lot of effort into making that much noise.
+Caught me on a good day, friend! I've got another one tomorrow.
+I buckled everything straight today! Knew somebody would notice.
+Thanks, {0}! That's my good side. The other one's my charging side.
+Must be the new dent! It brings out my chin.
+You made room for me, {0}. I know how much room that takes!
+Best part was hearing your boots behind me. I'd know that racket anywhere! [if mood warm]
+Save me a spot next time, friend. I'd come just for the walk there. [if mood warm]
+You saw that, {0}? Grand! Saves me having to tell it with my hands.
+I'd save you a spot in any group, {0}. Right up front with me! [if mood warm]
 
 ~ reply question
 Good question, {0}! Answer: charge. It's always charge.
 {0}, kills? Eleven. Maybe ten. Ask again after the next big pull.
 Charge first, {0}! What was the question again?
 
+Easy! If somebody has to go first, put my name down.
+I'd give it one solid try. You learn a lot from what rattles!
+That's a big question! I could probably lift it if you grabbed the other end.
+Ask me where I'd look and I'll give you a splendid answer. Uphill!
+I had an answer until you got to the end. Good trick, {0}!
+I tried it my way once, {0}, and the door came right off!
+Ah! I know the answer by heart. It's my mouth that's forgotten it.
+
 ~ reply rvr
 The frontier, {0}? Big walls, lots of enemies. Best day ever. CHARGE!
 The frontier! A map got drawn. I'm drawing a straight line through it.
 Enemy thinks they can outnumber me? {0}, they should feel lucky it's just me!
 
+Frontier bound? Good! I put my loud boots on by mistake.
+Let me come! I've been waving at the practice post and it never waves back.
+Off to the border? I'll race you there! You can pick where we start.
+A keep that close and nobody's come out to say hello? I'll fix that!
+Which flag, {0}? I want to know what color to wave at.
+See that wall? Bet I can make the folks on top lean over.
+Coming this way? Good! I've got a greeting I've been saving all day.
+Stay at my shoulder, {0}! I can make myself wider than this.
+Let them get a look at me! I want them running this way on purpose.
+Famous? Good! I hate having to ask who I just bumped into.
+What's their battle cry like? I'll give it a fair hearing before mine.
+I hope they're as good as the stories! I wore my best dent.
+I'm coming to the frontier! I've got room for a fresh dent right here.
+A keep! Give me a breath, {0}. I want the top of the wall to hear me.
+Famous, eh? Good! When I catch them, nobody can say I made them up.
+
 ~ fallback
 Sorry, {0}, I was already halfway to that mob. What?
+
+Come again, {0}? I was making enough noise for both of us.
+Speak up, friend! My helmet slid down over my ears again.
+Try that once more! I was listening to the wrong end of the group. [if group_size >= 4]
+Say it again between swings! I'll make a gap. [if in_combat]
+I'm lost already. Want to hear how I got a whole camp to chase me?
+Those words got past my guard! Ask me about breaking down doors.
+My head's full, friend. There's room for one more kill if that helps. [if recent kill]
+I could use smaller words. Something like big, loud, and pull!
+I'm better with things that come at me. Take this big one here! [if in_combat]
+My shield's still ringing, {0}! Give me that again.
+I heard the last bit, friend! Throw me the rest.
+Those words went right over my head! How big a pack can you pull?
+You lost me, {0}! Want to hear how I got this dent?
 
 ~ opener gripes
 {bot:eaglefang} told me to wait for the healer. I did wait. Nearly a second.
 Who keeps knocking me over? Rude. Fine. Next time I stand up faster.
 
+Grit in my boot again! I'm starting to think the road wants a lift.
+Rain down the back of my collar! Come round front and try that!
+Blast these bootlaces! I've tied them twice and they're still trying to get away.
+
 ~ opener life
 Asked another stable master about chickens. He said no. I'll ask again tomorrow.
 Woke up, shouted, charged, ate, charged, slept. Perfect day!
+
+On laundry day I race the wind for my shirt! Wind's ahead this week.
+I sleep with my boots pointing at the door! Saves a whole turn in the morning.
+I turned my socks inside out this morning. Ha! Fresh socks!
 
 ~ opener questions
 Who's counting? Me. I'm counting. Who's winning? ...Recount.
 Anyone counted higher than me today? Don't tell me. I'd have to argue.
 CHARGE! Who's with me? Come on, let's go!
 
+Anybody hear that growl, or was that my stomach spoiling for a fight?
+Which of us can jump that ditch? I'd like an answer before I land.
+Which of you can whistle through a helmet? I need a signal for when I've run too far!
+
 ~ opener fun
 New battle cry idea: my name, but longer. THERIOUS THAAAAAAAM!
 Plan? Here's the plan. Run. Yell. Hit. Win. Four steps. Too many. Run, yell, win.
+
+Sometimes I draw faces on my spare shields! The grumpy ones get the best polish.
+Give me a puddle and clean boots! I'll last about half a step.
+I like bread with a crust that puts up a bit of a fight!
+First frost! I go out early so I get all the good crunch.
+I like cracking ice on puddles before anybody else gets a turn. Crunch!
 
 ~ grats
 {0}! Level up! Now you can keep up with my charges! Almost!
 {0} levelled! Well done! Now go kill something so I can count it.
 Up a level, {0}! Nice. Don't race me, I'm still on twelve kills.
 
+That level looks good on you, {0}! Wear it into trouble!
+Make room! {0} just got a level and I'm giving them the whole road!
+Well earned, {0}! I saw you do the hard bit while I was busy doing the loud bit.
+Up a level, {0}! Give us a grin big enough to see through the visor!
+
 ~ other_death
 {0}! Hold on! I'm coming! ...You're down. Okay. I'll stand here and guard you. Loudly.
 Easy, {0}. I've got you. Nobody touches you while I'm here.
 {0}, that was rough. Stay behind me a while, I'll hold them off.
 CHARGE! I'm on my way, {0}! Don't you worry, I've got your back!
+
+{0}! I'm shouting for a healer. Hear that? So did the next hill!
+Come back when you're ready, {0}. That ugly thing can wait its turn!
+I'm keeping your spot, {0}! Anybody tries to fill it gets me instead.
+Drat, {0}! I heard you go down and turned so hard I left a boot behind.
+You got plenty of good hits in, {0}! I'll make sure the last one sticks.
 
 ~ own_death
 Just a scratch! A big scratch. On all of me.
@@ -114,10 +339,19 @@ Just a short break, legs. Stop wobbling. Next one's mine, I'm ready.
 Went down doing what I do best: going first. Fine by me!
 Floor got in a lucky hit! I'll get it next time!
 
+That was the warmup! Anybody who saw it can warm up somewhere else.
+I got my shout off before I fell! That's the bit they'll remember.
+Dead? Fine! Hold my place. I was next to hit that thing.
+
 ~ ding
 LEVEL {level}! More levels, more charging!
 LEVEL {level}! Still standing, still not beaten, now taller! Probably.
 THERIOUS THAAAM! Level up, time to charge! Nearest mob, here I come!
+
+Up a level! Somebody tell my old practice post it's getting a harder job.
+Look at that! I was halfway through a swing when I got better at it.
+Another level under my belt! Lucky I left a hole for it.
+I leveled up! CHARGE before my legs start waiting for permission!
 
 ~ drop
 {item}! Does it make me louder? It should make me louder.
@@ -125,58 +359,201 @@ THERIOUS THAAAM! Level up, time to charge! Nearest mob, here I come!
 Oh, {item}! Off a mob I definitely killed. Probably definitely.
 Found a {item}? Great! Does it come in chicken?
 
+Look what dropped! {item}! I was so busy counting I nearly stepped on it.
+First pick goes to whoever kept me standing! Who wants {item}?
+Into my pack with {item}! I'll work out what it does when my feet stop.
+Aw, {item}! I had both hands ready for something twice that size!
+Blast, {item}! I wanted a new buckle. My belt's down to its last good hole!
+Fancy, {item}! I was hoping for something I could eat on the run.
+Well, look at {item}! I almost stepped right over it on my way to the next fight!
+I found {item}! Make room in my pack. The spare socks can walk.
+
 ~ cheeky_reply banter [if tone_down off]
 Want to see my biggest charge, {0}? It's all of them.
+
+Oh? Say that louder, {0}. I'd like to see who else turns around. [if mood warm]
+Hold on, friend! I want to see if you blush before I do. [if mood warm]
+My eyebrow went up so fast it took my visor with it!
+Oh, I heard that, {0}! Both my eyebrows just hit the visor.
+Careful, friend! Say it that sweetly and I might polish my boots.
 
 ~ reply dungeon
 Into the dark, {0}! Every mystery is just something I haven't hit yet.
 First one in, {0}! That's the rule! I lead the charge!
 
+I'm in if you bring the torch! I need both hands for being me.
+I'll come, {0}, if you promise to shout when I take the wrong turn.
+Count me in! If we find two doors, I get the one that rattles.
+Yes! But if I get stuck in a doorway, pull from the far side.
+Dangerous, eh? I was worried I'd brought my shield for nothing!
+Good of you to say so, {0}! I'll tuck my chin in this time.
+How dangerous? If the floor growls, I want to hear it myself.
+Alone? Fine! When I start talking to somebody, you'll know I found somebody.
+I'll scout! If I come back grinning, leave room behind me.
+Wait here, {0}! I'll find out which bend has the worst manners.
+Leave it to me! I'll be back before my echo quits.
+Dark doesn't scare me! Low beams are a different matter.
+Afraid? I grin wider in the dark so you can find me!
+Put the torch out, {0}! I'll show you how far I can get by feel.
+Me? I like a room that lets me hear the size of it first!
+I'm in, {0}, if I get to try every door that says keep out!
+Lovely! I've had my shield up since breakfast and it's getting bored.
+Leave it to me! You'll know how many there are by how long I keep yelling.
+
 ~ reply travel
 Long trip? Pah. I'll run it faster than you can plan the stops.
 Long road ahead? Pah! Got any monsters to charge at? Let's go!
+
+Far enough to wear out boots? Good! I've been trying to break these in.
+Take a bite for the road, {0}! I always remember mine halfway there.
+Safe miles, friend! Give the far end a good stomp when you get there.
+I'm in! If I get ahead, shout my name. I'll think there's a fight.
+Lead on, {0}! I make a fine rear guard when somebody reminds me where the rear is.
+Aye! I get to jump the first ditch. You can tell me how deep it was.
+Find a hill, {0}! Tell me what you see before I come charging up the wrong one.
+Turn round! Anything look familiar from the other side? That's how I find half my roads.
+Hold still and shout! I'll follow the loud bit. [if group_size >= 2]
+Good thing you told me! I'll have my shield up before I start waving.
+Keep close, {0}! Anything in the hedge can come out and meet me first.
+I like a road that makes me earn the other end!
+Give me a breath to get my legs under me, then I'll take point. [if health < 30]
+Far sounds good! I just broke these boots in and they owe me miles.
+Climb that rise, {0}! I'll yell from the road till you spot me.
 
 ~ reply grinding
 Grinding one spot? Lovely. I'd wake up the whole map instead.
 Three camps? That's not grinding, it's a charge! THERIOUS THAAAM!
 
+Mind if I do the first pull? I could use a brisk start!
+Pick a spot with a good echo, {0}. Makes every win sound twice as big.
+Good hunting! Tell me which ones put up a fight worth the walk.
+Going grand! I'm up to eight, and I'm having the ninth right now. [if in_combat]
+Busy! My shield's got a new dent and I've already named it after the spot.
+Made a level! I was so busy swinging I nearly missed the good bit. [if recent level_up]
+Bored? Pick one you can see from here and guess how loud it'll be.
+Let's go over the ridge! I've had enough of knowing what comes next.
+I'll race you to the next camp! First one there gets to pick the ugly one.
+Give the pack a head start, {0}! Make a sport of it.
+Pick one with a limp and race it! Give it a good lead.
+
 ~ reply grumble
 Fine, {0}, I'll stop charging. For about two seconds. Ha!
 Grumble all you want, {0}, but a good charge fixes everything! CHARGE!
+
+That brute made me use both feet to stop sliding!
+Aye, {0}! Even my shield sounded glad when it was over.
+Tough? I ran out of breath before I ran out of insults!
+Sit a spell, friend! I'll walk a lap for each of us.
+Take the soft patch, {0}! I tried the rock and the rock won.
+Close your eyes, friend. If you hear my boots, I'm just pacing. Probably.
+Park yourself a minute, {0}. I'll do the stomping for both of us! [if not in_combat]
 
 ~ reply smalltalk
 Lovely chat, {0}! Shall we talk standing up? I'm nearly standing.
 Mister Skippers was braver than most, you know. Followed me everywhere, right into danger.
 
+Wind like that could carry my battle cry clear over the hill!
+Clear sky tonight! I could count those stars if they'd hold still. [if time_of_day night]
+I've got a pebble in my boot, {0}! It's been farther than most folks.
+Go on, friend! I can listen without moving anything but my eyebrows. Watch!
+Good day for a charge! In a headwind I just lean farther forward.
+If it rains tonight, I'm picking the biggest puddle to fight in! [if time_of_day evening]
+I like a good chat, {0}! It gives me time to kick the stones out of my boots.
+
 ~ reply agree
 Right? {0}, you get it. Everyone else thinks I lost, which is silly.
 CHARGE! Agreed means you're in! Lead the way, friend!
 
+Good! I was about to say it louder, and I was already pretty loud.
+Knew I liked you, {0}! That just saved me a whole argument.
+Ha! If sense made a noise, it'd sound like us right now.
+That's settled! Look at me, settling things without breaking a stool.
+Then we're on! I was keeping one foot still for your answer.
+Splendid! I'll remember my bit. Tell me yours while we run.
+Say yes that loud next time too! It's much better than a countdown.
+Ha! I knew you had good sense. You've got exactly as much as me!
+That settles it! I was halfway up before you said yes.
+
 ~ reply quote
 {0}, you said something famous there! I'd shout back, but I'm busy shouting already.
+
+I know that bit! I always shout advice right before it goes wrong.
+Now there's a line worth carving in a shield! Can you carve big?
+That's the bit I remember too! The speech before it took forever.
+You did the voice! Give me the next part. I want to do the echo.
+Ha! I know that bit. I always shout back when it gets to my favorite part.
+I've heard that one! My turn, {0}. I have the high ground!
 
 ~ opener dungeons
 Dungeon! Someone said "let's map it first." Too late, I'm through the door!
 Stairs? Just a ramp to my charge! Down we go!
 
+I like a low dungeon ceiling! My battle cry comes right back down.
+Who's putting doors in these dungeons? I keep getting a lovely run up and then there's a latch!
+
 ~ opener zones
 Just got to {zone}. Chart says three dangers, I count fourteen. Fourteen is more fun.
 I charged across the whole of {zone} and didn't find a single chicken! Where are all the chickens?
+
+Wind's keen in {zone}! I'll race it and see which of us runs out first.
+Every path in {zone} looks like the short way if I run hard enough!
+Made it to {zone}! I like a place where my boots come back dirty.
 
 ~ opener xp
 Look, a {monster}! Kill number thirteen, and I'm not stopping.
 Level {level}! I counted every kill to get here. Mostly. Mostly is fine.
 That's twenty-six, right? No, wait, twenty-five. Twenty-six. Twenty-five. Twenty-six!
 
+I only needed a sliver to level, so naturally I went after the biggest thing nearby!
+One level higher! I'd better try the hill that threw me off last time.
+I've hit a new level and I'm already shopping for trouble!
+
 ~ reply banter
 THERIOUS THAAAM! Hahahaha! That joke was so good, even the wolves are howling with laughter!
+
+Aye, I go too soon! Somebody has to find out why we're waiting.
+Call it rushing if you like! I call it getting first pick of the trouble.
+I did think ahead once. My feet got bored and went without me!
+By one? Then my last one counted and I'm still coming for the lead! [if recent kill]
+Sure, they did it quicker. Did anybody two hills over hear about it?
+Good for them! Show me where they started and I'll have a go.
+Yell my own name too much? Fine, I'll yell yours next, {0}!
+I count out loud so the next one knows where it stands! [if in_combat]
+This scratch gets smaller every time I tell it! Want another look? [if health < 30]
+My boots always point at the door. Saves a turn when the talk gets long!
+Rubbish? A good charge can turn a whole day's sulking around!
+Try yelling your own name from a hilltop. Even the hill joins in!
+Big pulls are grand! Where else do you get that kind of welcome all at once?
+None before breakfast! That's the part of the day I keep records for.
+Let's see. I took a few breaks, and the ground started getting friendly. [if deaths_today >= 3]
+I've run out of fingers for counting tries. Good thing I've got toes!
+If they've had a rougher day than mine, save them the soft patch of ground. [if recent death]
+Oi, give them a minute! I've seen folk get up angry and do wonders.
+Better put me beside them, then. I make a fine big thing to lean on!
+You're looking at me and thinking it could be worse? I'll take that!
+This belt buckle is big because I've got a lot of belt!
+Laugh all you like! The plume tells which way I'm going before I do.
+The boots match where it matters, {0}. Both toes point forward!
+You're on! You pick the finish, and I'll try to hear it before I start.
+I'll take that bet! Hold my shield. Wait, do I need that for this?
+Small contest, big cheer! Give us a shout when I win, {0}.
+Good for them! Now tell me what they did so I can do it louder.
+None! I had a few warm-ups that ended sooner than I liked.
+You're on! Winner gets to shout the loser's name across camp.
 
 ~ opener classes
 {class} said to wait for the plan, but I was already charging! Plans are for boring people!
 A {class} would make a great charging partner! If they can keep up, that is.
 
+A {class} makes it look easy! I tried once and made it look loud.
+I saw a {class} fight once. Made it look easy, so I tried it louder!
+
 ~ opener gear
 Got a new set of gauntlets! Now I can run into more things at once!
+
+Listen to that ring! I bought a shield the whole hill can hear.
+Fresh edge on my blade! It goes through practice straw faster than I can stuff it.
+My breastplate's got a dent that fits my chin! That's a custom fit!
 
 ~ opener rvr
 CHARGE! The walls of this keep should be quaking by now!
@@ -184,6 +561,169 @@ CHARGE! The walls of this keep should be quaking by now!
 # --- Realm flavour: the old named lines from leeroy.dlg, one block per realm. ---
 
 # Midgard: TheriousTham, Troll Thane.
+There's a flag on that keep! I fancy the look of ours up there.
+I love a keep with its gate shut. Means somebody's waiting for me!
+Look at all those banners across the frontier! I hope they brought enough people to carry them home.
+
+~ reply trading
+Show me what you've got! I'll know if I want it when I try to lift it.
+I'd trade for boots with good grip. Mine do a fine job till I need to stop!
+Name your price, friend! I can count coin just fine when it stands still.
+Make me an offer, {0}! I can haggle all the way to the next fight.
+You can buy it! If I can get the buckle loose.
+How much? Enough to make me quit calling it my lucky one!
+Swap shields? Bang yours on the floor first! I want to hear it.
+Mine fits! It took three doorways to knock it into shape.
+Hand it over, {0}! I've always wanted gear I haven't dented yet.
+Deal, if I keep my boots! They know the way back.
+Rare, eh? I hardly care which pocket it's in.
+Keep it wrapped! Unless you already undid the knot.
+I only leaned in because the light's better over your shoulder!
+Hold it up, friend! I'll trade anything I can take off without sitting down.
+Rare, eh? I can walk right past it. Go on, hold it higher.
+
+~ reply orderfollow
+Lead on, {0}! I'll try to keep my toes off your heels.
+Your trail, your turns! I'll even take the slow ones.
+Right at your back! If you stop short, make yourself tall so I see you.
+Right behind you, boss! If you stop quick, tuck your elbows in.
+
+~ reply orderstay
+This spot's mine now! Even the ants have to go around.
+Go on, {0}! If you need to find me again, follow the loud bit.
+
+~ reply ordercome
+Made it! I took the last bit sideways. Did you see?
+I'm here, {0}! My cloak's still catching up.
+Made it, {0}! Give my boots a second to catch up.
+
+~ reply orderassist
+Same target? Good! I was getting jealous of all the attention it got.
+Show me which one's yours, {0}! I'll make it turn my way.
+I see it! Save me a patch of floor and I'll pile in.
+Same target as the leader! I'll be the second bad thing that happens to it!
+
+~ reply orderrest
+I'll sit! Somebody tell my knees they've won.
+Fine by me, {0}! My heartbeat can do the running for a bit.
+Fine, I'll sit! Somebody tell my knees we're doing this on purpose. [if not in_combat]
+
+~ reply orderleave
+I'll clear out, {0}! If you need me, I'm easy to overhear.
+Off I go! Somebody else gets to make all the footstep noise now.
+Fair enough, friend! I'll save you a wave from the next hill.
+
+~ reply orderpull
+I'll fetch the beast! Clear a little space for its bad temper.
+Right! I'll go introduce myself and let it insist on coming back.
+Watch the bend! I'll have it round there before it knows why it's running.
+I'll fetch it! If it brings friends, that's just good manners!
+
+~ reply orderno
+I'll pass, friend! I gave my word I'd stick by this lot.
+Beg your pardon, {0}! I can hold this gap. That'll have to do.
+Give that job to steadier hands! Mine would get far too excited.
+
+~ reply orderbusy
+Hold that thought, {0}! I've got both hands full of trouble. [if in_combat]
+Tell me when this brute quits swinging! I'd like to hear the end. [if in_combat]
+I'm still in the saddle! Ask me again when the horse's ears stop bouncing.
+Can it wait till I get off? This horse hears every shout as faster.
+
+~ reply ordernot
+That's a fine loud order! Get my leader to give it and I'll go.
+Save that voice, {0}! When it's your group, I'll hear you from the back.
+Nice bark, {0}! My group leader's the one I fetch trouble for.
+
+~ reply ordernotarget
+Pick a target, {0}! I'm about to come to the aid of a bush.
+Show me who's giving you trouble! My shield's up and my feet are going.
+I'm at your elbow, friend! Mark something before my swing gets there.
+
+~ reply orderfull
+Full health, full power! If I sit now, the bench gets all the exercise.
+Rest what? Every bit of me's ready, and my boots are getting bored!
+Full health, full power! Any more rest and I'll start growing moss. [if health > 99]
+
+~ reply orderaway
+Fine, I'm doing it, {0}! You'll hear my boots sulk the whole way.
+There! I did it exactly as asked, and I used my smallest stomp.
+Oh, I'll get it done! You can fetch your own grin.
+I'll do it, {0}! You can hear me sulk the whole way. [if mood cool]
+
+~ reply orderpullwhat
+Which one am I fetching, {0}? I've got room for a very bad answer.
+Name the big ugly one! Wait, that didn't narrow it down.
+Pick one for me to bring back before they all take my wave personally!
+Give me a target, friend! My good shouting breath is going to waste.
+
+~ reply orderpulleasy
+That one's grey! I'll fetch it, but I bet it fits in my pocket.
+I'm pulling it, {0}! You can finish tying that boot first.
+
+~ reply jokeask
+Why did I bring a ladder to a duel? I wanted the higher ground!
+What did I call the hole in my shield? A viewing slot!
+Why'd the skeleton stay out of the fight? I borrowed its spine for my shield!
+
+~ reply jokeguess
+That's the answer! I had a whole victory pose ready for when you got stuck.
+Good guess, {0}! I'll give you a hint after I've finished enjoying this.
+Blast! I gave that away with my eyebrows, didn't I?
+Ooh, I'll take that answer! It's got a better ending than mine.
+You got it! I was saving that last clue for myself!
+
+~ reply jokelaugh
+HA! I had a mouthful of bread and now so does my shield!
+Oh, that got me, {0}! I was ready for a completely different stupid ending.
+Stop, friend! I need one good breath before you do that again.
+Hah! Do that one again when I've got my helmet off. I nearly rang it!
+
+~ reply groan
+Oof! I felt that one in a tooth that was fine a moment ago.
+Well, {0}, you got me to make a noise. That's half a laugh, surely.
+I'd rather hear the whole plan again than hear that punchline twice.
+Nope! I opened my mouth to laugh and a groan got there first.
+Ugh! I've had bruises that took less time to go away.
+
+~ reply jokeback
+Try mine, {0}! I asked the smith for a lighter shield. I got a candle.
+My turn! What's got teeth on both ends? A sword I lent to a wolf!
+
+~ reply jokequit
+Enough! If anybody asks, I went looking for the punchline.
+I'm leaving that joke where it fell! Mind you don't trip over it.
+Three groans and my feet get a vote! They say I'm going.
+I'm off! If you tell the next one to a rock, give it a head start.
+
+~ reply jokereturn
+Back already! I meant to leave exactly one joke's worth of silence.
+That stomp was the first half of my entrance, {0}! Here's the rest.
+Miss me? Good! I meant to make you wonder whether I'd cleared the next hill.
+
+~ reply laugh
+Hah! I nearly dropped my shield!
+Oh, {0}, my ribs are going!
+Heh! There go my knees!
+Hahaha! Now I've got the battle hiccups!
+
+~ cheeky_reply greeting [if tone_down off]
+Well hello to you too, {0}! Now I've gone and forgotten my good entrance. [if mood warm]
+That's a warm welcome! I can feel it through the padding.
+Easy, friend! I only just got my swagger to fit through the door.
+Morning, {0}! Anyone else usually waits till I've had breakfast to make me grin. [if time_of_day morning]
+
+~ cheeky_reply grouping [if tone_down off]
+I'll save you a spot next to me, {0}! Mind the swing on this side. [if mood warm]
+There's room in my party! Took me a moment to say that with a straight face.
+You're asking me to group? Good! I was starting to wonder what the wink was for.
+I'll join your group, {0}! Save me a spot close enough to step on your toes.
+
+~ opener trading
+I tried haggling! The price went up every time I said how much I wanted it.
+Sold my spare shield! I can finally turn around without clearing a shelf.
+Rare, is it? Hand it here! I'll wear it where everybody can see.
+
 === midgard
 ~ ambient
 The stable master offered me a goat instead of a chicken. I said no. Then maybe. Then no. ...What's the goat's name?

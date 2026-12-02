@@ -18,53 +18,313 @@ One simply doesn't dive into gold, but if I could, I would. Just once.
 One simply doesn't discuss such matters in polite company. Oh, there it goes! That's worth a small fortune!
 Can't wait to get back to pressing the button. Such a soothing sound, the click of crafting.
 
+The finest sound at market is a rival saying they've sold out just as I open my stall.
+I like the little pause before I press the button. Long enough to admire my dedication.
+A good drop buys me an evening with my queue. An excellent one buys me breakfast at it.
+Some people keep a portrait over the mantel. I'd hang the receipt from my best sale.
+I like a buyer who pays in small coins. It makes a modest sale sound magnificent.
+That clasp is worth six gold if the pin's straight. Oh, do hurry up and land.
+Whenever I count my coins for pleasure, I put the smallest on top. It looks promoted.
+I slipped away to check the market during that fight. Judging by the shouting, I was missed.
+Someone put the stress on the wrong part of my name. I gave them another go at no charge.
+I paid for a new buckle this morning. The old one has suddenly acquired years of sentimental value. [if time_of_day morning]
+A chipped tooth and a strip of hide. I could make more selling the space they take up.
+Why does everyone say it's only a small order? As if I maintain a correspondence with small orders.
+I bought the last crate on the stall and sold it before the merchant took the sign down.
+At market I can spot a gilded buckle from twenty paces. I can spot the buyer from thirty.
+My purse has worn through three coat linings. I've taken to calling it a tailoring expense.
+I once made enough on a torn cloak to buy it a new lining. Naturally, I kept the money.
+Even the stallholders who dislike me save their best things for when I walk past.
+I wish someone would save me a seat. I'd even overlook the absence of a cushion.
+Sometimes I forget what I was saving for. The figure itself has become quite dear to me.
+It was lovely being asked along. I had an excellent excuse ready and everything.
+I do wonder if people remember what I say. Perhaps I should start printing it on receipts.
+I'm saving bent coins for a little display. They're the only ones I allow myself to take out.
+This little scale belonged to a merchant who rounded everything up. I bought it by weight.
+I'm keeping a list of every stall that owes me a favor. I had it bound with room to grow.
+Morning fog has swallowed the road. I trust it'll put it back without a delivery fee. [if time_of_day morning]
+Rain makes everything shine. I spent half a minute appraising a puddle.
+There's frost on the wall. Lovely edge work, considering nobody will pay for it.
+Dusk is flattering to my coat. At this hour you'd swear I'd bought it new. [if time_of_day evening]
+What a handsome view from this hill. They could charge for it if the climb were any shorter.
+When the brewer dismissed me, I asked for a reference. Apparently thoroughness was the difficulty. [once]
+I once auctioned off the washing up at home. The winning bid was that I should do it.
+On my first ferry I kept my eyes on the fare box. It was the only thing I trusted to stay afloat.
+The first spoon I whittled fetched a compliment from someone who thought it was a doorstop.
+I keep meeting people who ask my lowest price before saying hello. I give them my shortest hello.
+Some adventurers spend ten minutes dividing one copper. I respect the principle and resent the delay.
+I admire people who mend their own clothes. They can afford to look positively dreadful.
+The ones who insist they never haggle always want to tell me why the price should come down.
+I like the quiet ones who remember where everyone stood. They'd make excellent witnesses at a disputed sale.
+That last swing took the tassel off my sleeve. I rather think the sleeve looks dearer now. [cooldown 30m]
+My bolts drove it straight into the hedge. I suppose the hedge wants a share. [if recent kill]
+It waited until I'd stepped back before falling exactly where I'd been standing. Impeccable manners. [if recent kill]
+Half the battle was fought over a patch of mud. I wouldn't have taken it as collateral.
+I count my coins when it gets quiet. They have the decency to take turns.
+I had a look at the market while they finished the fight. Prices were up. So was everyone when I left.
+I do wish merchants would stop calling it a small fee. I know what several of them add up to.
+I loathe a drop that needs a story before anyone will buy it. Now I have to sell two things.
+I once talked a stallholder into paying me for the privilege of rounding down.
+I've been drawing up a seal for my letters. The wax costs more than most of the news.
+My ledger has a ribbon for the best sale I ever made. I move it whenever I can.
+Lovely morning mist. I can look down on the whole valley without seeing what anyone's wearing. [if time_of_day morning]
+I tried whittling a horse once. I got a better price when I called it a pear.
+That thing made a delightful noise when it fell. For a moment I thought it had pockets. [if recent kill]
+
 ~ reply greeting
 {0}! Lovely to see you. Are you carrying anything that sells?
 Good day, {0}. Do call me Lady. Well. Not yet. But practise saying it.
+
+Come closer, {0}. I keep having to wave at people who turn out to be fence posts.
+Well met, {0}. I've just put away my ledger, so you have the better half of my attention.
+What good timing, {0}. I've found a dry seat and only briefly considered charging for it.
+Ah, {0}. I was just deciding whether this counts as a social call. I might even stand up.
+Morning, {0}. I'm weighing yesterday's takings before breakfast puts ideas into my head. [if time_of_day morning]
+You're up early. I'm brushing the mud off my good boots with the brush I was sold as new. [if time_of_day morning]
+Come in, {0}. I'm writing the day's asking prices while my handwriting still looks kind. [if time_of_day morning]
+Give me a moment, {0}. I'm at the button, and I've just worked my way through breakfast.
+Since dawn I've been folding market notices. Mine goes on top, naturally. [if time_of_day morning]
+Very well, {0}. I made a tidy margin this morning and could still do with a kind word.
+Oh, splendid. I've been saving the good biscuits for company and nearly ate them standing up.
+Busy as ever, {0}. I did catch myself leaving a gap in my queue in case somebody called.
+In excellent form. All the same, I'd like one evening where I don't know what anything costs.
+I'm getting by in considerable style, {0}. Between us, I've been wearing the good coat for courage. [if mood warm]
+Well, {0}. Last I saw you that coat was new. Mine has been turned twice.
+I nearly let the ink dry in the well waiting to hear from you, {0}. Ghastly waste of ink.
+Look who's back. I'd put you down as a permanent absence, and I do hate correcting a ledger.
+If I'd known you'd be this long, {0}, I'd have rented out your place by the bench.
+Come in, {0}. By which I mean stand right there while I remember what a hostess says next.
+Morning, {0}. I'm sorting yesterday's takings. The silver gets the sunny spot until the gold arrives. [if time_of_day morning]
+It's been ages, {0}. I kept meaning to send word, then I saw what a courier charges.
+Back at last, {0}. I'd nearly forgotten how nice it is to hear my name without an amount after it. [if mood warm]
 
 ~ reply grouping
 I'll join, {0}. I take the loot that sells. You take the experience. Fair, isn't it?
 Group with you, {0}? Of course, if the monsters drop something worth selling. My queue will wait.
 
+Count me in, {0}. If there's a march, I'd like the position with the least dust.
+I'll come if we settle the shares before anyone uses the words family atmosphere.
+Room for me? Lovely. I travel light apart from the purse, which has its own ideas.
+Yes, {0}, on the understanding that a short outing ends while the stalls are still open.
+No healer? I'll come, {0}, if we pick fights my bolts can finish before anyone needs a bandage.
+I'll join if we all agree that retreat is a respectable way to save on repairs.
+How much did we save by leaving the healer out, {0}? I'd like to compare it with the potion bill.
+That's quite a party, {0}. I'll join if the person calling the pulls can speak over the introductions. [if group_size >= 4]
+A crowd that size ought to buy supplies at a discount. Let me do the talking at the stall. [if group_size >= 4]
+Put me down for a place, {0}. Any group this large needs someone who can make change. [if group_size >= 4]
+I'll come. With that many witnesses, perhaps my contribution will finally sound impressive in the retelling.
+Splendid, {0}. If anyone proposes a vote on every drop, I shall propose a closing time.
+Make room for me, {0}. I'd prefer the middle. Being flanked looks ever so distinguished.
+I'll come, {0}. Without a healer, I expect the retreat to be announced as an early departure.
+A group without a healer? I'll join, {0}, but I'm putting a potion in my good pocket.
+That many? I'll join, {0}. I do enjoy an entrance with witnesses. [if group_size >= 4]
+
 ~ reply trading
 Craft it for you, {0}? My queue is full. It has been full since I started crafting.
 Craft it for you, {0}? The celestial alignment is off. One simply cannot craft during an imbalance.
 
+Set it down where I can see it, {0}. I bargain better with both hands on my purse.
+Would you take part payment in praise? I have something quite gracious prepared.
+I'll hear your offer. Give me the price before the adjectives, while I can still afford it.
+You've just found something, haven't you? Wipe the mud off before we start calling it antique. [if recent loot]
+Which piece caught your eye, {0}? I'll try to remember what I wanted for it before you admired it.
+Some of this is for sale. The rest is there to make the prices look modest.
+I can wrap it nicely. Bring your own string and I'll even tie the bow.
+Try mine on first, {0}. I'd like one last look at it without the repair bill attached.
+I'd swap if yours has more pockets. I measure an upgrade by how much it can carry home.
+Let me see where the straps are worn. New buckles are very good at flattering old leather.
+Keep the gear you just found until you've worn it once. I make my best deals with disappointed owners. [if recent loot]
+Rare? How inconvenient for you. I could take the trouble of owning it off your hands.
+Put it over there, {0}. A little nearer. Goodness, I can hardly see it from here.
+I'd need to examine it for flaws. If there aren't any, I can probably think of one.
+Should you ever sell it, I know a buyer of excellent standing who happens to be standing right here.
+Fresh out of the mud, is it? I'll fetch a cloth for it. For you, obviously. [if recent loot]
+Lay it out, {0}. I'll need to see the part of the bargain you keep folded underneath.
+You can buy it, {0}. I was keeping it for a special occasion, and your purse looks festive.
+
 ~ reply abuse
 Careful, {0}. I could buy this whole conversation and throw it away.
+
+Put that in writing, {0}. I've been looking for something to wrap the cheap stock in.
+Useless is a harsh appraisal from someone who hasn't even turned me over to check the mark.
+How fortunate, {0}. I was worried you'd be sending me a list of errands.
+My dear reputation will have to endure the loss of one customer.
+I'll take that under advisement, {0}. That's the drawer where I keep the bills in dispute.
+Certainly, {0}. Shall I put the silence on your account?
+I was coming to the end. You've bought yourself a rather longer middle.
+I'll lower my voice once my bolts have had their say. [if in_combat]
+Very well. I shall give you the sort of silence one gets from expensive furniture.
+Annoying? I prefer persistent. It looks considerably better on a receipt.
+You noticed every word, {0}. I usually have to repeat the good bits.
+If my voice carries, imagine the money I've saved on notices.
+Certainly, {0}. Shall I take the cost of the silence out of your share?
+How observant, {0}. Most people need a second conversation before they can afford an opinion of me.
+I could be less particular, {0}, but then who would notice when you were being overcharged?
 
 ~ reply joke
 Very good, {0}. I'd laugh, but laughing is free, and I don't do free.
 Ah, laughter's a currency none of us can mint. That joke, {0}, would sell for a copper at best.
 
+Ha! I'd give that nine marks. The tenth can stay in reserve for your next one.
+Oh, that's rich. I'd rate it above any joke I've actually paid to hear.
+I tried to keep a straight face and failed. Top marks for making me spill my tea. [cooldown 30m]
+Ha, yes. I was laughing inwardly first. It's the more refined order of things.
+Delightful, {0}. Who else has heard it? I'd like to see which bit gets them.
+Oh, very clever. I could explain it, but then I'd be doing your work for you.
+I caught the subtle part immediately. The obvious part is taking its time.
+Ugh. That pun ought to pay for the wear on my teeth.
+I'll give you a moment to take that back before it lowers the tone of the entire road. [cooldown 30m]
+Ha! A nine, {0}. I'd give it a ten if I thought I could tell it better.
+Oh, very clever, {0}. I always leave a little pause before laughing at the expensive sort of joke.
+Ugh, {0}. I felt that in a tooth I paid good money to have seen to.
+Mercy, {0}. I can hear the other half of that pun coming, and I'd like to buy it off.
+
 ~ reply compliment
 A compliment, {0}? Most people only ask me for a loan. Thank you. Truly.
 Compliments, {0}? Such generosity should have witnesses. Would you say it again in front of my vault?
 
+You noticed the work, {0}. I usually have to lay out the finished pile before anyone looks.
+That's kind of you. Would you mind saying it while I look modest? I need the practice. [if mood warm]
+I make it look easy on purpose. Lovely of you to see what that costs.
+How observant, {0}. I turned my good cuff outward for precisely this sort of occasion.
+Is it the cloak? I talked the seller down so far I felt obliged to wear it well.
+You've caught me on a good day. Even my collar has agreed to stand up straight. [if time_of_day day]
+That's kind. I can now stop checking my reflection in every polished shield.
+I enjoyed it too, {0}. I nearly forgot to open my bag when we stopped.
+You made it easy to join in. I had a splendid speech prepared and everything. [if mood warm]
+I'd take another turn with you. There, I've said it before I could work out what it was worth.
+That means a great deal. I usually know exactly how much a great deal is.
+I do take some trouble over it, {0}. How lovely of you to notice before asking the price.
+I'm glad you think so, {0}. I've been wearing the good side of this cloak out all day.
+
 ~ reply help
 Help, {0}? My fee is pure profit, but I'll waive it just this once. Just this once, mind you.
+
+Lead me in, {0}. I'd like a little warning before my good coat becomes my everyday coat.
+Point it out, {0}. My share can be first refusal on anything we find under it.
+Give me a crowded market and I'll find the best buyer. Ask me to remember their name and I'm sunk.
+My bolts are very well placed, {0}. My feet take rather longer to arrange.
+I can keep my queue going for hours. Put me in a receiving line and I forget how to bow.
+Prices come to me at a glance. I need both hands and a quiet room to fold a parcel neatly.
+One more press of the button, {0}. Then you've got me until my tea goes cold.
+Let me seal this parcel and I'll come. I paid for the wax and intend to leave an impression.
+I'll finish writing this price down first, {0}. In a hurry my sevens look like charitable donations.
+Point me at the troublesome one, {0}. I like to know which damage I'm paying to mend.
+I'll send my bolts in now, {0}. If you tell the story later, I'd like a speaking part. [if in_combat]
+Get behind me, {0}. I'll help, and you can tell me which pocket I put the potion in. [if health < 30]
 
 ~ reply banter
 {0}, being thrifty is not greed. It's sound investment strategy.
 
+A tight purse, {0}, is a purse that makes a lovely solid sound when I set it down.
+I can let a copper go whenever I like. I prefer to give it time to say goodbye.
+Extravagance runs in my family. I once bought a second spool before finishing the first.
+If I look pained when I pay, that's because I remember how cheerful the coin was coming in.
+Did better at what, {0}? I like to know which column I'm supposed to be sulking over.
+I concede the performance. I shall recover my dignity by taking a very leisurely bow.
+They earned it. I can say that quite readily now my teeth have unclenched. [if mood warm]
+If they can do it twice, I'll ask for a lesson. I'll bring my own chair to keep the fee down.
+I count at odd moments because at the usual moments people try to join in.
+Of course I check the drop before I pick it up. Bending ought to pay. [if recent loot]
+The button and I have an understanding, {0}. It never asks whether I have plans.
+I straighten my cuffs before a fight because I like to give witnesses something accurate to describe. [if in_combat]
+My queue has excellent manners. It waits its turn and never comments on how long I've been sitting.
+Say that after you've watched a whole stack finish, {0}. I find the last press positively ceremonial.
+I happen to enjoy watching little piles become big piles. The little piles seem quite keen as well.
+Twice. I was magnificent on the third attempt, once I remembered what I'd come for.
+I lost count at four, which is a fifth failure if you're being tiresome about it.
+Since breakfast? One. I should warn you I took breakfast very late.
+Six by your tally, {0}. I gave myself a point back for landing with my cuffs clear of the mud.
+I'd rather you praised me on my own merits, {0}. I'm happy to supply a list.
+If that's meant to cheer me up, I'd hate to see what you bring to a sickbed.
+Compared with someone who's lost everything, I should hope I make a decent showing. I brought a purse.
+The hat looks splendid from the front. I advise you to remain there.
+Silly is what it would look like at full price, {0}. I can carry it off at a discount.
+You try standing in a crosswind with your hem full of loose change.
+I dressed to be seen at a distance. You've come rather close and spoiled the effect.
+You're on, {0}. I shall want a rematch if my victory is too narrow to boast about.
+Name the stakes. If we're playing for pride, I'll bring a modest amount.
+I accept. Let me finish counting my coins so my attention isn't unfairly divided.
+Give me a moment to get clear of this fight. I prefer to lose at one thing at a time. [if in_combat]
+They did better? How lovely for them. How long must I look pleased?
+Rubbish? Every click of that button is a little noise my gold makes on its way to work.
+Twice, if we count the mishap I had the good sense to do without witnesses.
+Poor thing. Tell me what happened, {0}. Quietly, in case I feel moved to contribute.
+I accept. We can shake on it as soon as you've shown me the prize.
+
 ~ reply travel
 Lead on, {0}. As long as the road doesn't go near deep water.
+
+How far, {0}? I measure distance in the number of meals I have to buy off strangers.
+Take the good socks. The road is a dreadful place to discover what you saved on.
+If you pass a busy market, remember what people are buying. I'll trade you the news from here.
+I'd see you partway if I could get back before candlelight. Those things cost money. [if time_of_day evening]
+I'll come, {0}. If anyone asks, I'm inspecting the road at my own expense.
+Yes. You pick the route and I'll decide which hills are an affront.
+Gladly. I like to walk on the side where my purse doesn't bump yours.
+Show me your map, {0}. I'll turn it the right way up free of charge.
+Back to the last fork. I remember it because somebody left a perfectly saleable buckle there.
+Which landmark did you pass? Give me a description and I'll waive the fee for guessing.
+Stay put, {0}. It costs me half as much walking if only one of us wanders.
+Look for my torch. I bought the cheap ones, so do make an effort to see it. [if time_of_day night]
+Dangerous, you say? How dangerous in gold, allowing for whatever the danger drops?
+I'll take the wider road. A little extra walking has never sent me a repair bill.
+Keep an eye on the bends, {0}. I'd rather any ambush paid for the element of surprise.
+At this hour I'd take the road with lanterns. Let someone else pay to light my way. [if time_of_day night]
+I'll come, {0}. If there's a toll, let me do the talking and you do the looking offended.
 
 ~ reply farewell
 Goodbye, {0}. Do call me Duchess when you tell people about me.
 Goodnight, {0}. I admit, the company was more profitable than the loot tonight. Or was it just the company? I'll let you guess which one sold better.
 
+Fine scrap, {0}. I was halfway through pricing the retreat when you turned it around.
+That went splendidly. I had cause to duck exactly once, and I did it with distinction.
+Off you go, then. I'll be telling that one with my part slightly enlarged.
+Sleep well. I've got my queue and a candle I intend to get every inch out of.
+I'll tally today's takings, {0}. If they come up short, I'll count them more encouragingly.
+At this hour I'll mend my cuffs. The good side of the thread goes where people can see it. [if time_of_day night]
+Rest easy. I'm going to practice signing my name large enough to make a receipt look important.
+Of course you have to go. I was just about to become terribly busy myself.
+Already? I mean, naturally. I wouldn't dream of detaining someone without an appointment.
+Go on, then. I'll stand here looking as though I meant to stop here anyway.
+I did rather think we'd get another round in. I'll have to find someone else to admire my aim.
+Tomorrow suits me, {0}. I'll leave an opening in my very imposing schedule.
+I'll be looking out for you. That's a courtesy I generally reserve for overdue payments.
+Splendid. If I find a good hunting spot before then, I'll practice looking surprised when I show you.
+Come by in the morning. I'll lift my finger off the button for the occasion.
+Splendid fight, {0}. I'd shake your hand, but mine's still trying to close around the proceeds. [if recent loot]
+
 ~ opener xp
 Levels are lovely, but coins whisper my name.
+
+Every new level makes the old one sound like something I bought on clearance.
+I like levelling just before a sale. I stand a little taller when I name my price.
+The next level is within reach. I can tell by how grandly I'm discussing it before I've earned it.
 
 ~ opener dungeons
 A boss is just a walking treasure chest, waiting to be looted.
 
+Dungeons do wonders for my manners. I always let someone else go through the door first.
+I know a dungeon run has gone well when I start wishing I'd brought smaller provisions and a bigger bag.
+The echoes in a dungeon make me sound like I have an entourage. I try to walk slowly.
+
 ~ opener fun
 My idea of fun is spotting a rare drop, and knowing it'll be worth more by tomorrow.
 
+Sometimes I wear my best cloak to count inventory. The account books are very discreet about the occasion.
+On a slow evening I practise signing receipts with a flourish. The flourish costs more ink than my name.
+I save the crispest wrapping paper for my own parcels. I do enjoy being somebody's favourite customer.
+Between presses of the button, I try to peel an apple in one strip. My crafting has produced considerable peel.
+My favourite seat at the inn is by the stairs. Every set of footsteps might be coming to see me.
+I keep one crooked copper for scratching tallies. It's the only coin I let do manual labour.
+Sometimes I take my tea out of the good cup and don't even wait for company.
+
 ~ opener classes
 Every {class} ought to dabble in crafting, for pure profit. My advice is available, at a fee, of course.
+
+I see we have a {class}. Do I budget for a brisk outing or a chair?
+Someone tell me what a {class} does before I put the wrong accomplishment in my toast.
+The {class} can have the front spot. I like to make my entrance after the expensive part.
 
 ~ opener life
 Three roommates and one sink. Nobody ever washes the pot. It's always the pot.
@@ -75,32 +335,400 @@ Tried to lend a coin to a roommate and asked for it back the same day. They neve
 # Off-game (the player): own lines, for a later [ooc] switch.
 Sorry, missed that. Headset's only got one ear left, and it's the wrong one.
 
+At the brewery, I called it quality control. They called it opening another cask without permission.
+My roommates asked whose turn it was to wash up. I offered to take the minutes.
+I tried whittling a spoon. I now own a very handsome wedge for an uneven table.
+
 ~ ding
 Level {level}. My prices just went up with me.
 Congratulations to me, of course. My rates will reflect the increased demand. One simply can't be too careful with profit.
 
+Another level. I'll put it in my ledger under assets and see if the sums look any happier.
+There it is! I spent all morning looking dignified, and one new level has me hopping.
+New level, same queue. I had rather hoped the button would address me differently.
+Up a level. I'll leave a pause for applause, which I find costs absolutely nothing.
+
 ~ grats
 Grats, {0}! Now, what will you spend it on? I'm selling.
+
+Well earned, {0}. I'd applaud properly, but one hand is holding the good biscuits for you.
+A new level for {0}! I was saving this cheer for a sale, so you know what it's worth.
+Look at you, {0}. I saw how hard you worked for that, and I usually only notice the takings.
+Let {0} choose where we stop to celebrate. I'll even sit somewhere without a view of the market.
+Lovely work, {0}. I was watching for drops and still looked up in time to see you level.
 
 ~ own_death
 Dead. My purse is fine. My pride is not.
 A lady should never be found sprawled like this. My purse is intact, at least.
+
+I had a bolt ready. Apparently I was saving it for an occasion with fewer teeth.
+If anyone asks how I died, I'd like the account to begin with how well I was doing.
+So much for my emergency potion. I was keeping it for a proper emergency.
+So much for a dignified exit. I didn't even get to finish looking unimpressed.
 
 ~ other_death
 {0}! Get up, you were carrying my share.
 {0} fell? I'll guard your loot, naturally, for a modest consideration. It's pure profit, you see.
 {0} fell. Up you get, and here, have this potion on the house. Just this once, you lucky duck.
 
+Down you go, {0}. I'll stand between you and the spectators. A little privacy ought to be free.
+Stay with me, {0}. I was just about to say something nice, and I refuse to waste it.
+Someone fetch help for {0}. I've a gold piece for whoever makes me look needlessly worried.
+Stay where you are, {0}. I'll go for help, and for once I won't stop to haggle.
+Oh, {0}. I'll stand here a moment. I know what it's like when everyone rushes past.
+
 ~ drop
 {item}! Sell it in town, or sell it to someone who doesn't know the price? Decisions.
 Ah, the {item}! Pure profit. That sells, you know. I can name the merchant who'll snap it up.
 {item}? That sells for almost nothing. One simply can't keep a full vault on such losses.
+
+Oh, {item}. I had a very gracious speech prepared about sharing, and suddenly I can't remember it.
+The moment I saw {item}, I stood up straighter. Even my posture knows a promising find.
+I've got {item}, and for once the ridiculous walk out here can go under expenses.
+Fancy finding {item} in all that mess. I'd have put it on a clean cloth myself.
+I'll show {item} to two merchants at once. I do enjoy watching professional courtesy wear thin.
+Tonight I'll put {item} beside my queue. I like to see what paid for the next press.
+First I'll wrap {item} properly. Buyers do like to feel they're opening something better than I found.
+Of course it's {item}. I wore my good cloak for this hunt, and even the mud dressed better.
+I cleared a space in my pack for something special. {item} can have the corner by the crumbs.
+I had such plans for the proceeds. I suppose {item} could hold the ledger open.
 
 ~ cheeky_reply banter [if tone_down off]
 {0}, a lady doesn't answer that. A lady sends a bill.
 {0}, really? That sounds like an absolute loss. How much did you waste on that foolishness?
 
 # Midgard: Muckaduck, Norseman Runemaster, from Jordheim. Runes; she likes how the rune lines look, like a ledger.
+I shall take that in the most respectable sense, {0}. It requires rather a stretch.
+How fortunate that I was looking directly at my ledger when you said that.
+Go on, {0}. I'm curious to see whether the rest of that sentence can rescue the beginning.
+Goodness, {0}. Shall I give you a moment to put that sentence back in its case?
+I heard both meanings. The respectable one could do with a little polishing.
+
+~ reply thank
+That was a small favor, {0}. If anyone asks, I was on my way somewhere lucrative.
+Save your breath, {0}. I helped because watching you struggle was taking up my whole afternoon.
+Think nothing of it. I was due to do something that wouldn't fit in a ledger.
+Gladly, {0}. It trod on my hem, and I felt the matter needed settling.
+The pleasure was mine. It stopped just short of crushing something I could sell. [if recent kill]
+Very civil of you, {0}. My bolts usually get a complaint from whichever direction I point them.
+You can thank me by telling the story from the bit where I look composed.
+Keep it, {0}. I got more pleasure from your face than I would from another hour at a stall. [if mood warm]
+You're welcome. I expect to see it looking well used and hear that it was frightfully expensive.
+Consider it a gift, {0}. I even crossed out the amount before I wrapped it.
+Barely stirred myself, {0}. I'd already rolled up my sleeves, and it seemed a shame to waste that.
+Keep it, {0}. I wanted to see your face when you opened it. I've had my share.
+
+~ fallback
+Pardon, {0}. I got the beginning and nodded rather too confidently.
+Could you repeat that? The last word escaped before I could put a value on it.
+Try me again when my bolts stop drowning you out. [if in_combat]
+I'd ask you to speak up, but I suspect I was the one rustling the coin purse.
+Would you mind starting over, {0}? I gave your first sentence the attention meant for your second.
+Somewhere in all that I lost the thread. Tell me what you'd give for a good cloak.
+You've brought me to the limit of my education, {0}. Fortunately I can still price a buckle by touch.
+I could pretend that made sense, but I'd rather know what you just picked up. [if recent loot]
+My mind has taken refuge in my queue. I was rather hoping you'd ask how it's coming along.
+Let me put the matter in terms I understand. Who pays, and when?
+If that's directions, I'm lost already. Is there a merchant at the end of them?
+After a fight like that I can follow one subject at a time. Tell me what the loot will fetch. [if recent kill]
+Say that again, {0}. I caught just enough to agree to something expensive.
+Would you repeat that? I was counting under my breath and gave your last word a number.
+Once more, please. This battle is doing dreadful things to the acoustics. [if in_combat]
+
+~ reply grinding
+Pick a spot where the monsters come to you. I'd charge them for the convenience if they carried coin.
+Good hunting. May they carry small things that sell for more than large things.
+If you're settling in, I'll bring my bolts. I've been looking for a way to earn my next hour at the button.
+I just got something worth wrapping separately. The rest can scratch each other. [if recent loot]
+Slowly enough that I've started judging monsters on how politely they queue.
+My bolts are doing brisk business. I only wish the customers came with deeper pockets.
+Try guessing what the next one drops, {0}. I award myself imaginary gold when I'm right.
+I break it up by taking the long way around once. After that the short way feels like a bargain.
+Bored already? I've a button waiting at home that will make this seem positively social.
+Give yourself one more pull. I like to quit while I still have enough dignity to call it an early finish.
+While you're out there, {0}, see which ones carry purses. It'll save me an afternoon.
+Slowly. I had time to work out what the monster owed me while it was still hitting me. [if in_combat]
+Once I start naming the monsters, {0}, I know it's time to find something that sells.
+
+~ reply question
+Certainly, {0}. I can give you the answer now and put the hesitation on someone else's bill.
+I'm quite certain. I'd stake a silver on it, if you'd be so good as to supply one.
+That falls outside my area of expertise, which I've just had the good sense to narrow.
+I'll give you the official answer as soon as I've found somebody official to ask.
+Try the next merchant, {0}. They make up numbers all day and hardly ever blush.
+I could offer you a guess, but it would come with a very fetching no refunds policy.
+Certainly, {0}. I've been asked that before, and the second opinion cost more than mine.
+I know the answer. Give me a moment to put it in words that sound suitably expensive.
+
+~ reply grumble
+That fight went on so long I started wondering what my queue was doing without me. [if not in_combat]
+Agreed, {0}. I used enough bolts to feel personally invested in that thing's estate.
+The next time something hits that hard, I'd like it to introduce itself with a deposit.
+Sit a minute, {0}. I'll find us a rock with a back and call it furnished.
+Go ahead and yawn. I'll take it as a very economical round of applause.
+At this hour even my queue can wait. There, I've said it where the button can't hear. [if time_of_day night]
+You're barely upright. Take this potion before I remember what I paid for it. [if health < 30]
+That was vicious. I owe my boots an apology for what I asked of them. [if health < 30]
+
+~ reply smalltalk
+Fine weather for drying boots, {0}. I've been pretending that pair by the road isn't mine.
+A breeze like this makes me glad I keep my accounts on heavy paper.
+The evening's lovely. I'd put chairs out if I could trust people to bring them back. [if time_of_day evening]
+Rain puts buyers in a hurry. My best sales have been to people with one wet sleeve.
+I'm fond of a bright morning. You can sort copper from gold without paying for a candle. [if time_of_day morning]
+I've been practising a gracious wave. So far I've only managed to get a merchant's attention.
+My purse squeaks when I open it. Greasing the clasp might encourage me, so I leave it.
+Stay and talk a little. I had quite a good reply ready and absolutely nobody to give it to. [if mood warm]
+I do like a chat with you, {0}. Somehow I never end up checking the clasp on my purse. [if mood warm]
+
+~ reply agree
+Exactly, {0}. I had a second argument ready, so you've saved me a surprising amount of breath.
+How refreshing to be agreed with before anyone asks what it's worth.
+Would you mind saying that a little louder? I rarely get witnesses.
+There we are, of one mind. I'm pleased to find out mine is good company. [if mood warm]
+Splendid. I'd budgeted for persuasion, so we're already ahead by one speech.
+Off we go, {0}. I'll look purposeful so nobody asks how recently I thought of this.
+Then it's settled. If anyone asks whose idea it was, see how it turns out first.
+Good. I can stop drawing arrows in the dirt before somebody asks me to explain the small one.
+Come along, all of you. For a party this size I should have arranged a ribbon to cut. [if group_size >= 4]
+Exactly. I had a whole speech ready, {0}. You've just saved me the trouble of remembering it.
+Splendid, let's go before I think of a more economical plan and lose my nerve.
+
+~ reply rvr
+Off to the frontier? I'd wish you glory, {0}, but I've yet to find anyone who buys it.
+Go well. I'll save my grand account of your victory until you've come back to correct it.
+I'd come if the quartermaster took dents in part exchange. I've quite a collection.
+Take an extra potion. I'd sooner hear what happened than have to pay someone to tell me.
+An enemy keep? They've gone to a great deal of trouble to keep me from seeing the furnishings.
+Let's look from here, {0}. A view of the battlements should come free.
+Count the banners while I count the windows. I like to know how many people can see me leaving.
+How many, {0}? I need to know whether to stand my ground or call this an inspection.
+They're coming here? I haven't even had time to decide which of us looks like the host.
+Get behind me until you've had a potion, {0}. I can afford to look brave for a moment. [if health < 30]
+I'm already occupied. If the next lot insist on cutting in, I'll charge them for the privilege. [if in_combat]
+Famous, are they? I wonder how much of that reputation they paid to have carried ahead.
+I'd like to see them in action, {0}. There's only so much you can learn from someone else's running.
+Get their signature if you like. I'd prefer it on a promise to keep their distance.
+An enemy keep this close? I wonder how far from the walls their quartermaster takes lunch.
+How many are coming, {0}? I can afford to look dignified up to about five.
+Famous over there, are they? I wonder how much they'd pay to keep the story of losing quiet.
+
+~ reply dungeon
+I'll come, {0}, if we stop long enough to see what the last party walked past.
+Certainly. I'd like the middle of the party, where one can make an entrance without going first.
+Count me in, provided we turn back before the torches start costing more than the loot.
+With this many of us, I'll come if someone can count heads without counting the same helmet twice. [if group_size >= 4]
+Dangerous is one thing, {0}. I'd like to know whether it's dangerous all the way down.
+Let's spend a torch finding out. I'm prepared to risk that much capital.
+Anything that leaves claw marks at shoulder height can have right of way.
+I have a very dignified retreat prepared. Kindly leave enough room for it.
+Hold at the entrance a moment. One potion now is cheaper than sending someone down for your purse. [if health < 30]
+I'll scout, {0}. If I come back at a run, you may take that as the short report.
+Give me a moment to stow my coins. I refuse to announce myself in small change.
+I'll go as far as the first corner. Anything beyond that is a second engagement.
+You wait here. If there's anything worth carrying, I'll come back with a much higher opinion of teamwork.
+Once this fight is done, I'll scout. I'm already giving something my undivided attention and several bolts. [if in_combat]
+I can bear the dark, {0}. It's paying full price for a torch that makes me hesitate.
+Dark places are wonderfully flattering. My boots look new and I look as though I meant to come.
+I don't mind the dark itself. It's when the dark has stairs that I start to have terms.
+My purse feels exactly the same in the dark. I find that rather cheering.
+Ask me again when the torch goes out. You'll find I can answer from a surprising distance.
+I'll go down with you, {0}, if we agree now which way counts as out.
+Dangerous, you say? I'll leave enough gold outside to give myself a reason to come back.
+Afraid of the dark? I can tell a silver from a copper by sound. Darkness inconveniences the other party.
+
+~ reply quote
+I know that one, {0}. The glass slipper always struck me as a dreadful choice for stairs.
+Ah, the yellow brick road. I'd have taken a shorter route and sold the directions.
+All that fuss over a ring. I'd have asked whether the inscription affected its resale value.
+Ah, Casablanca. Here's looking at you, {0}. I hope you're looking at the price tag.
+The Tempest, lovely. We are such stuff as dreams are made on. I prefer mine payable in gold.
+I've heard that bit from The Princess Bride. I'd have charged for the explanation of just how conceivable it was.
+
+~ reply orderfollow
+Right behind you, {0}. I'll try to make it look as though I arranged the procession.
+Lead on. If I slow down, it's because something on the ground has made a persuasive offer.
+I'll match your pace. I only charge extra for an undignified trot.
+Understood. You may have the first look round each corner as a courtesy of rank.
+
+~ reply orderstay
+I'll hold this spot, {0}. Should anyone ask, it's reserved under my name.
+Very well. If the ground wants me standing here all day, it could at least provide a cushion.
+I'll keep watch. An empty patch of road is the first thing I've guarded that nobody wanted valued.
+
+~ reply ordercome
+You called, I came. I do hope somebody saw how elegantly I cleared that puddle.
+I'm beside you now. I took the shortcut, and my boots will be billing me separately.
+Here I am. I took the short way, so you've got me before I've had time to think better of it.
+
+~ reply orderassist
+Your target it is, {0}. I'll put my bolts down as a contribution in kind.
+I'll add a bolt when you strike. Do try to look pleasantly surprised.
+Same target, understood. For once my attention can be bought without so much as opening a purse.
+I'll put my bolts where you're pointing, {0}. You can name it on the invoice.
+
+~ reply orderrest
+I'll sit a moment, {0}. Even a velvet cushion ought to earn its keep.
+Very wise, {0}. I can mend my dignity sitting down, and there's no charge for that. [if health < 30]
+I'll take a seat. I do hope this counts as an official recess.
+I'll sit a moment. This stone has all the comforts of a rented chair and fewer obligations.
+A breather sounds lovely, {0}. I might even unclench the hand that isn't holding my purse.
+
+~ reply orderleave
+I'll leave quietly, {0}. A formal procession would cost more than the occasion warrants.
+My place is yours to fill. Do tell the next arrival I kept it in excellent condition.
+Off I go. I was enjoying myself enough to forget to count the drops.
+
+~ reply orderpull
+I'll pull it with a bolt. I find they answer those quicker than written invitations.
+Leave the pulling to me, {0}. I'll see if I can bring it round with the saleable bits intact.
+I'll bring it in. If it brings guests, I shall be deeply offended by the breach of etiquette.
+I'll pull it, {0}. I do like a delivery that comes straight to me.
+
+~ reply orderno
+Thank you for thinking of me, {0}. I shall have to disappoint you at no expense.
+I'd prefer to decline while we're still speaking pleasantly. It's cheaper than a quarrel.
+I'll decline, if you please. I've already spent my allowance for bad ideas today.
+Do excuse me, {0}. I'd rather owe you an apology than owe the healer a favour.
+
+~ reply orderbusy
+I'm in the middle of a fight, {0}. This creature has already exceeded its allotted time. [if in_combat]
+Ask me when I dismount. At this pace, I can barely hear my own purse jingle. [if not in_combat]
+My bolts are spoken for at present. You may lodge a complaint with whatever's trying to bite me. [if in_combat]
+Both hands are on the reins. I paid for one ride and intend to stay aboard for all of it. [if not in_combat]
+A moment, {0}. I'm settling a dispute over who gets to walk away with these boots. [if in_combat]
+
+~ reply ordernot
+I'll take that from our group leader, {0}. I do like a request with the proper signature.
+My group leader has the floor. I can offer you a very reasonably priced seat.
+Have the leader ask me. I'm particular about who gets to interrupt me for free.
+
+~ reply ordernotarget
+Give me a target, {0}. I'd hate to spend a perfectly good bolt on your general surroundings.
+Which creature are we assisting against? I'd like to put a name to the expense.
+Pick something for me to aim at, {0}. My bolts are a shade expensive for guesswork.
+
+~ reply orderfull
+I'm at full health and power, {0}. A chair would only make me look available for errands.
+A rest would be overstocking. I've already got as much health and power as I can carry.
+Perfectly sound and brimming with power. I could sit down for dramatic effect, if you insist.
+Save the seat for someone who's spent something. My health and power are both untouched.
+I'm full of health and power, {0}. Any more rest and I'll have to charge for the seat.
+
+~ reply orderaway
+As requested. I shall give it my usual care and considerably less ceremony.
+There, I'm doing it. You may have my cooperation while my good humour is being appraised.
+Fine, I'll see to it. I had a lovely speech prepared about why I shouldn't.
+Very well, I'll do it. I've set the sulk aside, and I expect it back in the same condition.
+
+~ reply orderpullwhat
+What am I pulling, {0}? I'd like to know what I'm bidding on.
+Point out the creature, please. A vague invitation could bring the entire neighbourhood.
+Choose one for me. Apparently my taste in monsters is a little too influenced by resale.
+Which one am I pulling, {0}? I'd hate to send an invitation to the entire field.
+
+~ reply orderpulleasy
+I'll pull the grey one, {0}. Shall I look busy while I do it?
+For a pull that easy, I ought to get the unused portion of my effort back.
+
+~ reply jokeask
+Know how I tell a mimic from a merchant? The mimic waits until I open the chest to bite.
+I bought a self-help scroll about saving gold. The first instruction was to return it.
+What do I call a skeleton at an auction? A bidder who can afford to wait.
+Why did I put a bell on my purse? I wanted to hear what a withdrawal sounded like.
+
+~ reply jokeguess
+That was alarmingly quick, {0}. I'd only just arranged my face for the clever reveal.
+Let me hear how you got there. I may have to buy my own riddle back from you.
+I can see the sense in that. How inconvenient for a riddle I meant to have one answer.
+Exactly, {0}. I'd offer a prize, but you've already taken the pleasure of telling you.
+Nearly. I'd give you half a point, but then I'd have to break a perfectly good one.
+
+~ reply jokelaugh
+Ha! I saw the ending coming, {0}, and you still managed to sell it to me.
+Oh, that's good. I actually stopped counting to hear the end.
+You've made me laugh into my sleeve. Now I know what the extra fabric is for.
+I snorted. For the purposes of the record, that was a very small cough.
+Ha! I was saving my laugh for something better, {0}. You can have the whole thing.
+
+~ reply groan
+Ugh. I could have pressed the button twice in the time that took to disappoint me.
+That punchline wants a cushion, {0}. It landed on its face.
+Oh, spare me. I was halfway through a smile and had to take it back.
+Mercy, {0}. If I put that joke out on a stall, people would cross the road.
+I heard that pun coming and still couldn't shut the door in time.
+Ugh, {0}. I could feel that punchline coming and still couldn't get the shutters closed in time.
+
+~ reply jokeback
+My turn, {0}. Why do I buy dented armour? Somebody else has already paid to find the weak spots.
+I'll answer that with a riddle. What gets lighter the more I win? Everyone else's purse.
+My turn. I paid for a lesson in haggling once. The lesson began when I asked for change.
+
+~ reply jokequit
+I'm off, {0}. If that joke improves in my absence, do send word.
+Good day. I'll take the long way round in case the punchline is still looking for me.
+Keep the rest of your jokes. I couldn't in good conscience sell them on.
+I'm leaving. Tell the next one to an empty chair, {0}. It's already wooden.
+
+~ reply jokereturn
+Naturally I've returned, {0}. I allowed exactly that long for the joke to clear the air.
+That was an interval. I trust nobody gave away my seat.
+There, I've made my second entrance. I thought the first deserved a better reception.
+I was checking how far your jokes carry. You'll be pleased to hear the damage is local.
+
+~ reply laugh
+Ha! I almost paid for that one.
+Heh. There goes my expensive composure.
+Oh, {0}, I've laughed my collar crooked.
+Tee hee. That shook a copper loose.
+Ha! There goes my expensive composure.
+
+~ cheeky_reply greeting [if tone_down off]
+Good evening, {0}. What an elaborate way to ask how I've been. [if time_of_day evening]
+Well, hello. I see you've put all the expensive trim on a perfectly ordinary greeting.
+Morning, {0}. I'd usually have a cup of tea before that much emphasis. [if time_of_day morning]
+Good evening, {0}. Quite an entrance. Did you rehearse it somewhere with an echo?
+Well, hello. I'll accept the greeting and leave the extravagant wrapping for you to take home.
+
+~ cheeky_reply grouping [if tone_down off]
+I'll join, {0}. I assume all that business about closeness refers to keeping within bolt range.
+What a fancy way to ask for another pair of hands. Mine come with an interest in the loot.
+Send the invitation. I'm giving the written version the benefit of the doubt.
+Yes, I'll group. You can save that tone for the merchant when we ask for a better price.
+I'd group with you, {0}. I take it all that winking means you can keep an eye on the loot.
+
+~ opener gear
+A good clasp is worth more to me than gilt. The clasp keeps the purse attached.
+I admire a weapon with a plain handle. The seller has one less thing to charge me for.
+The previous owner polished this blade beautifully. I intend to get the benefit by selling it before I use it.
+I tried on a breastplate with gold trim. The price made me suddenly very fond of plain steel.
+
+~ opener zones
+I judge {zone} by the walk back with a full pack. Suddenly every hill seems to have grown.
+I'd like a seat with a view of {zone}. Preferably a seat I can get up from without paying.
+When I get to {zone}, I check what people leave on the ground. It tells me what they can afford.
+
+~ opener trading
+I know an item is rare when the seller starts telling me how much they'll miss it.
+My favourite part of buying is the long, dignified walk away. Sometimes the price follows.
+I'd happily take a deposit from anyone who says they're only looking. Imagine how quickly they'd decide.
+
+~ opener rvr
+I like defending a keep. It's the nearest I get to telling a crowd to get off my property.
+I volunteered for the watch. Somehow I pictured more surveying my estate and less standing in a draught.
+I like a keep with a view. You can see exactly how far your repair bill is marching.
+The frontier is splendid for my nerves. I stop worrying about copper altogether until I get back.
+
+~ opener gripes
+My purse drawstring has frayed. I resent buying string to keep my money from escaping.
+A merchant called me a regular today. For all I've spent, I expected a better adjective.
+Rain's got into my ledger again. The only figures still legible are what I owe.
+
+~ opener questions
+Which of you can read a trail? I've followed a merchant's cart rut straight to a tollgate before.
+Does anyone know what we're celebrating if we win? I like to practise looking surprised.
+Shall we agree now who carries the heavy spoils, while everyone still feels generous?
+
 === midgard
 ~ ambient
 Runes are a fine craft. I've carved a fortune from them. Not for you, though.

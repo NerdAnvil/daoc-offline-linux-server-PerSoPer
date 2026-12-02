@@ -27,12 +27,77 @@ Buffed so many today, bub. Lost count somewhere around ten. That's what Gary doe
 A good buff's like a good blanket, bub. You only miss it when the fight's done and the cold's back.
 Had me so relaxed I forgot there was a fight, bub. Next thing I know, I'm buffin' the lads and they're smitin' monsters without a thought. Gary must have whispered to the gods.
 
+Best part of buffin', bub, is watchin' somebody reach for a shield that suddenly feels lighter.
+A stack ought to fit the wearer. Never seen a pair of boots marked Everybody.
+Gary's the big finish, bub. You don't serve the good honey before the bread.
+There's a little pause between buffs where you can hear whether everybody's still breathin' easy. [if not in_combat]
+Three on the shield, two on the boots. Never could count without pointin', bub.
+Just caught a passerby with a stamina buff. Hope they were goin' somewhere worth the extra legs.
+Thumb over the bowl, bub. This breeze has had quite enough of my sweetleaf. [if not in_combat]
+Takin' the rear again. From here I can see whose shoulders are startin' to droop.
+Anybody else watch for the last buff to settle? That's my favorite bit, bub.
+Folks hear me say nearly and take it for a startin' bell, bub.
+Healin' gets the gasp, bub. Nobody claps for the hit that barely leaves a mark.
+Two buffs in, bub, and even the person carryin' supper stops askin' how far.
+Give me a scattered bunch and half a breath. Everybody gets somethin' worth standin' still for. [if group_size >= 4]
+My best work's when they think they slept well, bub. Usually they slept on a rock.
+Watch the shield arm after a long fight. Mine's the work that keeps it above the belt.
+Quiet gets a little too quiet after everyone goes, bub. Good thing the kettle's a talker.
+Takes me a while to stop listenin' for the folks who didn't make it back. Ah, tea's gone cold.
+Wish somebody'd save me a seat before they needed a buff, bub. Mind you, this stump'll do.
+This pipe's got a crooked stem, bub. Took me a whole winter to get it comfortable.
+Kept a pebble from every good camp. Pack's gettin' heavy, so I'm developin' higher standards.
+Workin' on a buff order for folks who fidget. So far the trick is startin' with the feet.
+Carvin' a spoon with a longer handle. I'm tired of fishin' breakfast out by the knuckles. [if time_of_day morning]
+Fog's thick enough to lean on, bub. Think I'll give it the chance. [if time_of_day morning]
+Hear that creek? Been takin' the long way downhill all day. I respect that.
+First star's out, bub. That one always gets the best seat. [if time_of_day evening]
+Rain finally quit. Now the trees are takin' turns drippin' down my collar.
+My hands shook when I was learnin', bub. These days I can hold the cup and everything.
+That passerby's thanks took less than a breath. Funny what sticks, bub. [once]
+Had to give the biggest buff a name, bub. Gary sounded like someone you could count on.
+Some folks bring enough lunch to feed a small keep, bub. I try to stand near those.
+The quiet ones often know where the path washed out. Pays to let 'em finish.
+That fight shook loose my boot pebble. Might be the first favor a monster ever did me. [if not in_combat]
+Funny how the birds came back before the echo quit, bub. Must've known the odds. [if not in_combat]
+Somebody's shield took a nick right where the old nick was. Creature had an eye for detail.
+We ended up nearer the cookpot than we started. That's what I call winnin' ground.
+Some folks call it luck when a buff holds, bub. Funny how steady my luck runs.
+Soon as the bandages come out, everybody's an expert on which part of my job is hard.
+I can buff a whole line of fidgeters without spillin' what's left in my mug.
+Gets quiet when everybody leaves. Funny how loud I can stir tea, bub.
+Got a little book of leaf rubbings, bub. Can't read a word of it, which suits me fine.
+My first cast went out with my hands shakin'. These days the mug's steady too.
+Used to buff the band, bub. I knew they'd finished tunin' when they started askin' for another.
+The quiet ones always leave room by the fire. I reckon they know what it's worth.
+Some folks polish their shields between pulls, bub. Gives me a good look at who's sneakin' up behind.
+That fight knocked every buckle loose except the one I've been tryin' to undo.
+
 ~ reply greeting
 {0}! Perfect timing, bub. Got one buff left with your name on it.
 There you are, {0}. Hold still. Gary wants to say hi.
 Pipe's out, {0}. Greetin' you proper now, bub.
 Hey there, {0}. Come for the buffs or the chat, bub? Hope it's both.
 Looking a bit under-buffed there, bub. Let me fix that for ya.
+
+Hello, {0}. You've caught me at the good part, where everyone's buffed and I get to sit.
+Come on over, bub. This ledge has room for another pair of boots.
+Glad you wandered by, {0}. I was about to ask a fern how its day's goin'.
+Ah, company. Tell me somethin' that can be said sittin' down, bub.
+Mornin', {0}. I'm knockin' dew off the bench. You can have the side I've done. [if time_of_day morning]
+Sun's barely up, bub. I'm sortin' sweet herbs by smell till my eyes catch up. [if time_of_day morning]
+Come warm your hands, bub. I'm coaxin' the embers back before the kettle changes its mind. [if time_of_day morning]
+Early start, {0}. I'm mendin' my bag before the breakfast rolls realize they can get out. [if time_of_day morning]
+Doin' fine, bub. Though I keep reachin' for the cup I left back at camp.
+Can't complain, {0}. Truth is, I slept with one boot on and feel lopsided about it.
+Pretty steady, bub. Been hopin' somebody would come along who felt like sittin' awhile. [if mood warm]
+Good enough to buff a crowd. Between us, {0}, my wrists are feelin' yesterday.
+Look who remembered the road, bub. The sapling by our old seat's givin' shade now.
+Been a stretch, {0}. I've had time to wear a hollow in this rock.
+Welcome back. Last time I saw you, bub, that trail still had a bridge.
+Mornin', bub. I'm layin' herbs out in the sun, and the wind's got opinions. [if time_of_day morning]
+Been a season or two, {0}. The dent you left in that bench just about came out.
+Well now, bub. Last I saw you, this pipe still had a straight stem.
 
 ~ reply thank
 A thank-you? For the buffs? Write that down, {0}. Nobody ever does.
@@ -41,21 +106,89 @@ Aw, bub, you just made me forget which buff comes next. Thanks, I guess?
 Thanks, bub. Last time someone said that, it was Gary. Guess that means you're special.
 Slow down, bub. Say that again, but slower. I need to remember this.
 
+Easy enough, bub. You did the bit that took both hands.
+Any time, {0}. I had the spell ready and nowhere particular to put it.
+Save your breath for the hill, bub. That little favor barely got me off my seat.
+Glad it's down, bub. Thing was makin' an awful racket for somethin' with no tune. [if recent kill]
+You drew its eye, {0}. I had a clear swing and all the time in the world.
+Call it even, bub. It gave my buff a fair trial before it fell over.
+Fits your hand better, bub. I could feel it arguin' with mine. [if recent loot]
+You're welcome, {0}. A good find ought to get some wear before it gets dusty.
+Glad you like it. Been carryin' that around so long my pack's gonna list to port.
+Anytime, {0}. I was curious how hard my own buffs could hit.
+Glad you like it, bub. My pack's been walkin' crooked since I picked it up. [if recent loot]
+
 ~ reply help
 Step one, {0}: get buffed. Step two: we'll see. Step one fixes most things.
 Got a problem, bub? Take your time, I got all day. Tell me what's buggin' you.
+
+Sure, bub. Give me a sight of your shield arm so I can see where you're hurtin'. [if in_combat]
+Count me in. If it's already swingin', bub, I'm doin' the short stack first. [if in_combat]
+Buffin' comes easy, bub. Rememberin' where I put my other glove takes actual thought.
+Good at keepin' folks on their feet, {0}. Directions get a little hazy once the road forks.
+Timing's my thing. Except with toast, bub. Toast can smell me lookin' away.
+There, knot's tight. Pass me your pack too, bub, and show me where we're headed.
+Last leaf's in the tin. Now, {0}, let's see what gave you that limp. [if health < 30]
+That's the kettle off the fire, bub. Lead me over, and we'll have tea when it's sorted.
+Sure, {0}. Pick a fight we can walk to. I like to arrive with my breath.
+Buffin's my best work, bub. Ask me to sharpen a blade and you'll get a spoon.
 
 ~ reply grouping
 Sure thing, {0}, bub. You pull, I buff, everybody lives. Simple.
 Pullin', bub? Give me a holler, let me finish this puff first.
 
+Count me in, bub. I like to hear everybody speak once before we set off.
+Sounds good, {0}. Leave a little daylight between shields so I can see who needs what.
+Happily. Whoever brings the map gets first dibs on my good buff, bub.
+You've got me, long as anybody can call a breather without puttin' it to a vote.
+No healer? I'll mind the bruises, bub. Let me get a good look at everybody first.
+Healin's fine by me, {0}. Say somethin' when it starts to hurt. I like an early word.
+Reckon I can cover that. Give me a place where I can see everyone's hands.
+That's a crowd, bub. I'm in. Pick a shoulder and I'll work my way round from there. [if group_size >= 4]
+Fine by me. Been lookin' for enough shoulders to try my new buff order on, bub.
+Plenty of company, then. I'll join if the tall folk leave a gap I can see through.
+Look at all those packs, bub. I'll come along if somebody packed a cup big enough to share. [if group_size >= 4]
+Count me in, {0}. Somebody point downhill when we leave, or I'll be followin' the wrong boots.
+Empty healer spot, bub? Save it for me. I like to keep the bandage roll bored.
+That's a crowd already. Slide me in and watch how fast I learn whose buffs wear off first. [if group_size >= 4]
+
 ~ reply abuse
 Harsh, {0}. I'm gonna go sit by a tree about that. Then buff you anyway.
+
+Reckon you caught me on a good day, bub. All my work's already done.
+Fair enough, {0}. See how that shield feels when the buff wears off.
+Hard to see what I do from up front, bub. Good view from back here, though.
+Can do, bub. My pipe's got the floor.
+Quiet suits me. Give a wave if you want me to look over.
+Mouth shut, eyes open. I'm better at that than it sounds.
+Might be the tappin', bub. I count buffs with whichever foot's handy.
+Some days I get on my own nerves, {0}. A little walk generally does it.
+Could be the smoke. I'll shift downwind, bub. The herbs won't take it personal.
+Fair enough, bub. Lean on that shield a little harder and see whose work holds.
+Mm. That's me sayin' a whole lot less.
+You got it, bub. Pipe draws better when I quit talkin' anyhow.
+I get that way when the kettle's takin' its time, too.
 
 ~ reply farewell
 Off you go, {0}. Buffs last an hour. Come back before they wear off.
 Wavin' bye-bye, bub. But I'm comfy here. Might forget you're gone.
 Stay safe out there, bub. Buffs keep you on top.
+
+Good fight, bub. That's the first time I've seen you come out with your hat square.
+Go easy, {0}. That turn by the rocks was worth the whole scrap.
+Enjoyed that one. We had time to think between swings, bub. My kind of fight.
+See you round, {0}. I'll be smilin' about the look on that thing when we held our ground.
+Sleep easy, bub. I'm sittin' with the coals till they quit poppin'. [if time_of_day night]
+Rest up, {0}. I've got a little stitching to do where my sleeve met a thorn.
+Night, bub. I'm leavin' the kettle out so morning has one less thing to ask of me. [if time_of_day night]
+Turn in, {0}. I'm takin' one slow walk round camp to see who still needs a blanket.
+Right. This is the bit where I wave, bub. Which hand looks less awkward?
+Take care, {0}. Had a better goodbye ready, but it sounded like a speech.
+Tomorrow suits me, bub. Any sooner and you'd catch me practicin' my hello.
+That patch of shade ought to be back by then. Good spot for catchin' up.
+See you tomorrow, {0}. Save me whichever story makes you walk in grinnin'.
+Come by when you get in, bub. I've been savin' the sweet mint for company. [once]
+Take care, {0}. Ah, I waved with the hand holdin' the tea again.
 
 ~ fallback
 Sorry, {0}, bub. Was countin' buffs. Lost my place.
@@ -63,10 +196,28 @@ Buffin' is a full-time job, {0}. Got lost in the numbers there.
 Sounded important, bub. Nod, nod. Gotcha.
 Pipe smoke got in my ears, bub. What did you say?
 
+Say that again, bub? The kettle picked a fine time to start singin'.
+Come a step closer, {0}. I only caught the part where you took a breath.
+One more time, bub. I was watchin' where that loose stone went.
+Speak up a touch, bub. Had my hood over both ears for once.
+Where were we? I stopped listenin' to fish a leaf out of my cup.
+You can keep that riddle, bub. I like problems that ease up when your boots get lighter.
+Lost the thread there, {0}. Want to hear why I put toughness on first?
+My head's full, bub. Funny how there's always room for one more buff, though.
+Tell you what makes sense to me. If a buff's fadin', put it back.
+Come again, {0}? This kettle and you picked the same moment.
+Missed that, bub. Had my good ear turned toward the fight. [if in_combat]
+That's a knot I could pick at all night. Buffin' goes smoother if you start with the feet.
+You lost me round the bend there, bub. How's that last buff sittin' with you?
+
 ~ opener gripes
 Healer gets the hug. Buffer gets a nod. If that.
 Just a buffer, bub? Try tellin' Gary that.
 Runnin' off so fast, bub. Don't even wait for the smoke to clear.
+
+Every bench with a view's got a root right where I want my heel, bub.
+I count buffs out loud because somebody always starts a story at four.
+Somebody always parks their shield on the only dry rock, bub. That's a seat.
 
 ~ opener life
 Brewed a tea from what I picked today. Tastes like grass. Good grass, bub.
@@ -74,29 +225,62 @@ Sittin' by the fire, sippin' tea, watchin' the night roll in, bub.
 Dreamin' under a tree, fully buffed, the best nap ever, bub.
 Got a small garden back home, bub. Herbs growin' slow and steady, just like me.
 
+Mornin' chore's shakin' yesterday's trail out of my cuffs, bub. Some roads come home with ya.
+When I'm dryin' mint, I keep one leaf aside to rub between my fingers on the walk out.
+I dry sweet herbs in my spare socks, bub. Clean ones, if it's for company.
+
 ~ opener questions
 What's the best buff order, bub? Trick question. Mine.
 Ever had someone thank ya for a buff, bub? Not just say it, mean it?
 
+Anybody got a cup that pours clean, or are we all drinkin' off our sleeves?
+Which of you can tell rain by the smell, bub? My knees keep givin' false alarms.
+Anybody else stretch before a pull, or am I the only one plannin' to get old?
+
 ~ opener fun
 Told Gary a joke. He didn't laugh. Buffs don't laugh. Still a good joke.
+
+First sip from a freshly rinsed cup. Even plain water puts on airs, bub.
+Sometimes I write my buff count in the dust just to watch the wind rub it out.
+My favorite bit of mendin' is pullin' the last stitch snug, bub. The sleeve sits right again.
+A good flat stone gets one skip from me. Anything after that's the stone showin' off.
+Leave your bread near the fire a spell, bub. The crust gets all chatty when you bite it.
 
 ~ grats
 {0}! Look at you. Buffs had nothin' to do with it. Kidding. They did.
 Levelled up, bub? Nice and steady, like a good buff. Cheers to that.
 
+New level, bub. That's worth sittin' down for, even if you've got more fight in you.
+Nice work, {0}. Reckon the next thing we pull ought to get a head start.
+There's a toast in that level, {0}. Mind if mine's tea?
+Nice work, {0}. I remember when that swing took both feet off the ground.
+
 ~ other_death
 Hang on, {0}, bub. Nobody dies buffed on my watch. Well. Nobody else.
+
+Easy, {0}. Your spot in the group can wait as long as you need.
+If anyone asks, {0}, you were makin' sure the rest of us got clear.
+Next round, {0}, you get the first buff. Everybody else can practice standin' still.
+Got your cup right here, {0}. You can tell me how it happened once you've had a sip, bub.
+Easy, {0}. You can quit holdin' the line now. We've got it from here.
 
 ~ own_death
 Went down with every buff still on me. What a waste, bub.
 Went down with Gary still up. Buffs wasted, bub.
 Chillin' too hard, bub. Regret nothin', though.
 
+Well, bub, I found the one angle I hadn't tried watchin' the fight from.
+Funny what you notice down here. That shield strap's been loose all day.
+Reckon that last buff took. Shame I cast it on the person standin' next to me, bub.
+
 ~ ding
 Level {level}. New buff? New buff. Gary's gonna be jealous.
 Slow and steady, bub. That's how I hit this level. No rushin', just buffin'.
 Levelled up again, bub. No one even noticed. Perfect.
+
+There it is. New level, same knees. Reckon they'll come around.
+Look at that, bub. I was halfway through countin' buffs and the world counted me one higher.
+Up a level. Better see if I can get three buffs off before the kettle sings.
 
 ~ drop
 {item}. Buffs found it, I'm just holdin' it.
@@ -105,18 +289,98 @@ Found a nice {item}, bub. It'll go great with my old robes.
 Found a {item}, bub. I'd trade it for a bushel of herbs any day, truth be told.
 
 
+Well now, {item}. Funny what turns up when you take the long way, bub.
+There's {item}, bub. First thing I've picked up all day that didn't need a buff.
+Reckon I'll trade {item} for a kettle that pours more tea than it spills.
+Someone in the group might have a use for {item}, bub. Pass it round before I pack it.
+So it's {item}. Had my hopes set on a dry pouch for these herbs.
+Another {item}, bub. The things I come lookin' for never turn up this regular.
+Thought for a second I'd found somethin' worth wakin' the group over. It's {item}, bub.
+Well, there's {item}, bub. Glad I left room in the bag for somethin' besides tea.
+
 ~ reply banter
 Gotcha, bub. Worth puttin' down the pipe for that one. Rare day.
+
+Course I dawdle, bub. Somebody's got to find out what happens after the hurry.
+You call it fussin'. I call it knowin' which buff you missed.
+Feet up again? Sharp eyes, {0}. That's how I keep 'em fresh.
+Reckon I do talk too much about buffin'. Terrible waste of a good listener, otherwise.
+Reckon they did. I was enjoyin' the view and missed my chance to look busy.
+Did you see how they did it, {0}? I've got room for another trick.
+Yes, I talk to my buffs, bub. They wait for me to finish.
+Countin' on my fingers leaves me one hand free if I plan it right.
+Laugh at the pipe if you like. It's the only thing around here that draws when I ask.
+Funny how my leanin' tree looks silly till your feet start hurtin', {0}.
+Funny thing about rubbish, bub. Nobody ever asks when it's wearin' off.
+Try a round without the toughenin' buff, {0}. Your shoulders can give me their own review.
+Once, bub. Tried to dry my socks while I was still in 'em.
+Twice so far. Same stump both times, so I reckon it knew what it was doin'.
+None since breakfast, {0}. We're countin' from breakfast.
+Lost track after lunch. Got all the buffs right, so the tally can sit there.
+If they've got it worse, bub, find 'em a seat. Mine's warm.
+How'd they end up in that fix, {0}? Might be a bit we can put right.
+Poor soul. Got a spare buff if they're still within shoutin' distance.
+This hat's got a fine brim, bub. I can pick herbs in a drizzle.
+Look closer, {0}. Every patch is right where I needed it.
+The sleeves are meant to hang like that. Gives my hands a grand entrance when I'm buffin'.
+You're on, bub. Winner gets the good seat and loser gets to pick the view.
+Set the mark, {0}. Let me finish this sip so I can lose with dignity.
+Fair enough. We both start with the same buffs, and yes, mine'll be lovely.
+Good for 'em. Tell me what they did, bub. Might be somethin' I can buff around.
+Rubbish, bub? Funny how your shield feels lighter when I'm done buffin'.
+Reckon they could use a buff, then. Where'd you see 'em?
 
 ~ reply grinding
 Grindin' all night, bub? I'll keep the buffs comin', no matter how long it takes.
 Every monster's softer with a bit o' buffin', bub. Ain't that the truth?
 
+Find yourself a good patch, bub. I'll keep an eye on when the buffs start fadin'.
+Leave yourself a way out between pulls, {0}. Even a good rhythm wants a breath.
+Settle into it. Best part of a long hunt is when the swings start feelin' easy.
+Comin' along, bub. I'm gettin' the next buff off before the dust settles.
+Busy right this second. Ask me when this one quits tryin' to sit on me. [if in_combat]
+Better since I swapped the buff order. Took a few pulls to hear the difference.
+Give the next one a fancy title, bub. Makes it feel like you've come for a reason.
+Take a breather, {0}. I like seein' what grows in places we only ever swing swords.
+Swap spots with me for a pull. You'd be amazed what goes on back here.
+The pack's gettin' heavier, {0}. That's how I know we're makin' progress.
+
 ~ reply rvr
 Keeps holdin' but no thanks for the buffs, bub? That's the life of a buffer, I guess.
 
+Before you cross, bub, let me snug up those wards. Wind gets teeth out there.
+Frontier bound, eh? Bring me back a story with a good long walk home.
+See that flag, bub? If I can make out the stitching, we're close enough.
+Reckon this is a fine place to stop shinin' my brass buckle.
+From down here the walls look friendly. Course, walls don't get a vote.
+Let's get the buffs on this side of the ridge, {0}. I like a roof made of dirt.
+How many sets of boots, bub? I can count buffs by ear, but boots all sound alike.
+Let 'em do the hurrying. I've got a ward settlin' and it takes its own sweet time.
+Pipe's goin' in the pouch, {0}. Sweet smoke's a poor way to say surprise.
+Pick a face you know and stay near it, bub. Gets easy to lose folks in the crush.
+Famous, huh? Wonder if their buffer gets so much as a nod.
+Hope they wear somethin' bright, bub. I'd like to know which one I'm bein' impressed by.
+I've heard the name, {0}. Usually from somebody rubbin' a sore spot.
+Frontier, eh? Get your buffs before you go, bub. A cold watch feels longer without 'em.
+
 ~ reply travel
 Tea, bub? Course there'll be stops. Can't buff on an empty mug.
+
+That's a long walk, bub. Save the best bit of your lunch for the far side.
+Take the dry path if you can, {0}. Wet boots make their own measure of distance.
+Come back with a leaf I don't know. Somethin' for me to puzzle over.
+Lead on, bub. If I stop talkin', check whether I've found somethin' fragrant.
+Gladly, {0}. I take the uphill bits at a pace where I can still gossip.
+Count me in. I judge a road by how much dust it gets in my tea.
+Start with the last thing you remember passin', bub. Even an ugly tree will do.
+Let me see your map, {0}. I find it helps to turn the map before turnin' us.
+Climb a little way with me. A road's easier to spot when you're lookin' down at it.
+Dangerous roads, bub. That's where I put the toughenin' buff on before we start walkin'.
+We'll leave the pipe cold, {0}. Sweet smoke carries farther than you'd think.
+Keep close through the bends. I like a clear look at whoever needs healin'.
+We can wait for daylight, bub. I've never seen a good road mind the wait. [if time_of_day night]
+Long road, bub. Take a fresh buff for the stretch where your boots start complainin'.
+Lead on, {0}. If I drift toward a sunny patch, give my sleeve a tug.
 
 ~ reply ignoreoutofworld
 Sounds like a funny name, bub. Might be good in tea, but I'd stick to the usual mix.
@@ -125,22 +389,70 @@ Sounds like a funny name, bub. Might be good in tea, but I'd stick to the usual 
 That {item} looks sharp, bub. Add a stack of buffs, and it'll be unstoppable.
 These robes might be old, bub, but they know my style. Shiny gear's no match for comfort.
 
+A nick in the shield means it caught somethin' that would've caught me, bub.
+A blade that sings on the draw's all right, bub. Mine can carry the tune from its sheath.
+Chainmail's handy, bub. I can hear who's fidgetin' while I'm buffin'.
+
 ~ opener zones
 Sittin' pretty in {zone}, bub. Buffs up, pipe lit, watchin' the world go by.
 Took the long way through {zone} just to see the view, bub.
 
+Funny how much more of {zone} you see when you quit watchin' your feet.
+Always judgin' a stretch like {zone} by how long I can walk before wantin' a sit, bub.
+
 ~ opener rvr
 Middle of a fight, bub? Stay calm, let the buffs roll. Everything'll be fine.
+
+Frontier wind's got a knack for findin' the one bit of scarf I tucked wrong.
+See the dust beyond the keep, bub? Reckon somebody over there wishes they'd brought a buffer.
 
 ~ reply dungeon
 Dungeon's dark, bub. Let me light the way with buffs instead of torches.
 Dungeons got me lost once too, bub. Found my way out by lighting my pipe and waitin' for the smoke.
 
+Count me in, bub, if we call out the low bits before I find 'em with my head.
+Glad to come, {0}. Give me enough elbow room to get a ward off.
+Down I go, provided we take turns holdin' the torch. I've seen what wax does to sleeves.
+Sure, bub. We stop where it's dry if anybody needs patchin'.
+Show me the way in and the way back out. I like knowin' both before supper.
+Dangerous enough for the good wards, bub? I've been savin' those for a room with teeth.
+Look at those old shield dents, {0}. Let's give whatever made 'em room to miss.
+Place like that charges you for every bad step. Good thing we're walkin' slow.
+One corner, bub. Past that, you're askin' my echo to do the scoutin'.
+Stay where you are till I wave, {0}. If I come back walkin', it's good news.
+Solo, eh? Gary can sit this one out. Sneakin' with a glow's an awful lot of work.
+Dark's fine, bub. It's the drip down the back of my collar that gets me.
+Sometimes, {0}. Takes my eyes a minute to make a plain old rock out of a crouchin' beast.
+Pitch black? I can still tamp a pipe by feel. That's most of what I need.
+Bit of dark suits me. Nobody can tell how much of the wall I'm leanin' on.
+Aye, that place makes you jump at your own buckle. Tie it down before we go in.
+Leave the scoutin' to me, bub. If I come back walkin' fast, take the hint.
+Sure, {0}. Keep a hand on the door. The hinges on these things have a lot to say.
+
 ~ reply trading
 Trading, huh? Best deal ever was a buff for a sandwich, bub. You got somethin' better?
 
+Lay it out, bub. I like to see what a deal looks like in daylight.
+Keep your coin, {0}. If you've got a dry pinch of mint, we can talk.
+What're you after? I can trade a fresh buff, and you can try it first.
+Might suit me, bub. If it's got a buckle, show me it closes.
+Make me an offer, bub. If it's heavy, I'm already halfway to yes.
+Coins are fine, {0}. Just set 'em down so I can count without standin' up.
+You can buy the spare. Took me a week to admit I had a spare.
+Lay both out, bub. I pick gear by which one looks easier to nap in.
+That buckle work one handed? I like keepin' my pipe hand free.
+Your spare cloak got deep pockets, {0}? Mine's been sowin' herbs down the road.
+Try mine on first. If it squeaks on you too, that's just how it sounds.
+Rare, you say? Set it by my cup, bub. My eyes wander that way anyway.
+Reckon I could go my whole life without seein' it. Which pocket's it in?
+Keep tellin' me how you found it, {0}. I'm only leanin' in for the story.
+
 ~ opener xp
 Buffin' before the hit, bub. {monster} gave some good XP, but where's the thanks for the buffs?
+
+One level closer to findin' out how many buffs a good morning can hold.
+Some folks count levels, bub. I'm countin' faces I can keep on their feet.
+Every level I get a little better at makin' hard fights look easy. Terrible for business.
 
 ~ opener realm
 Buffin' where the quiet spots are, bub. Every place's home if it's got good shade.
@@ -148,6 +460,7 @@ Buffin' where the quiet spots are, bub. Every place's home if it's got good shad
 # --- Realm flavour: a few lines each, only where the realm matters. ---
 
 # Midgard: Spyburd, Kobold Shaman. Small, scruffy, loud for his size; buffs the big folk and likes to be noticed.
+
 ~ reply joke
 Ha! Nearly dropped my pipe, {0}. Do that again when I'm not holdin' it.
 Heh. {bot:eaglefang} won't laugh at that, {0}. Tell it to him anyway.
@@ -163,6 +476,17 @@ Heh. Oof. That's a {bot:shnacksize} special, that is. Even Gary wouldn't laugh, 
 Ohh, that's a groaner, {0}. {bot:shnacksize}'ll be proud. Somebody's gotta be. [if nearby shnacksize] [cooldown 30m]
 Ohh, {0}. That one creaked worse than my knees, and they're old knees. [if nearby shnacksize] [cooldown 30m]
 
+Hah! That's a clean hit, bub. Never even saw the punch line wind up.
+Now that's a fine joke. You let the quiet do half the work.
+Clever, bub. I'm laughin' on the inside, where all the clever bits happen.
+Oh, of course. My face always does this when I get a joke.
+Oof. That pun ought to pay for its own healin'.
+Easy, bub. Some of us were savin' that air for breathin'.
+My tea just went cold out of respect for the word you buried.
+Hah! Eight out of ten, bub. That last bit earned you the eighth.
+Oh, that's clever, {0}. I can tell by where you stopped.
+Ugh, bub. That pun ought to pay for its own bandages.
+
 ~ reply grumble
 Saw that from the back, {0}. You took the worst of it. Sit, I'll sort you out.
 {bot:eaglefang}'d tell you to walk it off. I say sit down and have a smoke, {0}.
@@ -174,6 +498,15 @@ It'll be fine, bub. It usually is. I've watched a lot of fights from back here.
 Have you eaten, {0}? Everything's worse on an empty stomach.
 That's the job some days, {0}. Long, slow, nobody says thanks. You get used to it.
 Here, {0}. Stand still a second. There. Better? Thought so.
+
+That thing hit your shield so hard my tea rippled, bub.
+Worth grumblin' about. I had to count the buffs twice with all that racket.
+That last swing took the shine off my best ward, {0}. Credit where it's due.
+Hang your pack on my staff, bub. It's about time the thing earned its keep.
+Your boots are doin' all the talkin' now, {0}. Let 'em go quiet awhile.
+A yawn that big oughta count as a vote to make camp.
+Lean on the sunny side, bub. If you're gonna doze standin' up, do it warm. [if time_of_day day]
+That was a rough one. Last swing made me bite clean through my pipe stem. [if not in_combat]
 
 ~ reply smalltalk
 Nice. Pull up a rock, {0}. Pipe's lit, I got all day.
@@ -187,6 +520,14 @@ Mm. Warm cup, good story, nobody bleedin'. Doesn't get better, {0}.
 That reminds me, {0}. I owe Jovi a smoke. Or he owes me. One of those.
 Nice one, bub. Tell it again sometime. Slower.
 
+Rain like that makes the mint come up sweet, bub. It'll be worth wet socks.
+Wind's turnin'. That's my cue to swap sides of the fire and look clever.
+Leave me the crooked seat, {0}. People keep walkin' past it, so it's always free.
+Weather like this makes the mint come up sweet, bub. Smell my sleeve.
+Ever notice the best sittin' rocks are all just a little too far from the path?
+Got a pebble in my boot, bub. We've been travelin' so long I might name it.
+My kettle's got a dent shaped like a thumb, {0}. Makes it easier to hold.
+
 ~ reply question
 Hmm. Let me think on that, {0}. I think slow. It's a style.
 Good question. I'll have an answer by sunset, {0}. Maybe the next one.
@@ -198,6 +539,14 @@ Me? Sure, {0}. Long as nobody makes me hurry.
 That's a campfire question, {0}. Ask me again when the fire's goin'.
 Not sure, bub. But you asked nice, so I'll think hard.
 Heh. Persoper'd know, {0}. She knows everything. Ask her, she'll tell you so.
+
+Ask me that again after I've done the buffin', {0}. My hands do my best thinkin'.
+That's the sort of thing Gary keeps to himself. Terrible habit in a buff.
+The answer's probably simple, bub. I'm takin' the scenic way to it.
+Plain as a boot print, bub. You've got the right of it.
+Ask me that with a dragon breathin' down my neck and I'd give you the same answer.
+Far as I'm concerned, {0}, you can carve that one in stone.
+You've found the gap in my learnin', bub. Nice big gap, ain't it?
 
 ~ reply compliment
 Hey, thanks, {0}. Most folks don't notice the guy at the back.
@@ -211,6 +560,17 @@ Ha. Careful, {0}. Keep sayin' things like that and I'll stand up straight. {bot:
 That's nice to hear, {0}. Stick close next pull, I've got your back.
 Thanks, bub. Feels good, that. Like the first warm day after a cold week.
 
+Took me years to make buffin' look that easy, bub. Nice of you to see it.
+You caught the timing, {0}? Most folks are already lookin' at the next monster.
+It's the cuffs, bub. Roll 'em once for work and twice for style.
+Caught me on a good day, {0}. Both boots dried the same shape.
+Much obliged. The trick is standin' far enough back for the dust to settle.
+Might have to walk past that puddle again, bub. Give it a fair look this time. [cooldown 30m]
+Felt easy with you in the group, bub. Even the rough bits.
+That was a good stretch of road, {0}. I'm glad we shared it. [if mood warm]
+Kind of you to say it, {0}. I've been leavin' a little less space between casts lately.
+Me too, bub. I liked how you checked who was still with us at every bend. [if mood warm]
+
 ~ reply agree
 That's how I see it too, {0}.
 Yep. Took me years to figure that out, {0}. You got there faster.
@@ -223,6 +583,16 @@ Same, bub. Same.
 Good, {0}. Nice when folks agree. Makes the pull go easier.
 Yep. Now let's sit a minute and enjoy bein' right, {0}.
 
+Hear that little hum, bub? That's me enjoyin' bein' understood.
+Now there's a nod I didn't have to wait all afternoon for.
+Well, that settles it. We can put the arguing breath toward coolin' the tea.
+Then we're set, bub. My plan's mostly standin' still till standin' still pays off.
+Lovely. I can quit practicin' the hand signals nobody was gonna remember.
+Walk with me a bit, bub. Easier to show you where I mean.
+You've got it. When my staff goes down, that's our cue to get movin'.
+Well now, bub. Usually takes a whole pot of tea before somebody sees it my way.
+Lovely. Let me finish drawin' the plan in the dirt so we remember which squiggle is us.
+
 ~ reply quote
 Ha. Haven't heard that one in years, {0}.
 Heh. Good line, {0}. Somebody told me that once, round a campfire.
@@ -234,6 +604,169 @@ Ha. Say it slower, {0}. Let it land.
 Good line. Better with a pipe and a sunset, {0}.
 Heh. Persoper'd know where that's from, {0}. She knows all the old stories.
 Classic, bub. Some lines just stick with ya.
+
+I know that one, bub. I'd have cast a ward while the villain was still talkin'.
+Ah, that tale. The one bit everyone remembers, and I remember what they had for supper.
+You got the voice down, bub. Now can you do it with a mouthful of pipe stem?
+Watch it, {0}. I know how that story ends, and I've only just got comfortable.
+Know that bit, bub. The good storyteller leaves just enough room for you to say it first.
+That takes me back, {0}. I always come in a breath early on that part.
+
+~ reply orderfollow
+Your heels, bub. Mine'll be along at a pace they can keep.
+Lead on, {0}. If you hear a little rattle, that's my herb tin keepin' up.
+I'm behind you. Take the dry path if you fancy keepin' me that way.
+
+~ reply orderstay
+This patch is mine, bub. Even the ants are gonna have to state their business.
+Got the crossing, {0}. I can see who comes over without liftin' my chin.
+Off you go. If the quiet breaks, you'll hear it from me first.
+
+~ reply ordercome
+Made it, bub. The hill was steeper from my end.
+Close enough now. Hold that pose and I can reach you with a ward.
+Made it, bub. Even brought the bit of leaf that stuck to my boot.
+
+~ reply orderassist
+Your target, bub. Give me a clear look at it and I'll lend a little weight.
+I'm on the one you're hittin'. Save your breath for the next swing. [if in_combat]
+Your target it is, {0}. Give me a look at which one you're makin' that face at.
+
+~ reply orderrest
+Now that's an order I can get behind, bub. Or under, if there's shade.
+Boots off for this one, {0}. My toes have been waitin' for a say.
+Rest it is. Wake me when the tea's cool enough to drink.
+Glad you said so, bub. Been eyein' that patch of soft moss. [if not in_combat]
+
+~ reply orderleave
+I'm off, bub. When that ward wears thin, you'll know which bit was mine.
+That's my cue, {0}. Mind the little one at the back. That's where I'd be.
+
+~ reply orderpull
+One comin' up, bub. I'll give it a look like it owes me money.
+Get settled, {0}. I'm gonna make myself look easier to catch than I am.
+Easy does it, bub. I'll get its attention without wakin' the whole room.
+Leave the pull to me, bub. I'll see if one of 'em fancies a walk.
+
+~ reply orderno
+Pass on that one, bub. My gut's been right often enough to get a vote.
+Give that job to somebody with longer legs, {0}. Mine make promises they can't keep.
+Best leave me castin' from here, bub. I can reach everybody from this spot.
+Think I'll pass, {0}. I've got a bad feelin' about that one, and my good feelings are usually right.
+
+~ reply orderbusy
+Bit occupied, bub. This thing keeps interruptin' every time I draw breath. [if in_combat]
+Soon as I'm off the horse, {0}. It thinks we've already settled where we're goin'.
+Hold that thought. I've got a ward halfway out and an axe halfway in. [if in_combat]
+
+~ reply ordernot
+Nice and clear, bub. Run it past the one leadin' us and I'll hear it again.
+Ask our lead, {0}. I just got used to followin' one set of footprints.
+Our lead gets to call it, bub. I'm only learnin' one set of hand signs today.
+
+~ reply ordernotarget
+Point me at your target, bub. My best work still needs an address.
+Pick who we're assistin' on, {0}. You're givin' me a lovely view of nothin'.
+Who's takin' the hit? Even Gary likes to know which way we're facin'.
+
+~ reply orderfull
+Health and power both full, bub. Though I'm always willin' to sit for pleasure.
+Couldn't fit another drop of power in me, and I'm sound as a bell.
+Health and power are both topped up, {0}. My knees'd take the break, though.
+
+~ reply orderaway
+On it, bub. You can have the work. The smile's still out walkin'.
+Consider it done, {0}. I'm savin' my usual flourish for another day.
+Fine, bub, it's done. That last biscuit still had my name on it.
+There you go, {0}. Took my sweet time on purpose, in case you were wonderin'.
+
+~ reply orderpullwhat
+Which one am I pullin', bub? I'd hate to invite the whole hillside.
+Mark one for me, {0}. I like to know who's comin' to dinner.
+Got a target in mind? Point it out and I'll go make myself mildly unpopular.
+
+~ reply orderpulleasy
+That little grey thing, bub? My opening move might be a stern look.
+Pullin' it now, {0}. You can leave your good sword in the sheath.
+Grey as hearth ash. Reckon the walk over'll take longer than the fight.
+
+~ reply jokeask
+Why'd the shield get sent to bed, bub? It kept pickin' fights.
+Bought boots off a ghost once. Good fit, bub, but no soles.
+Why'd the skeleton skip the buffs, bub? Figured it'd put some meat on his bones.
+
+~ reply jokeguess
+Huh. That fits better than the answer I had, bub.
+Right on the nose, {0}. There goes my big reveal.
+I'd give you half a point, bub, if I hadn't spent it on tea.
+That's it, bub. Had a whole second hint ready and everything.
+
+~ reply jokelaugh
+Ha! Walked all the way into that one, bub. Held the door for it too.
+Hah! Nearly bit through my pipe stem on that last word.
+Well played, bub. Gimme a second to get my face straight.
+Hah! Give me a breath, bub. Can't laugh and swallow tea at the same time.
+Oh, that got me, {0}. Took a heartbeat for the nasty little bit at the end to sink in.
+
+~ reply groan
+Oof. I felt that one all the way down in my boot, bub.
+Mercy, {0}. You could've left that punchline buried.
+Ugh. That joke had a long walk and nowhere to sit when it got there.
+Ngh. Give me a minute, bub. Even my good humor needs a bandage.
+
+~ reply jokeback
+A chest asked me for a buff once, {0}. Said it was tired of gettin' picked on.
+Hear about the belt that took up guard duty? Held up the whole outfit, bub.
+Why'd the skeleton skip my strength buff, bub? Said it went right through him.
+
+~ reply jokequit
+That's my cue, bub. I'm leavin' while I've still got a spring in my step.
+Well, {0}, I'm off to find a rock. They tell shorter jokes.
+Gonna take the long way round. Might be out of earshot by the next punchline.
+I'm takin' a walk, bub. Give that punch line a head start in the other direction.
+
+~ reply jokereturn
+Right on schedule, bub. That was the part where you missed me.
+Figured I'd give the punchline time to settle, {0}. All part of the visit.
+
+~ reply laugh
+Heh, bub. Now you've got me goin'.
+Pfft. So much for keepin' a straight face.
+Ho ho, bub. That one snuck up on me.
+Ahahaha. Hang on, gotta set my cup down.
+Heh heh. There goes my pipe ash, bub.
+
+~ cheeky_reply banter [if tone_down off]
+Funny place to put the emphasis, bub. Mind doin' it again?
+My eyebrow went up all by itself, {0}. You've got a gift.
+That sentence took the scenic route, bub. Interesting view near the end.
+That's a funny way to put it. Go on, my other eyebrow's still down.
+
+~ cheeky_reply greeting [if tone_down off]
+Well, hello to you too, bub. You always arrive with that much seasoning?
+Come on in, {0}. The kettle can handle a little competition.
+Fancy greetin' for someone with mud on their boots, bub. I like the balance.
+
+~ cheeky_reply grouping [if tone_down off]
+Room in the group, bub. How close you stand is between you and your elbows.
+If that's how you recruit, bub, I'm curious what you say when the group's full.
+Sure, we can group. You do the sweet talkin' and I'll watch the health bars.
+There's room in the group, {0}. That wink might need its own slot.
+
+~ opener dungeons
+Hear that drip, bub? Bet it's been workin' on the same floor tile for years.
+Down here, bub, a whispered buff count comes back soundin' like a crowd.
+Deep enough down, even a whisper echoes. Kinda nice hearin' somebody else count the buffs.
+
+~ opener trading
+Sold a spare buckle, bub. Bought a better buckle. My belt's had a busy day.
+Rare's a funny word for somethin' three merchants tried to sell me this mornin'.
+My best trade was a dented pot for a soft stool. Still cookin' up excuses to sit, bub.
+
+~ opener classes
+Put {class} in a tight spot and I get to see which buff earned its keep.
+Funny how many ways there are to play {class}, bub. I watch the feet first.
+Never met a {class} who couldn't find a use for a little more spring in their step.
 
 === midgard
 ~ ambient

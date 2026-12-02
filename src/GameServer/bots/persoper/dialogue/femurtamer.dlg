@@ -20,55 +20,315 @@ The last fight? Three out of ten. Not impressed.
 They're cheering a goblin. I'm still waiting for the dragon.
 My pet stares into space and listens to nothing. Best listener I've got.
 
+I like a dungeon with a damp floor. Nobody lingers.
+My pet can keep a secret. I tell it the cheap ones first.
+I found a field nobody crosses. Even the road goes around.
+There's quiet, and there's quiet after the last boot leaves. I prefer the second.
+So far my pet has objected to nothing. I'll renew the arrangement.
+That armour gets high marks for visibility. I saw it through a hedge.
+I'll stand by the fire until somebody mistakes me for company.
+I took the wrong fork. The other fork looked smug anyway.
+Every pep talk could be a nod. We'd save daylight.
+Sportball would improve if the spectators had to fetch the ball.
+Getting through a crowd takes elbows. Mine are off duty.
+Nothing spoils a decent inn like someone asking for a chorus.
+I can split a patrol. Getting invited to split the loot is harder.
+Put me on watch. I can outlast anybody's urge to make conversation.
+I keep my pet in line with one look. I have other looks.
+Three ugly pulls. Same cloak I started in.
+Some days I wish they'd ask twice. I'd refuse more clearly.
+For a moment I thought those footsteps had come looking for me. Rabbits, usually.
+I sleep better with my pet on watch. That's probably what it's for.
+That empty spot by the fire could use somebody. Somebody quiet. Never mind.
+I mend this cloak with black thread. It saves choosing.
+The flat stones in my pouch are for skimming. I keep the difficult ones.
+I'm carving a spoon. If it ends up a stake, fine.
+The rain's found my collar. Credit for persistence.
+Dawn again. It could stand to knock. [if time_of_day morning]
+Fog suits this road. It had very little to show off.
+That's a fine echo. I'll try to give it nothing to work with.
+Working the bellows taught me to nod without losing the rhythm. People mistook it for agreement.
+My older sibling used to let me choose the contest. Generous, under the circumstances.
+A wolf once chewed through my pack for an apple. There were apples on the ground.
+First map I bought had a fine border. That's the part I understood.
+I asked what dragon scale stew tasted like. Apparently the answer is directions.
+The ones who say they know a shortcut always walk very fast at first.
+I keep meeting people who draw their swords to point at things. Fingers are cheaper.
+Some people ask for advice like they're offering me a chance to agree.
+There's always someone who says they'll be right back with their boots already off.
+The loudest volunteer for watch usually has a very restful evening.
+That last swing took a leaf off. The branch can stand down.
+My pet spent half that fight facing a wall. The wall behaved.
+The fight went better once everybody stopped announcing their part in it.
+I stepped over the same root four times. Best opponent in the clearing.
+I give that breastplate full marks for reflecting sunlight. That's its only category.
+I liked pep talks better before I found out they had second parts.
+I can pull one from a camp. Apparently that's a rare number.
+My pet stops when I say stop. I've seen whole groups struggle with that.
+Sometimes I wish someone would save me a seat. I'd probably stand.
+I mend this cloak every week. Buying another would let the brambles win.
+The chipped cups are mine. I collect ones nobody asks to borrow.
+Fog's thick today. The view has finally learned some restraint.
+That thing dodged every swing until I stopped aiming. Interesting advice. [if recent kill]
+
 ~ reply greeting
 {0}. Hello. That's all I've got.
 Oh. {0}. You found me. I was hiding.
 {0}. Hello. My pet sees you as a disturbance.
+
+Hello, {0}. That was nearly a comfortable silence.
+That's a good distance to say hello from. Let's keep it.
+You've caught me between scowls, {0}. Hello.
+Ah, {0}. My pet can spare you a glance. I'll spare you two. [if mood warm]
+Morning. I'm getting grit out of my boots. There's a second boot. [if time_of_day morning]
+Hello, {0}. I'm trying to light breakfast without lighting the rest of camp.
+Early, aren't you. I'm oiling a buckle that keeps giving me away. [if time_of_day morning]
+One moment. I'm untangling the cord on this bedroll. It's doing well.
+Give me until sunrise, {0}. I'm scraping yesterday off my cloak. [if time_of_day morning]
+I've had worse days. I could stand to hear how yours went. [if mood warm]
+Well enough to be picky. What I could really use is a decent meal.
+About what you'd expect. I was glad to hear my name just then.
+Look who finally wore out the far road.
+Last time I saw you, these boots still matched.
+Well, {0}. I kept your spot by the fire. Mostly by glaring. [if mood warm]
+I'd forgotten the sound of your step. That was briefly convenient.
+Hello, {0}. You've caught me between things I didn't want to do.
+Morning, {0}. I'm scraping mud off my boots. It put up a better fight. [if time_of_day morning]
+Still tolerable. Seeing you helped a little. [if mood warm]
+I'm doing fine, {0}. I could use a meal that comes on a plate.
+You were gone long enough for me to stop looking up. Mostly. [if mood warm]
 
 ~ reply grouping
 No, {0}. ...Fine. My pet goes first. Don't talk to it.
 I don't group, {0}. I just happen to be where you are.
 No, {0}. But where are we going?
 
+Fine. I'll join. Leave me off the introductions.
+Send the invite, {0}. I'll stand where the chatter thins out.
+I'll come if we leave while the good idea is still fresh.
+Count me in for one pull. I reserve the right to miscount.
+There's room for me if there's room for my pet. It gets the better spot.
+Without a healer, I'm leaving a clear path back. Try to keep it clear.
+I'll come. Bring bandages and whatever passes for restraint.
+Show me where you mean to rest between pulls. I expect we'll see a lot of it.
+That's a lot of boots. I'll join when they all point the same way. [if group_size >= 4]
+I can join if one person calls the pulls. Choose before I get there.
+With that many, someone will say spread out. I'll start now. [if group_size >= 4]
+I'll take a spot on the edge. Leave me enough edge.
+Fine, I'll join. If there's a speech, invite me after it.
+I can come. If you need healing, try standing behind my pet earlier.
+How much running did you budget for, {0}? I'll join if the route's short.
+That's a lot of people, {0}. I'll come if I can have the outside edge. [if group_size >= 4]
+
 ~ reply compliment
 My pet is the handsome one, {0}. I'm just here to watch.
+
+Good. I'd hate to think all that practice made me pleasant instead.
+Tell my pet. I did the easy bit with the pointing.
+I make it look dull on purpose. That's how you know it's going well.
+That's the good side. The other side has most of the mud.
+I washed the cloak. Apparently that was all it took.
+Careful, {0}. Now I'll have to wear this again.
+The firelight's doing a lot of work. I'll pass that on.
+I liked having you at my shoulder. There. That's the whole speech. [if mood warm]
+Save me a place next time. Somewhere I can pretend I just turned up.
+That meant something, {0}. Give me a moment to look annoyed again. [if mood warm]
+Years of practice, {0}. Some of them even looked like practice.
+I was hoping you'd say that. Now I have to look busy. [if mood warm]
 
 ~ reply thank
 No, {0}. Don't. It's not a thing.
 
+Consider it a small correction to a badly arranged afternoon.
+Save your breath, {0}. You look like you could use it. [if health < 30]
+I was already on my feet. That was most of the work.
+You'd have done it for me. I decided to get there first. [if mood warm]
+Give my pet the credit. I'll keep the quiet.
+I stopped it swinging. It had started to repeat itself.
+It suits you. I was getting tired of making it look ominous.
+You're welcome. I was one buckle away from a very loud pack.
+Keep it, {0}. I picked it for you. That should save us both a speech. [if mood warm]
+Use it hard. I like seeing gear get its feelings hurt.
+Keep your thanks, {0}. I'd rather have the spot it was guarding. [if recent kill]
+You can thank me by leaving the next one asleep.
+
 ~ reply smalltalk
 ...No.
 
+Rain makes the roads quiet. I wish it came more often.
+All that wind and the inn sign still hasn't fallen. Pity.
+Sun's out. There goes my empty stretch of river.
+I had a thought about that. It passed without incident.
+My pet has been staring at that wall all day. I see the appeal.
+We could let that be the last thing either of us says.
+Rain suits a ruined hall. Gives the roof something to fail at.
+I lost the thread, {0}. It seemed happy enough without me.
+
 ~ reply rvr
 Crowds shouting? My least favourite thing. Fine, let's see how this goes.
+
+I'll head to the frontier too. I want a look before the speeches start.
+Out there, a hill with nobody on it usually has somebody behind it.
+Leave me a spot at the edge. The middle attracts volunteers.
+Come back with your cloak. I'm tired of seeing them hung on enemy walls.
+Near enough to see the flag. Near enough for me.
+A keep. All that stone and they'll still complain when we knock.
+I'll count the windows. You can count the people who want to go inside. [if group_size >= 4]
+I'll get out of the road. They can have the obvious bit.
+Keep your voice down. They've found us well enough on their own.
+My pet saw them first. It's handling the news better.
+Let the first one past. I want to see how many are following.
+A reputation takes years. An arrow takes considerably less.
+Famous on their side, anyway. Over here I still need a description.
+I'll watch the quiet one beside them. That one got here without a song.
+An enemy keep this close explains why the path's so well worn. Let's step off it.
+Tell me what they do when they're losing. That's the part worth knowing.
 
 ~ reply banter
 Gloomy, {0}. At least it's honest when the lights are off.
 No one asks what a pet's plan is, {0}. They just follow.
 
+Brooding takes practice. I used to have to frown on purpose.
+You're right. I make a miserable first impression. Saves time on the second.
+I was rude before you got here, {0}. You can stop taking credit.
+Call it sulking if you like. I picked this corner for the view.
+Give them the ribbon. I was hoping for an afternoon off.
+They did it faster, {0}. Did they look bored doing it.
+I'll ask how they did it. Quietly, while you're somewhere else.
+Keep laughing. I've got the warm side of the fire.
+I count the exits because you keep standing in them.
+My ratings would bother you less if you'd ever got a good one.
+Rubbish stays where you put it. My pet has that virtue and several others.
+That empty ruin has a roof and nobody selling anything. Name a better inn.
+Silence is holding up its end of the argument. Listen.
+Twice. Once in front of witnesses, so you'll only hear about that one.
+None since breakfast. I should mention I haven't eaten yet.
+Ask my pet. I stopped keeping score when it took over.
+I hope you give them a better compliment than you gave me.
+Being ahead of someone who's limping feels like a small achievement.
+Put it on my banner. Could be worse.
+The hood keeps the rain off. It can offend you in its spare time.
+My sleeves are uneven on purpose. This one still has a cuff.
+Try walking through brambles in something dignified. I'll wait at the other end.
+I dressed in the dark, {0}. Then I saw it and went out anyway.
+Fine. One round. I've seen what happens when people start keeping score.
+Pick the target. My pet can judge. It likes us equally little.
+You're on, {0}. Leave the victory speech until I'm out of earshot.
+We can start when nothing's trying to join in. [if in_combat]
+They did better. I'd still give you the next pull, {0}.
+I do it every time because it annoys you every time.
+Call it rubbish if you like. My pet has heard worse from me.
+Twice. I stopped trying the third time. That helped.
+Being someone's better example feels like a poor use of me.
+Pick the contest, {0}. I'll pick how little it matters.
+
 ~ reply abuse
 Noted, {0}. I'll add it to the list. It's a long list.
 
+Try asking me to do something. It'll give your review a second sentence.
+You've mistaken idle for useless. I was enjoying idle.
+I'll let my pet know you've assessed the wrong half of the arrangement.
+I could prove you wrong. Then you'd expect it every time.
+Glad we agree for once.
+I'll stop. My pet can stare at you in the gap.
+You've used more words than I was going to.
+For you, {0}, I'll even leave out the goodbye. [if mood cool]
+I could stand farther away. You'd have to raise your voice.
+Annoying, {0}. That's a lot of trouble for someone barely trying.
+You can have the last word. I was done three words ago.
+Being useless should get me fewer requests. So far I'm disappointed.
+Gladly. I'll trust you to take the full share of the silence.
+I can be annoying farther away, {0}. I've got range.
+You noticed. I was beginning to think I needed a bell.
+
 ~ reply help
 My pet will help, {0}. It doesn't have a choice.
+
+I'll take the left. You keep whatever made you ask busy.
+Get behind me, {0}. We can discuss your judgment when you're upright. [if in_combat]
+I'll help if we fight here. I refuse to chase anything uphill.
+I can hold a doorway. I'd struggle to hold a pleasant expression.
+I'm good at pulling one out of a pack. The walk back looks undignified.
+Give me something ugly to subdue. I get overconfident with the small ones.
+Let me knot this bandage. I'd rather arrive in one piece for the introductions.
+I'll come as soon as my pet finishes this one. It's touchy about interruptions. [if in_combat]
+Wait till I've put the fire out. One emergency at a time.
+This strap gets one last stitch, {0}. Then I'll see what's coming apart over there.
+I'll take the one chasing you, {0}. Keep running until it loses interest. [if in_combat]
+I know when a pull's going bad. I'm less gifted at admitting who pulled it.
 
 ~ reply joke
 I see what you did there, {0}. I'm not going to laugh. But I see it.
 Almost funny, {0}. That's the closest I get to impressed.
 
+Heh. Seven out of ten. The laugh cost you a point.
+That got a snort. My pet turned around. Decent work, {0}.
+I laughed before the end. Strong start. Middling finish.
+Of course. The last bit makes the first bit sound deliberate.
+Very clever, {0}. I'll let you explain it to anyone who needs that.
+Naturally. I thought the silence afterward was the best part.
+I felt that pun in a tooth I thought I'd lost.
+Ugh. You had two perfectly good words before you did that.
+My pet heard it too. That's both of us looking for the exit.
+Right. The ending. That's usually where I laugh. Heh.
+Ugh. I felt that pun in an old injury. [cooldown 30m]
+
 ~ reply travel
 Don't ask me which way, {0}. I meant to come this way. Every time.
+
+That's a long walk, {0}. Get the complaining done before the scenery repeats.
+Go before the sun gets high. Save one good excuse to turn back. [if time_of_day morning]
+I'll walk as far as the fork. That should discourage any speeches.
+Fine. You can talk at the milestones. The little ones don't count.
+I'll come, {0}. When I stop to look at a ruin, assume I've moved in.
+Give me a moment to get my pet. I like an uneven number. [if group_size = 2]
+Show me the last thing you recognised. I'll settle for a familiar ditch.
+Come back to my fire, {0}. I'll wave if you walk past it again. [cooldown 10m]
+Try the wheel ruts. Something heavier than you thought that road was worth taking.
+Stay there. Two people wandering seems excessive when one has already managed it.
+We can go around. The scenic route has fewer people waiting behind rocks.
+Let them go past. I can stand still longer than most people can look.
+If the road gets quiet, {0}, walk slower. That's the good part.
+I'll come. If you start a marching song, I'll walk slower.
+Dangerous road and you still came to fetch me. Poor judgment. I'll come. [if mood warm]
+At this hour I'd be more suspicious of a road that felt safe. [if time_of_day night]
 
 ~ reply farewell
 Bye, {0}. Don't make it weird.
 Goodbye, {0}. I suppose you can come back if you want.
 Fine, {0}. That wasn't terrible. You didn't talk much. My pet liked you. I'm not saying I did. I'm saying I'd group again. I guess...
 
+Good fight, {0}. I'd have complained already if it wasn't.
+My pet got a proper workout. I got a reason to stay.
+Take care. That was the first fight today worth getting up for.
+We held the line. I'll remember that when you next do something foolish. [if recent kill]
+Sleep well. I'll see what the woods sound like without you. [if time_of_day night]
+I'll mend this strap. Apparently glaring at it won't do.
+My pet gets the next watch. I get to supervise with my eyes shut.
+Goodnight, {0}. I'm staying by the fire until it gives up first.
+Right. I had something to say. Conveniently, it's gone.
+Go on, {0}. I put my hand up. That's the wave.
+Mind the gate. It sticks. That's what I meant to say.
+Oh. I'll give you a head start so this doesn't look like an escort. [if mood warm]
+Tomorrow, then. I'll leave one tolerable thing for us to do.
+You can have this spot again, {0}. I suppose the view was half the point.
+I'll save the rest of the story. There was nearly a point to it. [if mood warm]
+Come by after dawn. Before that, I only speak to the fire. [if time_of_day night]
+Safe roads, {0}. That came out warmer than I meant. Go on. [if mood warm]
+
 ~ opener xp
 Levelling alone is slow, but at least it's quiet.
 
+I levelled. My armour still pinches in exactly the same place.
+The next level took all afternoon. The fanfare took less, thankfully.
+Another level and I still have to carry my own pack.
+
 ~ opener questions
 Why do people need groups when they can just do things alone?
+
+Who's watching our backs while everyone admires the view?
+Can we eat before the next pull? I'd like to chew sitting down.
+Does anyone know how long this speech takes? My pet has settled in.
 
 ~ opener life
 My sibling's better at everything. And nice about it. I'd rather they were awful.
@@ -77,37 +337,380 @@ Thought about what's left after a fight. Not much. Quiet, mostly.
 I'm studying. This is studying.
 Food's here. Hold the pull. ...Don't hold the pull, then.
 
+I used to work the bellows. The forge complained less than most people.
+Ask me what my plan is and I'll develop one elsewhere.
+My last cloak was lined. I lined it again.
+
 ~ opener zones
 Went to {zone} to see it. Saw it. Nobody else there. Perfect.
+
+I like the quieter parts of {zone}. I keep looking.
+The road through {zone} makes a good argument for staying put.
+I've seen worse views than {zone}. Usually through a visor.
 
 ~ opener fun
 The local sportball team lost again. I don't care. I checked the score twice.
 A long walk with no one to talk to. That's fun.
 
+I like watching rain undo a day's worth of footprints.
+I count the echoes in empty halls. Three is showing off.
+Snuffing the last candle is the best part of an inn.
+I keep the smooth pebbles. Finally, a collection nobody wants to see.
+Sometimes my pet and I watch beetles. The slow ones have my respect.
+I mend my sleeves inside out. The good stitches are for me.
+
 ~ ding
 Level {level}. Nobody clapped. Good.
 Ding. My pet's more excited than I am. Fine.
+
+Another level. I'd have settled for a shorter walk.
+I levelled. My pet has declined to address the occasion.
+Apparently that counted. I was just clearing the path.
+Higher level, same boots. I know which did the work.
 
 ~ grats
 Grats, {0}. Don't let it go to your head. Everything ends.
 Grats, {0}. You've earned it. Not that I care.
 
+Well earned, {0}. I was watching. Briefly.
+Take a breath, {0}. The next level can wait one whole breath.
+You've gained a level, {0}. I'll allow one smug look.
+Good work, {0}. I can retire the low expectations.
+Well earned, {0}. I'll give you a whole nod for that.
+
 ~ own_death
 Dead. Quiet, at least.
 Everything ends. Even me, apparently. My pet's turn to be the loner now.
+
+I died. Turns out the floor was closer than the exit.
+Put poor timing on my grave. There won't be room for the rest.
+Apparently I had one hit left. So did it.
+I died facing the exit. I'll give myself half a point.
 
 ~ other_death
 {0}'s down. My pet will guard you. It was bored anyway.
 My pet will watch over {0}. It doesn't need a reason.
 
+Get up when you can, {0}. I'll keep the speeches short.
+{0}'s down. I saw what did it. I can wait.
+Stay put, {0}. For once that's sound advice.
+Someone fetch a healer for {0}. Spare us the account of how it happened.
+I'll fetch someone for {0}. That makes two conversations I didn't want.
+
 ~ drop
 {item}. Mine now. Don't look at it.
+
+Found {item}. It was such a promising patch of dirt.
+So that's {item}. It looked heavier when I had to fight for it.
+Oh. {item}. I suppose my pet can stop looking now.
+I'll sell {item}. A merchant can pretend to be pleased.
+I'm putting {item} in the bottom of my pack. That's where decisions go.
+I dug out {item}. I was hoping for something dry.
+Just {item}. I thought I'd heard coins.
+I'll sell {item} to the first merchant who skips the small talk.
+I was hoping for better boots. Try walking in {item}.
 
 ~ cheeky_reply banter [if tone_down off]
 Did you hear yourself just then, {0}? I did. Unfortunately.
 Did you just say that, {0}? Really?
 
 # Midgard: FemurTamer, Valkyn Bonedancer, from Myrkwood. Skeleton pets; her team is the Myrkwood Mandibles.
+That sentence took a turn. I'll wait here.
+I assume that sounded tidier in your head.
+Leave that remark where it fell. My pet can step over it.
+There were safer words within reach. I watched you avoid them.
+I'll give that sentence a moment to explain itself.
+
+~ fallback
+Say it again, {0}. I only caught the part where you stopped.
+Something clanged. Give me the words underneath it. [if in_combat]
+My pet heard you. I'll need the version with words.
+Start at the beginning. That's where I lost you.
+Could you repeat the end. The first half sounded like work.
+Louder, {0}. I can manage one exception to the quiet.
+Whatever that was, my pet has already given it the appropriate amount of attention.
+I've had clearer conversations with this fire. It cracks when it has a point.
+If there's a point in there, it can wait while I find somewhere quiet.
+That sounds like a town problem. I left town for a reason.
+I'll trade you that whole sentence for the name of a decent empty ruin.
+Say that again, {0}. I was giving the silence my full attention.
+Try me again when they're done swinging. I can only ignore one thing at a time. [if in_combat]
+I lost the thread somewhere. My pet looks content to leave it there.
+Whatever that means, I know an empty field where it won't come up.
+
+~ reply grinding
+Leave a few standing. I like to see a field with something in it.
+Take the far patch, {0}. I'll enjoy the illusion of solitude.
+Bring back something worth carrying. The last lot seemed to collect lint. [if recent loot]
+Steady. My pet has started looking at me before I even point.
+The last one dropped something I can sell. A brief lapse in the pattern. [if recent loot]
+Slowly. I know which rock I'll be staring at this time tomorrow.
+Pull something different. You can be bored with that for a while.
+I started counting swings. It made the evening longer. [if time_of_day evening]
+Good. Bored is what I aim for after the first bad pull.
+Stop for a bit, {0}. See if you miss it. I can wait.
+The hides are piling up. I was hoping the hill would look different by now.
+
+~ reply question
+Absolutely, {0}. I'd carve the answer in stone if I liked carving.
+I'm certain. You can keep the thoughtful pause.
+I'd stake a silver on it. I'd expect the silver back.
+I have a blank look for that. You're seeing it.
+Ask my pet. You'll get the same answer with better posture.
+That exceeds the amount of thinking I set aside for today.
+I'll file it under mysteries that can look after themselves.
+Definitely. I can say it slower if that helps.
+
+~ reply trading
+I'll trade, {0}. Leave the sales pitch out of the bargain.
+Keep your offer open. I'm suddenly very attached to my junk.
+That's fair. I was hoping for something to object to.
+We can count the coins when I'm done ducking. [if in_combat]
+Name a price. I'll see if I still like owning it.
+I'd sell it, {0}. The dust comes free.
+That stays with me. It's finally worn into a comfortable shape.
+Mine fits. Yours will have to make a very good argument.
+If the buckles work, you can have mine and its little curse.
+I'll swap. I've been looking for a different place to chafe.
+Anything with deeper pockets gets a hearing.
+Rare, is it. Turn it over. I'm inspecting the workmanship.
+How much would someone with poor impulse control pay for that.
+Leave it there a moment. My pet hasn't finished looking.
+Show me your half first. I like to know what I'm refusing.
+It's yours for a silver if we can skip the haggling.
+How rare, exactly. I'm only asking because you said it twice.
+
+~ reply grumble
+I've had easier fights with doors that open inward.
+That took three good swings and a great many bad ideas.
+Next time it comes near me, it can bring my shield back.
+Sit down. I'll look occupied enough for both of us.
+You're limping as well as yawning. Pick a patch of ground. [if health < 30]
+If you fall asleep standing up, I'm hanging my cloak on you.
+Tough enough that I started taking the creature's side out of spite.
+Sit, {0}. I'll call it keeping watch if anyone asks.
+
+~ reply agree
+Good. I was running out of smaller words.
+I'll take the agreement. Keep the speech that goes with it.
+We agree, {0}. I had a much longer argument prepared.
+I like you better when you make that amount of sense. [if mood warm]
+Then we're going. I can hear the objections forming behind us.
+Fine. Bring rope. I dislike improvising at the bottom of things.
+I'll let my pet know we have a second volunteer.
+Good. If it works, you're free to call it your idea.
+Agreed, then. I was starting to enjoy standing still.
+Good. I had a whole argument ready. Now I get to keep it. [if mood warm]
+You agreed very quickly. Give me a moment to worry about that.
+
+~ reply dungeon
+Fine, I'll come in. Call for me once. I can hear underground.
+I'll go if I get first choice of wall to stand against.
+Count me in after the fighting. I dislike joining halfway through a scream. [if in_combat]
+I'm coming. Anyone who says single file has to go at the front.
+Dangerous how. I like to know what sort of floor I'm blaming.
+I'll believe the gouges. They're deeper than the usual warnings.
+Best thing about a dangerous dungeon is the empty queue.
+The entrance looks inviting. That's the part I distrust.
+I'll scout ahead. Give me enough room to find something before you wake it.
+Let me listen first. Your buckles have been in charge long enough.
+I'll go alone. That's the first assignment today I would've picked.
+Give me a minute. If I come back early, clear the doorway.
+I'm fine in the dark. It's bright rooms that expect conversation.
+Put the torch down. You've been casting a very irritating shadow.
+Darkness doesn't bother me. Doors that close by themselves need manners.
+I'll go in. The first chest we see can stay shut.
+It'd be a poor dungeon if I could nap in every room.
+Give me a minute before you follow. I want the whole minute.
+Darkness has never asked me to smile.
+I worry more about the parts somebody bothered to light.
+Put the torch out, {0}. I'll tell you when I miss it.
+
+~ reply quote
+I know that one. I'll take the road with fewer speeches.
+That sounds better with a full cast. I'm all you're getting.
+I remember the next bit. That's where I'd have gone home.
+You got the words right. I'll give you half a bow.
+That one's been around. My pet prefers the silent version.
+I know that one. Who's got the other half of the coconut.
+
+~ reply orderfollow
+Lead on. I'll give you enough space to make your own mistakes.
+I'm following, {0}. The footsteps further back are my pet.
+I'll stick behind you. If I overtake, take the hint.
+Lead on. I'll follow at a respectable distance. Mine.
+
+~ reply orderstay
+I'll guard this spot. I've stood in worse places for less reason.
+This patch of dirt is under my protection. It seems relieved.
+Go on. I can keep a doorway occupied without making conversation.
+
+~ reply ordercome
+Made it. The route was short. The summons made it feel longer.
+You have me, {0}. I'll give you a moment to adjust.
+I've arrived, {0}. You can stop summoning me by volume.
+
+~ reply orderassist
+I see your target. It was having a reasonably good day.
+I'll hit the one you picked. My pet had other artistic ideas.
+I'm on it. I assume you picked that one for its charm.
+Your target. Fine. My pet was starting to look decorative.
+
+~ reply orderrest
+I'll rest. Standing was starting to feel like a performance.
+My pet can keep watch. It hasn't put in a request to sit.
+I'll take that rock. It looks as tired as I am.
+I'll sit. Finally, an order my knees agree with.
+
+~ reply orderleave
+I'm out, {0}. You've got one less set of footsteps to count.
+I'll see myself out. Keep your farewell under a breath.
+I'll leave the group. Spare me the farewell speech.
+
+~ reply orderpull
+I'll draw it over. Try to look less like a welcoming party.
+That one. Fine. I was beginning to think it liked where it stood.
+I'll get its attention. For once I'd prefer the noisy kind.
+I'll bring one over. I doubt it'll wait to be introduced.
+
+~ reply orderno
+I'll pass, {0}. Kindly leave my name off the roster.
+Thanks for asking. I prefer this particular task undone.
+I'd decline even if you'd put it in writing.
+I'll pass, thanks. That's the nicest version of my answer.
+
+~ reply orderbusy
+Ask me when this thing stops trying to bite me. [if in_combat]
+My pet is busy. So is the half of this fight that talks. [if in_combat]
+I'm riding. The horse has first claim on my attention.
+Wait your turn, {0}. This one brought an axe. [if in_combat]
+I'm fighting. You'll have to wait your turn to make demands. [if in_combat]
+
+~ reply ordernot
+Our leader gets to tell me what to do. Poor thing.
+You've got the tone, {0}. The job belongs to someone else.
+My group already has a leader. One was plenty.
+
+~ reply ordernotarget
+Show me what you're hitting, {0}. I'll match your standards.
+Pick a target, {0}. My pet can't assist a gesture.
+I'd help with whoever you've selected. There appears to be a vacancy.
+
+~ reply orderfull
+Full health. Full power. I could sit for appearances.
+Every scratch is gone and my power's back. Dreadfully uneventful.
+I'm whole and fully charged. The ground can wait.
+
+~ reply orderaway
+I'll do it, {0}. I'm still deciding whether to look at you.
+My pet's on it. The scowl is my contribution.
+Fine. I'll handle it while the silence is still comfortable.
+As ordered. I'm still deciding what to do with your apology.
+
+~ reply orderpullwhat
+Pick something to pull. My pet has no taste.
+Which one am I bringing over, {0}? They all look equally welcome.
+Give me a target before I bring back the whole room.
+Which monster am I pulling? I'd hate to interrupt the wrong one.
+
+~ reply orderpulleasy
+That one's grey. My pet can probably fetch it by yawning.
+I'll pull it. Try to look surprised when it falls over.
+A grey one, {0}. Shall I give it a head start?
+
+~ reply jokeask
+Why did the guard polish one boot? He was halfway through deserting.
+I bought a cursed cloak. It fits. That was the curse.
+Why did I buy a bell? To find out who needed avoiding.
+
+~ reply jokeguess
+Correct. I had a whole silence prepared for a wrong answer.
+Close. I'd give you half credit if I kept any.
+I'll take it. My answer sounded worse out loud anyway.
+You got it, {0}. I had a hint ready. Waste of a hint.
+Interesting guess. I could almost regret choosing a different answer.
+
+~ reply jokelaugh
+Ha. I was saving that breath for a sigh.
+That got me, {0}. I was comfortably bored before.
+My pet looked round. Apparently I made a sound.
+I laughed. A brief lapse in judgment.
+Ha. That slipped out before I could think better of it.
+
+~ reply groan
+Ugh. I could hear the ending limping toward me.
+That punchline owes the first half an apology.
+I felt that one behind my eyes, {0}.
+My pet looked away at exactly the right moment.
+I'd groan louder, but you might count it as applause.
+Ugh. That punchline needed a longer walk off a shorter pier.
+
+~ reply jokeback
+A merchant sold me a matching pair of gloves. Both left. Very consistent.
+The inn had a room with a view. Mostly of the next room.
+Ever hear about the inn with no rooms? I gave it five stars for honesty.
+
+~ reply jokequit
+I'm leaving while there's still a gap between jokes.
+Keep the next one, {0}. You've already been generous.
+Tell the rest to my footprints. They're facing away.
+I've heard nicer noises from a stuck gate. I'll go find one.
+
+~ reply jokereturn
+I planned to come back once the echo wore off.
+That was a circuit, {0}. The sulking was incidental.
+I came back right on schedule. The door heard the whole plan.
+
+~ reply laugh
+Ha. There goes my good scowl.
+Hah. Very inconvenient of you, {0}.
+I laughed. Give it a moment to pass.
+Ha. I had a perfectly good scowl going.
+Heh. My pet looks disappointed in me.
+
+~ cheeky_reply greeting [if tone_down off]
+Hello, {0}. That's a lot of embroidery for a greeting.
+Save the flourish. I saw you coming.
+Come in, {0}. The greeting can stay by the door.
+
+~ cheeky_reply grouping [if tone_down off]
+Send the invite, {0}. It has fewer ways to be misunderstood.
+My pet gets the first spot. You can stop negotiating.
+I'll stand close enough to assist. That's the distance I had in mind.
+I'll join. The loot is the only thing we're dividing by candlelight.
+Leave room for my pet. It takes group invitations very literally.
+
+~ opener gear
+I tried on polished armour. Every dent looked more expensive.
+This blade holds an edge. Better than I hold a conversation.
+A good shield covers most of the face. Mine was worth the extra.
+New boots. I can hear myself coming and I'm already annoyed.
+
+~ opener dungeons
+A dungeon with a dry floor always feels slightly dishonest.
+My pet gets the first look down the stairs. Seniority has drawbacks.
+I like dungeons. Somebody always opens the door from the inside.
+
+~ opener trading
+The price went up when I looked interested. I've corrected my face.
+I sold the spare blade. The buyer called it vintage. It was blunt.
+A rare item deserves a dusting. Beyond that I'm undecided.
+
+~ opener rvr
+I watched two armies argue over a gate neither could open.
+From the keep wall, a charge looks almost organised.
+I like the frontier. A closed gate saves everyone a speech.
+
+~ opener classes
+Every {class} I've asked about gear has begun with a sigh.
+I asked a {class} for the short version once. There wasn't one.
+I judge a {class} by how much shouting comes before the work.
+
+~ opener gripes
+Someone oiled the hinges and left the latch loud. Half a kindness.
+I keep finding sand in boots that have never seen a beach.
+The bench tilts just enough to make sitting feel like work.
+
 === midgard
 ~ ambient
 Skeletons never ask where we're going. Best company there is.

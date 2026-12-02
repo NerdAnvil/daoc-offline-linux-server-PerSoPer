@@ -7,9 +7,10 @@
 names: Eagle, Fang
 
 ~ ambient
+Told {bot:spyburd} to put the pipe out and stand up straight. Got a buff instead. Hm. Good buff.
+{bot:spyburd} actually stood straight for a minute. Proud day, soldier.
 Bandages rolled. Pack checked. Water full. Now we can talk.
 Another one walked home today. Into the book.
-Told {bot:spyburd} to put the pipe out and stand up straight. Got a buff instead. Hm. Good buff.
 Quiet hour. Nobody bleeding. I'll take it.
 My first night in the field hospital, an old sergeant-medic gave me a little book. "Write down every one who walks out of here," I was told. "Not the others. You'll remember those anyway." I'm on my third book.
 Sit still. Not you. Everybody. Just sit still for once.
@@ -20,12 +21,55 @@ Kobaldjovi sang again; I hummed the tune, then stopped when he did.
 Another bad night, soldier. I sat by the fire, book in hand, reading names of those who walked out, not down. Don't tell a soul, or I'll deny it.
 Quiet days give me time to count my blessings, not just bandages. Strange, but good.
 The old sergeant-medic never smiled, but he kept a steady hand. I think of that now.
-{bot:spyburd} actually stood straight for a minute. Proud day, soldier.
 You came back, soldier? I didn't expect to see that face again. It's been a while. Drink some water. Don't tell me you're here to say thank you. Into the book, I suppose.
 Bandages rolled tight, waiting for the wounded to return. Patience, not my strong suit.
 Kobaldjovi thinks a song about bandages is a good idea. Not a single bandage likes him for it.
 Persoper, learn to fold a bandage properly before you give them back.
 Every time I step into a fight, I feel the fear. But my hands know what to do. They take over, soldier. That's when I'm at my best.
+
+Clean cloth ought to get a cheer now and then.
+Give me a patient who can walk home and leave the medals for somebody else.
+Best sound after a fight is someone asking where supper is. [if not in_combat]
+Hold that thought, soldier. This bandage has a crease in it.
+Who drank water? I see a great many people studying their boots.
+Wait. I counted the shield twice. Its owner can stop pacing now. [if not in_combat]
+I check my pack by touch. The needle objects if I get it wrong.
+Every time somebody says it barely hurts, I end up fetching the stool.
+Someone put loose buckles in with my clean cloth. I heard the pack rattle.
+Thank me any louder, soldier, and the whole camp will queue.
+Apparently a closed medicine pouch means I am ready to charge.
+I can tie that knot in the dark, soldier. Keep the lantern for walking. [if time_of_day night]
+That mend on my pack has outlasted the buckle it came with.
+I once sent a whole ward to sleep by reading out the rules.
+An empty chair can bother me all day, soldier. Put it by the wall.
+Sometimes I am glad somebody asks me along. Saves me asking.
+That last fight shook me a little. Hand me something that needs folding. [if not in_combat]
+The spare cloak is mine. Take it anyway, soldier. Mind the clasp.
+I am making a rack for wet boots. The floor has served its time.
+My shears get their own pocket. I like being able to count my fingers.
+The book gets wrapped before anything else. Spare socks can dry.
+Fog is down, soldier. If I can hear you, you are close enough.
+Sun's up. Turn the damp blankets over before anybody claims one. [if time_of_day morning]
+Rain found the seam in my hood. Clever of it.
+The old sergeant taught me to give an order once. I miss that luxury.
+My first book came already battered. Good. I could put it to work.
+I had a post in the field hospital, soldier. That is where I learned to speak quietly.
+The old wars cured me of wanting a better view of a battle.
+There is always one who brings a whetstone and borrows a blanket.
+I trust the one who packs a second cup, soldier. They expected company.
+Some people ask to stand before they ask what happened. I move the stool closer.
+Every camp has somebody who predicts rain. Occasionally the clouds get a word in.
+Somebody ducked and apologised to the branch. Manners held, at least. [if not in_combat]
+That fight started over a gap in the hedge. We went home through the gate.
+I heard a shield ring clean across the field. Its owner asked whether anybody heard.
+A good splint makes no noise at all. I wish more equipment took the hint.
+I keep rolling these square. One loose end and the whole pack comes out with it.
+I can find anything in my pack in the dark. That includes the dark.
+I sleep better with voices nearby. Quiet ones, preferably.
+I am carving a folding stool. The next patient who falls off a barrel gets first use.
+Morning frost, soldier. Test the ground before you trust it. [if time_of_day morning]
+Some patients apologize to the chair when they sit. Those I give a cushion.
+That fight went all the way around the bush. The bush looks fine. [if recent kill]
 
 ~ reply greeting
 {0}. Stand up straight. Good. Now, hello.
@@ -35,6 +79,24 @@ Have you eaten today, {0}? You look pale as a sheet.
 How many fights since last check-up, {0}? Don't skip your rounds.
 You look like you slept poorly, {0}. Why are you yawning at this hour?
 
+Well, soldier. Occupy that stool before somebody puts a helmet on it.
+Good to see you upright, {0}. Take it easy while that lasts. [if health < 30]
+Come nearer. I have a perfectly good voice and intend to keep it.
+Morning, {0}. I am warming the wash water. Set out a basin. [if time_of_day morning]
+Early rounds, soldier. Walk with me while I check the blankets. [if time_of_day morning]
+Dawn already? I have half the herb tray to sort. Mind your elbows. [if time_of_day morning]
+You have caught me sweeping, {0}. Come around by the clean side. [if time_of_day morning]
+Sound enough, soldier. I could use a morning with nowhere to be.
+I am getting by, {0}. I wish my hands warmed up faster.
+Upright and working. I have been dreading that hill all morning.
+Better now. This place gets too quiet when I have it to myself.
+I was about to give away your stool, {0}. About to. [if mood warm]
+Long absence, soldier. Sit down and give me the short account.
+Last I saw you, this coat still had both cuffs.
+Has it been that long, {0}? I still turn when I hear your step. [if mood warm]
+Good to see you, {0}. Come out of the draft.
+Fair enough, soldier. I could use a little company, if you have a minute. [if mood warm]
+
 ~ reply thank
 Don't thank me, {0}. Stay out of trouble. Same thing.
 Hm. Thanks noted, soldier. Into the book you go.
@@ -42,10 +104,32 @@ No thanks, {0}. It's not for public display. Keep it between us.
 You sat still, {0}. Every time I asked. Do you know how rare that is? Into the book you go. Don't let it go to your head, soldier.
 Thanks noted. Keep it to yourself. Don't expect me to feel better about it.
 
+It took one hand, soldier. Use both of yours on that buckle.
+All settled, {0}. You can put the stool back on your way out.
+I had the cloth out already. Leave the good corner folded over.
+It went down, soldier. I am more interested in who stayed up. [if recent kill]
+Put the blade away, {0}. The dead thing has had its share of attention.
+I meant to get it off you. It took the point. [if recent kill]
+It suits you, soldier. The peg will manage without it.
+Keep it, {0}. I was tired of fishing around it in the pouch.
+If the clasp sticks, bring it back and I will have a word with it. [if recent loot]
+You can thank me by leaving the next one asleep.
+
 ~ reply help
 Where does it hurt, {0}? Don't describe it. Point.
 Sit down, soldier. Everything is clearer with your feet up.
 Help's on the way, {0}. Already rolling up my sleeves.
+
+Yes, soldier. Get behind that shield and leave me room to work.
+Keep your feet, {0}. I am coming up beside you. [if in_combat]
+I am with you. One shout means stop, even if you are winning.
+I can fit a splint to almost anything, soldier. Pot lids defeat me.
+My stitches hold. Ask somebody else to make them pretty.
+I keep a ward quiet, {0}. Put a tune in my head and it stays all day.
+One stitch left, soldier. There. Show me what needs doing.
+Let me bank the fire, {0}. Right. Lead on.
+Show me the fight, soldier. Wait for my nod before you go in.
+Hold there, {0}. I have one stitch left. Then I am with you.
 
 ~ reply grouping
 Fine, {0}. Stay in range, call your pulls, drink water. Questions? No. Good.
@@ -53,10 +137,38 @@ What have you broken this week, {0}? Name them all. Then we'll talk.
 Who's the tank? I'll keep an eye on them first.
 Stay in range, {0}. Don't say "I've got this" until I say it's time.
 
+I will come, soldier. Whoever sets the pace gets the heaviest pack.
+Make room, {0}. I take the spot where I can see everyone's hands.
+Count me in. If somebody says rest, we all stop.
+Yes. I want one voice calling the turns. Choose it now.
+Give me a place near the rear. I like to see who is falling behind.
+No healer? I will come, soldier. Tell me how long you have managed that.
+You left my place empty, then. Move the spare shields off it.
+I will take the ward, {0}. Who has been carrying the supplies?
+Put me on the roster. Anyone who was being brave can sit down now.
+That many, soldier? Give me names while everyone is still standing. [if group_size >= 5]
+I will join. Pick someone at the far end to pass my orders down. [if group_size >= 6]
+With a crowd this size, I want room to get through. Keep the middle clear. [if group_size >= 6]
+I will join. With that many feet, soldier, leave me some room to work. [if group_size >= 4]
+
 ~ reply abuse
 Noted, {0}. I'll still patch you. Slower.
 You have quite the mouth on you, {0}. Seen worse insults from those with real injuries.
 Your pulse is up, {0}. Sit down and cool off.
+
+Bold diagnosis, soldier. How long did you study?
+Put it in writing, {0}. I need something to level this stool.
+You can think that. I would still like you to mind the loose step.
+Gladly, soldier. Nod if you understood the last instruction.
+I can do quiet. Set the shield down gently and we can both practise.
+I have had practice, soldier. You are getting the benefit of it.
+Fair complaint, {0}. That strap is still twisted.
+You may find me bearable from the far end of the bench. Try it.
+Annoyed enough to argue. Fine. I was starting to worry about you. [if mood warm]
+Hm. Put that in writing. I need something to wedge under the short table leg.
+Keep your opinion, soldier. Keep your appointment too.
+Very well. Next time I point at a chair, take the hint.
+I can spare my breath, soldier. You seem to need all of yours.
 
 ~ reply farewell
 Go on, {0}. Walk home on your own legs. That's an order.
@@ -64,9 +176,37 @@ Come back in one piece, soldier. Don't make me worry.
 Drink water. Don't be a hero. See you around, soldier.
 Take care. Don't come back on a stretcher.
 
+Good work, soldier. You made space when I needed it. Off you go.
+That was worth the walk, {0}. Take the easy path back.
+You heard me the first time in there. I could get used to that. Farewell.
+Into the book for that one, {0}. Go get some supper.
+Goodnight, soldier. I will hang these socks where the dew cannot reach them. [if time_of_day night]
+Off you go. I will finish mending this sleeve and turn in.
+Off you go, soldier. I can fold the spare blanket myself.
+I had a whole speech ready. It comes to this. Mind the step.
+Tomorrow, then. I will leave your peg free.
+Come early, soldier. I want first pick of the company.
+Same time tomorrow, {0}? I would rather know when to put the kettle on.
+Sleep well, {0}. I will heat a mug and let the fire burn down. [if time_of_day night]
+Right. Off you go. I had something else to say, but it can keep.
+Tomorrow, then, {0}. I will keep your spot by the fire clear.
+
 ~ fallback
 Say again, {0}. Clearly. I was rolling bandages.
 What now, {0}? I was counting splints.
+
+Face this way, soldier. I lost the whole sentence.
+Hold that thought until the fighting stops. I want to hear it properly. [if in_combat]
+Louder, please. This ear has its own ideas.
+Once more, at walking pace. You said that at a gallop.
+You lost me at the start. Show me how you packed your kit.
+Whatever that means, soldier, the clean cloth goes on the top shelf.
+Those words can wait. Is everyone walking home under their own steam?
+I cannot make sense of that. Let me see how much water you brought.
+Set that aside, {0}. Tell me why you are still on your feet. [if health < 30]
+We can puzzle it out over something hot. Bring two mugs. [if time_of_day night]
+Face me this time, {0}. I caught every word you said to the floor.
+My buckle drowned you out. Start again while I hold it still.
 
 ~ opener gripes
 Told a soldier to rest. "I'm fine," says the soldier. Soldier was bleeding.
@@ -74,15 +214,26 @@ Somebody pulled with half their health. Walk it off? No. Sit it off.
 Bandages stay on until I say. Itches or no.
 Reported a scratch, now it's a gash. Hm.
 
+Who tied this knot, soldier? I need permission from the rope.
+Someone used my good scissors on rope. I can tell.
+
 ~ opener life
 Mug of something hot, bandages drying on the line. Good evening.
 Pack tidy, bandages dry. Evening, soldier.
 Needles sharp, pack mended. Good evening.
 
+I mend my own cuffs, soldier. Nobody else gets the stitch small enough.
+On market mornings I buy apples with bruises. The pot has no standards.
+I put the mint by the door so it gets first light.
+
 ~ opener questions
 Who here drank water today? Hands up. ...That's what I thought.
 Anyone here playing wounded? I can spot a fighter who's off their game.
 Did anyone get more than four hours of sleep last night?
+
+Who packed the lamp oil? Hold it up where I can see it.
+Has anyone spotted a decent place to stop before the ground chooses for us?
+Who remembers the way back, soldier? Point before you answer.
 
 ~ grats
 Level, {0}? Good. Proud of you. Now sit down before you fall down.
@@ -91,26 +242,52 @@ Another level, {0}. Survived another day. Keep it up.
 Not bad, {0}. Keep standing tall. Don't let me catch you slacking.
 Another level, {0}. Harder to break now. Keep it that way.
 
+You earned that level, {0}. Take the compliment before I take it back.
+New level, soldier. Check whether it came with any patience.
+Look at the rest of us, {0}. We are allowed to be impressed.
+You earned that level, soldier. Stand where the rest can see you.
+
 ~ other_death
 Down, {0}? Not on my ward. Hold on.
 Stay steady, {0}. Eyes forward. We'll be out of this in one piece.
 Stay still, {0}. I've seen worse. Don't move a muscle.
 Up, {0}. Permission denied to stay down.
 
+Clear a little room around {0}. Give me space to work.
+I saw where you fell, {0}. I'm coming straight to you.
+Keep your place, {0}. I know exactly where you fell.
+Clear some room around {0}. I need space to kneel.
+
 ~ own_death
 Medic down. Somebody write that in the book. Under "embarrassing".
 I should have sat still.
 Medic down. How unprofessional. Better luck next time.
+
+My turn on the stretcher. Mind the corners.
+Well. I had a very good lecture prepared about that exact mistake.
+If I need a gravestone, check the spelling before you pay.
 
 ~ ding
 Level {level}. Fine. More patching. Somebody has to.
 Hm. Another notch in the belt.
 Levels mean nothing. Bandages still need rolling.
 
+Up a level, soldier. Let me see what I can lift now.
+I gained a level. Anyone who cheers gets the heavy end of the stretcher.
+A level. I will allow myself one satisfied nod.
+
 ~ drop
 {item}. Clean it, label it, pack it. In that order.
 Clean that {item}, soldier. Don't want dirt in the ward.
 Clean that {item} first. Rust never sleeps, you know.
+
+Hm. {item}. I was beginning to think this trip paid in blisters.
+Since when does {item} come without a fortnight of bargaining?
+Set {item} aside for the next recruit. I remember starting with nothing.
+Wrap {item} in spare cloth, soldier. I want a quiet walk home.
+I was hoping for dry socks. Of course it is {item}.
+So much for finding a spare buckle. My pack still sags, {item} or no.
+{item}. Wrap it in the soft cloth. Yes, I have soft cloth.
 
 ~ reply banter
 That was close to amusing, {0}. I did not smile.
@@ -118,44 +295,162 @@ Humour can be healing, {0}. Keep it to small doses, prescribed.
 I've heard that one before, {0}. Right after losing a boot in the mud.
 You had me chuckling, {0}. I didn't chuckle.
 
+Bossy, yes. You were halfway to sitting before you thought to object.
+I do fuss, soldier. You make it a full day's work.
+Stubborn is what you call it when I make you finish your supper.
+Apparently I have a bedside manner. It works best from the chair. Sit.
+Good. Send them over, soldier. I want to see how they did it.
+Then they can demonstrate next time. I will take the afternoon off.
+Yes, I count heads. Yours has a habit of wandering off with the rest of you.
+Laugh at my lists, soldier. You were on the one marked fed.
+I check both boots because people keep turning up with two feet.
+Call it fussing if you like. Fold that corner again. [if mood warm]
+This old book is full of people who went home, {0}. Mind how you speak of it. [once]
+Rubbish, soldier? Try setting a straight splint with a handsome crooked stick.
+That kettle has earned its place. It has warmed better hands than mine.
+Once so far, soldier. I gave the impatient one a chair with wheels.
+Ask at supper. I am still deciding whether breakfast counts. [if time_of_day day]
+Spare the comparison, soldier. Tell me what they need.
+If they are having a worse day, {0}, put them first in line.
+I can still carry a pack. Find out if they want theirs carried.
+The apron stays, soldier. It has room for everything I reach for.
+Yes, the hat sits crooked. It keeps the rain out of one ear.
+You try matching colors in the dark, {0}. I was pleased to find sleeves. [if time_of_day night]
+Agreed, soldier. You set the mark. I get a practice throw.
+Name the stakes, {0}. I have a spare biscuit and very little pride. [if mood warm]
+Very well. Fetch a witness with good eyesight.
+Good. Ask what worked, {0}. I can take instruction.
+Once before breakfast, soldier. I skipped breakfast to keep the count down.
+Save the comparison, {0}. Tell me if they need a hand.
+Name the contest. If it involves sitting still, I expect a walkover.
+
 ~ reply grinding
 Water breaks, soldier. No arguing.
 Every tenth fight is a rest stop, doctor's rule. No arguing.
+
+Find a stopping point before you start, soldier. The monsters will always offer another.
+Keep something in reserve, {0}. The walk back counts.
+Give it a minute. You have barely caught your breath from the last one. [if recent kill, health < 30]
+Steady work, soldier. I have worn a path between the same two stones.
+Then stop, soldier. You have finished your shift by my reckoning.
+Boredom is when you miss the loose buckle, {0}. Check it.
+Pick a different stretch of ground. I am tired of looking at that stump too.
+Steady, soldier. I have the next pull picked out and a seat for afterward.
+Better since I moved uphill. I can see what is coming for a change.
+Slow going. The last one carried something worth keeping, so I will allow it. [if recent loot]
 
 ~ reply travel
 Boots in good shape? Long trip, more walking than fighting.
 Pack some bandages. Long trips mean surprises.
 Blisters end more journeys than dragons do. Pack bandages.
 
+Eat before you set out, soldier. Keep enough for the far end.
+Show me where you mean to stop. I want to see the whole route.
+Find a roof while you can still see the road. [if time_of_day evening]
+I will come, soldier. I set a pace people can talk at.
+Make room. I have provisions for two and a rule about crumbs. [if mood warm]
+Stay where you are, soldier. Tell me the biggest thing you can see.
+Think back, {0}. What did the last sign actually say?
+Point out where the sun went down. I can work from that. [if time_of_day evening]
+Then we go by daylight, soldier. I can wait. [if time_of_day night]
+Tell me where it gets bad, {0}. There may be a quiet way round.
+Leave the proud pace at home. On that road the slowest sets it.
+If we have to turn back, I want everyone to hear the order.
+Lead on, soldier. At each fork, stop where I can still see you.
+Gladly, {0}. I count bridges aloud. You will get used to it.
+
 ~ reply rvr
 The frontier, soldier. Where heroes go to need a medic.
 The old wars were more than enough. Someone has to patch up the new ones, though.
 Heading out to the frontier, {0}? I'll keep you in sight, close enough to grab your collar if you falter.
 
+Mend that chin strap before the frontier, soldier. I only brought thread for cloth.
+Going to the frontier at this hour? Leave a lamp for the walk back. [if time_of_day night]
+Save one clean rag for the way home, {0}. I mean clean.
+Let me finish counting before anyone gets ideas about that gate.
+If that is their wall, soldier, lower your voice. Mine is already low.
+I see them. Stay where I can reach you.
+Call out if you lose sight of me, {0}. Use my name.
+Weapons up, soldier. Leave me room to get past.
+Look around now. I want everyone to know where the others are.
+Save the autograph for later, soldier. I need your eyes up.
+Near enough to see the keep? Near enough to lower your voice.
+Spare me the titles, soldier. Tell me what they do under pressure.
+I've treated famous people, {0}. They take up one cot apiece.
+
 ~ opener gear
 Boots, soldier. Good boots over a shiny blade any day.
 Clean bandages over shiny armour, any day.
+
+Fasten the chin strap, soldier. A helmet cannot chase you.
+Try sitting in that breastplate before you promise to wear it all day.
+That breastplate pinches when you sit. Get it fitted before I prescribe a chair.
 
 ~ opener zones
 {zone} has clean water, soldier. First thing I check.
 {zone} was quiet today. Where are the usual pests?
 Paths in {zone} are tricky. Watch your step.
 
+Before we cross {zone}, soldier, pick a place to meet if we scatter.
+Show me {zone} on the map. Now trace the way out.
+I am saving a dry pair of socks for after {zone}.
+
 ~ opener dungeons
 Stay dry, soldier. Dungeons are no place for wet bandages.
 Keep your head down and your health up. Dungeons aren't known for their fresh air.
+
+In a dungeon, soldier, count your turns. Every passage looks familiar coming back.
+Raise the lamp at the stairs. Dungeons have a sense of humour about steps.
 
 ~ reply dungeon
 Dungeon. Fine. Show me the way out first, {0}. Don't want to get lost.
 Don't touch the glowing bits, {0}. It's not a request.
 
+I will come. Keep the lamp steady when I stop.
+Lead on, soldier. If I say hold, the whole line holds.
+Count me in, {0}. Leave room on the stairs for someone coming back up.
+Yes. Tell me what you hear before you go looking for it.
+Dangerous enough to whisper about? Keep whispering. I heard you.
+If the steps are slick, soldier, use the wall. Pride has poor grip.
+Check that lamp now, {0}. The spare wick lives in my pack.
+If we all come out hungry, I will call that a fine dungeon.
+Send eyes, soldier. I am the hands you will need back here.
+As far as that corner. If you cannot hear me, I have gone too far.
+I can look, {0}. Agree on a signal before I take a step.
+Yes. I go in anyway. Give me a moment to get my bearings.
+I can work in the dark, soldier. I would rather see your face.
+My first ward lost its lamps once. I still count the steps to any door. [once]
+Single file through the dungeon, soldier. Leave me room to reach you.
+Send me ahead alone and you can explain the empty ward.
+Darkness behaves itself. Somebody always insists on proving they can see in it.
+
 ~ reply trading
 Trading, {0}. Haggling is unnecessary. Raises the blood pressure.
 Trading, {0}. Bandages are currency here. Take them or leave them.
 
+Lay it out, soldier. I want to see what you value.
+I will trade, {0}. Show me the side you put face down.
+Keep your coin. That is a fair swap as it stands. [if mood warm]
+Name what you need, {0}. I charge extra for pointing at the whole pack.
+Show me what you mean. Anything under the red cloth is spoken for.
+Set your pack down. I want to see the seams before we swap.
+My gloves stay with me, {0}. They have finally learned the shape of my hands.
+Does your belt have a loop for shears? If so, we can talk.
+Try mine on, soldier. If you cannot kneel in it, there is no trade.
+Rare, is it? Set it closer. The light is poor over there.
+I have no use for it, {0}. What did you say it was made of?
+Wrap that properly, soldier. Leave the corner loose so I can see the mark.
+Set your coin down, soldier. Count your change where I can see.
+
 ~ opener fun
 A scratch is a hug from a cat. A wound is a handshake from a bear.
 You all look like you need a nap, not a fight. Drink water first, then rest.
+
+I like the first print in fresh snow. I make it count.
+Leave me the heel of the loaf, soldier. I like the chew.
+Rain on a waxed cloak. I could listen to that all afternoon.
+Give me a smooth stone and a pond. I can spare a minute.
+I warm my gloves by the fire. They can have the good seat.
 
 ~ opener realm
 Camp's quiet. Water's clean. Everyone back. Good.
@@ -164,12 +459,18 @@ Camp's quiet. Water's clean. Everyone back. Good.
 {monster} provided solid experience. Clean fights, clean wounds. Good.
 Another level, another batch of battle-scarred soldiers to mend. Level {level}, here we go.
 
+Every new level buys me another way to tell people to sit.
+I used to count levels. Now I count what I can carry uphill.
+
 ~ opener rvr
 Counting... One, two, three, four, five. Good. No missing.
 
 # --- Realm flavour: a few lines each, only where the realm matters. ---
 
 # Midgard: Eaglefang, Dwarf Healer. Stocky, stubborn, plain-spoken; patches people by the forge and the fire.
+On the frontier, soldier, keep your voice below the wind.
+A keep wall makes fine cover. Leave room for the gate to shut.
+
 ~ reply joke
 Hm. That was funny, {0}. I am not laughing. This is my face.
 Fine. One laugh. Then back in range, {0}.
@@ -184,6 +485,17 @@ Careful, soldier. Laughing with a cracked rib hurts. Ask me how I know.
 Hm, a dad joke. That means {bot:shnacksize} is within range, and I can always tell. [if nearby shnacksize] [cooldown 30m]
 That joke needs a medic, and as I AM said medic, I decline. [if nearby shnacksize] [cooldown 30m]
 
+Yes, soldier. Very clever. Which bit did you say last?
+A dry one, {0}. I like those. Give me a moment.
+Quite. I was waiting to see who else caught it.
+My teeth hurt now. I hope you are pleased.
+Put that pun down, soldier. It has done enough damage.
+One more like that and I charge you for the groan. [cooldown 30m]
+That got a snort out of me. High marks, soldier.
+I nearly kept a straight face. Give yourself half a point for the pauses alone.
+Good joke, {0}. Give me a moment to get my scowl back. [if mood warm]
+Of course I got it, soldier. Let us see if you can explain it.
+
 ~ reply grumble
 Sit. Breathe. Then complain, {0}. In that order.
 Bad day? Drink some water. Then tell me again.
@@ -195,6 +507,14 @@ Slow down, {0}. Mistakes come from rushing. Ask anyone in a ward.
 Fine. Grumble. {bot:spyburd} says it helps. {bot:spyburd} says a lot of things.
 You are tired, {0}. I can see it. Rest after this one. That is an order.
 Rough day, soldier. You are still standing. Count that.
+
+My shield arm agrees with you. It has been making its case since.
+You can call that fight ugly, soldier. I had a closer view.
+A fight that makes me count people twice gets no praise from me.
+Put your pack beside mine, {0}. I can watch both while you sleep.
+Close your eyes, soldier. I promise the next hill will wait.
+That buckle has beaten you twice. Let me undo it.
+That fight took longer than my patience. My knees filed a separate complaint.
 
 ~ reply smalltalk
 Hm. Go on, {0}. I am listening. I am also checking your color.
@@ -208,6 +528,14 @@ Persoper would make that into a whole show. Tell me the short version, {0}.
 Hm. Warm fire, full water skin, everyone in range. That is a good night.
 Did I ever tell you about the time I had Chinese delivered but I did not actually order it?
 
+Rain gets into everything. Put your spare socks inside your shirt.
+Morning already? Good. I can finally see which herbs I picked. [if time_of_day morning]
+Wind like that will carry off my clean cloth. Put a stone on it, soldier.
+Cold evening, {0}. Bring your hands over here before you drop that cup. [if time_of_day evening]
+Keep talking, {0}. I can mend this strap without looking.
+Save that tale for the next long walk, soldier. I like the pace of it.
+Keep talking, {0}. I have one more seam to mend.
+
 ~ reply question
 Short answer: yes. Long answer: drink some water first, {0}.
 Hm. Ask me after the pull. I answer better when everyone is standing.
@@ -219,6 +547,14 @@ Hm. I have seen that go both ways. Mostly the bad way.
 Ask Persoper. She has an opinion on everything. Some are right.
 That is a fair question, soldier. I will think on it. Quietly.
 Fine. Yes. Now stop asking and pull.
+
+Leave that with me, {0}. I want to check the wording. [if mood warm]
+There is a person who knows. I am taking suggestions as to who.
+Ask it on paper. I find some questions improve when left under a weight.
+Certainly. I would put my name to that in ink.
+On my word, soldier. You can settle the argument now.
+That much I can promise, {0}. Remember who said it first.
+Put it in writing, {0}. I can frown at it properly then.
 
 ~ reply compliment
 Hm. Thank you, {0}. Do not tell anyone.
@@ -232,6 +568,17 @@ Hm. Persoper usually gets those. I will not tell her you said it.
 Good hands, steady head. I was taught well, {0}. Thank you.
 Fine. That was nice. Do not do it again during a pull.
 
+Steady hands come from practice, soldier. That was kind of you to notice.
+Say that where the apprentices can hear. They think clean cloth folds itself.
+I was pleased with that stitch too, {0}. Keep your sleeve clear of it. [if mood warm]
+Flattery earns you the good chair. Feet off the rung.
+The coat has pockets, soldier. That was my entire brief.
+You noticed the clean collar, {0}. I was starting to think it was wasted. [if mood warm]
+Apparently this is what happens when I find both halves of the same buckle.
+So did I, {0}. Keep a place for me next time. [if mood warm]
+Good company, soldier. I found myself taking the long way back.
+You gave the quiet ones room to speak. I would go with you again.
+
 ~ reply agree
 Good. Finally someone listens.
 Correct, {0}.
@@ -244,6 +591,16 @@ Right, {0}. Now do it.
 Good. Sensible. Rare, in this group.
 Yes, soldier. Now let us move.
 
+That nod will do. I was running out of ways to say it.
+An excellent opinion, {0}. I keep one just like it.
+Say it louder, soldier. I want the back of the group to hear.
+You came to that on your own? Hm. I can spare a smile. [if mood warm]
+Then take the lead. I want both hands free.
+Before we start, soldier, tell me where the plan can go wrong.
+On my mark, {0}. I have one strap left to fasten.
+Settled. Anyone joining us now gets the short version.
+You took my meaning, soldier. See that the others do.
+
 ~ reply quote
 Hm. I know that line. A patient said it once. Then tried to stand up.
 Old line, {0}. Still good. Sit down.
@@ -255,6 +612,159 @@ Hm. Good line. Better from someone standing still.
 Persoper will know where that is from. Do not ask her. It takes an hour.
 Fine, {0}. You know your stories. Know your pulls too.
 Hm. Somebody read a book. Good. More people should.
+
+Save the next line. I want to see if I remember it.
+You have the voice right. Hold that expression while I look at your teeth.
+As you wish. The speaker had better manners than most of my patients.
+I know the scene. You left out the bit where everyone regrets it.
+That sounds better from a throne. Here, you'll have to make do with a stool.
+
+~ reply orderfollow
+Lead on. I will leave enough room for you to stop.
+I am behind you, soldier. Give the low branches a word of warning.
+Take the turn when you are ready, {0}. I have your pace.
+Lead on, soldier. If I stop, there is a reason.
+
+~ reply orderstay
+I will hold this spot. Mind you come back to relieve me.
+Leave it with me, soldier. I have stood watch in worse shoes.
+
+~ reply ordercome
+Here, {0}. Show me what brought me over at that pace.
+Made it. Give me one breath before you give me another job.
+On your left, soldier. I took the dry way around.
+
+~ reply orderassist
+With you, soldier. Count my next swing as yours.
+That one, {0}? Keep at it. I am coming in beside you.
+I have your target. Keep it where I can see it.
+
+~ reply orderrest
+Fine. Wake me if anyone needs more than a blanket.
+You can have the next watch, soldier. Keep the lamp low. [if time_of_day night]
+I will sit. My knees have been waiting to hear you say that.
+Taking a rest, {0}. Put the bandage roll where I can reach it.
+
+~ reply orderleave
+I am stepping out, {0}. The spare cloth stays with your group.
+Understood, soldier. I will take my pack. You keep the dry seat.
+
+~ reply orderpull
+I will bring it over, soldier. Leave me space to turn.
+One coming. Save your questions until I am back in reach.
+Let me set the pack down first. I run better without the cookware.
+One coming up, soldier. I intend to keep it at one.
+
+~ reply orderno
+Ask me for another job, {0}. I can give you a yes to that.
+No, soldier. I gave my word that I would stay with this patient.
+Give me another order, {0}. I would like to get you home.
+
+~ reply orderbusy
+Hold that thought. I need my breath for this fight. [if in_combat]
+Wait until I dismount, soldier. I need both hands for these reins.
+Give me a moment, {0}. I have someone to get through this fight. [if in_combat]
+Tell me at the next halt. The hoofbeats took half of that.
+
+~ reply ordernot
+That call belongs to my group leader, {0}. Send it through them.
+I take orders from the one leading this group. Point me their way, soldier.
+
+~ reply ordernotarget
+Give me a target, soldier. I see nothing to assist with.
+My hands are free. Mark what you need them for.
+Pick something, soldier. I have all the help ready and nowhere to put it.
+
+~ reply orderfull
+Pulse steady. Power full. Save the cot for someone else.
+I am sound and rested, {0}. Take your own advice.
+Pulse steady. Power full. Give the seat to somebody who needs it.
+
+~ reply orderaway
+Consider it done. I still remember who started this. [if mood cool]
+Understood, {0}. I reserve the right to look sour.
+I heard you, {0}. Watch how well I follow an order I disagree with.
+Consider it done, soldier. Consider the earlier matter open.
+
+~ reply orderpullwhat
+Which one am I fetching, soldier? Pick before I move.
+Point out the quarry, {0}. I prefer one at a time.
+Name what you want brought over. I have enough surprises.
+
+~ reply orderpulleasy
+That grey speck, soldier? Fine. Try to look busy.
+I could pull that by opening a sack of crumbs.
+This one merits a stern look. Perhaps half of one.
+
+~ reply jokeask
+Why did I discharge the scarecrow? It was fit for standing duty.
+Why did the skeleton sit so still? Finally, somebody listened.
+
+~ reply jokeguess
+Correct, soldier. I had a whole hint ready. Wasteful.
+Exactly, {0}. You may look pleased for one breath.
+Wrong answer. Good reasoning. That is an irritating combination.
+You found it before I finished. Next time I charge for interruptions. [cooldown 30m]
+You got it, {0}. I had a perfectly good hint ready.
+
+~ reply jokelaugh
+Hah. That went straight through my guard, soldier.
+My mouth did something. You have no witnesses. [if group_size < 2]
+Give me a moment, {0}. I nearly dropped the needle.
+That noise was mine, {0}. You get to hear it once. [once]
+
+~ reply groan
+Ugh. I felt that in a tooth I no longer have.
+That punchline needs a splint, soldier. Hold it steady.
+Mercy, {0}. Leave the rest of the joke where you found it.
+Give me a moment. Even my teeth objected to that.
+
+~ reply jokeback
+Try this, soldier. What does a shield eat for breakfast? The first blow.
+One from the ward. I ordered bed rest. The patient put the bed outside.
+My turn. Why do shields make poor patients? Too defensive.
+
+~ reply jokequit
+Keep the punchline, soldier. I am taking my chair.
+I am leaving while I can still remember silence. [cooldown 30m]
+I am leaving, soldier. Tell the door the next one.
+
+~ reply jokereturn
+That was a corridor inspection, soldier. The corridor passed.
+I meant to come back, {0}. I left my stern look here.
+The walk was scheduled. Your timing merely made it urgent.
+
+~ reply laugh
+Turn your face away, {0}. It starts again every time I look.
+That is catching. I may have to quarantine this bench.
+
+~ cheeky_reply banter [if tone_down off]
+Careful, soldier. That sentence took a turn without signalling.
+A raised eyebrow is all that gets you, {0}.
+I heard both meanings. One of them can wait outside.
+Say it again slowly. I want to see where you went wrong.
+
+~ cheeky_reply greeting [if tone_down off]
+Good evening, soldier. That smile is doing all the talking. [if time_of_day evening]
+Hello, {0}. I see you put on your best bedside manner.
+Quite an entrance. Come in before the doorway starts blushing.
+Steady, {0}. I take a pulse before I take a compliment.
+
+~ cheeky_reply grouping [if tone_down off]
+There is room beside me, soldier. Mind where you put your elbows.
+You can join, {0}. I expect that much enthusiasm on the march.
+Fine. You watch my back. Discreetly, if you can manage it.
+Save me a spot beside you, {0}. For ward supervision, obviously.
+
+~ opener trading
+I sell whatever I have cursed twice while packing.
+Rare, is it? Ask whether anyone knows how to mend it.
+If the buckle needs its own buckle, take a coin off.
+
+~ opener classes
+Any {class} who can fold a blanket has a place in my camp.
+A {class} gets the same size bowl as everyone else. I checked.
+Show me what a {class} carries, soldier. Start with what rattles.
 
 === midgard
 ~ ambient

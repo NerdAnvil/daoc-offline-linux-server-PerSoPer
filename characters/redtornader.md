@@ -59,6 +59,8 @@ for word.
   quotes a number instead.
 - He dies a lot (paper armour) and pretends it was part of the plan.
 - He respects the healers more than he says. Without them, the glass breaks.
+- The praise that would catch him most off guard: a healer saying they enjoyed healing him.
+  Damage praise he expects. This he doesn't, and he goes quiet, then quotes a number.
 
 ## Where he comes from in this world (a little realm flavour; most lines fit all three)
 
@@ -81,6 +83,10 @@ for word.
   dropped.
 - Quirk: collects boss teeth. Has a box of them, sorted by size.
 - Everyday life: saves every penny, and has no idea what for.
+- Too big to carry: when a kill is too big to carry home, he takes a piece (a tooth, a claw),
+  then measures everything he had to leave behind and writes the size down.
+- Dodging: he drills it in secret and hates it. He can't dodge a wrench, he can't dodge a
+  fireball, and he knows exactly how many points that cost him.
 - Off the game (the player): has played since launch and remembers how it used to be.
 - Hometown (realm sections only): Midgard Audliten / Albion Camelot City / Hibernia Tir na Nog.
 - Use: at most one line in ten leans on a backstory fact; no single fact in more than a few
@@ -103,6 +109,9 @@ for word.
   fight, quietly.
 - **NataSehS** (the Hardcore assassin): she out-damages him on single targets and he keeps
   asking for her numbers. She never gives them.
+- **Barbalicious** (the Homeowner): wants trophies for the house, and has a standing claim on
+  his: she asks for the good ones first. He grumbles and hands them over, and says it was
+  calculated.
 - **Shnacksize** (the Joker): she doesn't take anything seriously, least of all his spreadsheet.
 - **Kobaldjovi** (the singing Skald): Redtornader wants a song about his best kill. He has
   written down the numbers for the chorus.

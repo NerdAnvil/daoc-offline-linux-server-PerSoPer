@@ -20,65 +20,351 @@ Swinging my two-hander, feeling the weight. Life's good, eh.
 Should I save this for later, or just dig in, eh? It's a tough choice.
 Smells like something's cooking over here. Want a bite, buddy?
 
+A good two-hander settles into my palms like it knows where home is.
+The nice thing aboot a long haft is nobody crowds my elbow.
+I like a blade with a bit of weight. It finishes the swing while I think.
+Given the choice, I'll take the grip there's room to warm both hands on.
+Everybody stopped to check the map, so I sat. Turns out it was upside down anyway.
+That bend looked pretty, so I took it. Anybody recognize this stump?
+One slow practice swing and the grass is shorter. Only on this side, mind.
+Halfway through shaking out my cloak, I decided the breeze could finish the job.
+Anybody else hear hurry up and suddenly need to adjust a buckle?
+Wet socks are a long walk's way of asking how polite I really am.
+Crowds make me wish I'd brought something very interesting to point at.
+I can get a full pack through a narrow gate. Took me longer to learn aboot turning sideways.
+Once held a door through a whole fight. Everybody thanked the latch.
+I make a decent stew, judging by how often the ladle goes missing.
+My two-hander took the heads off three weeds in one swing. The weeds started it.
+Sometimes I wonder if anybody notices when I head off. My boots certainly announce it.
+Gets a bit lonely doing all the smiling. Ah, there's probably a wrinkle stuck that way.
+I like being asked along. Saves me from hovering nearby and studying the same fern.
+Praise makes me want to hide. Bit of a job finding a bush wide enough.
+This whetstone's worn to fit my thumb. I'd have to start all over with a new one.
+I'm sewing a lining into my robe, and so far I've got one very warm sleeve.
+Flat pebbles go in this pouch. I'm saving the one that feels like a good last throw.
+See the extra hole in this strap? I punched it so the pack would fit smaller shoulders.
+I keep spare buttons on a string. The fancy one gets to hold the plain ones on.
+That fog can have the hill for a while. I wasn't using the view. [if time_of_day morning]
+Evening light makes every dent in my gear look like I put it there on purpose. [if time_of_day evening]
+Hear that rain ease off? Even the sky likes to sit a spell.
+There's a breeze coming out of that cave. Polite of it to meet me halfway.
+Stars are out. I count them till I forget which one was first. [if time_of_day night]
+First parcel I ever carried was marked fragile, so I apologized at every pothole. [once]
+My aunt once left room in a sleeve for me to grow. I grew into the other sleeve too.
+There was an imp I tried to step around. It took that personally, so now I do too.
+My first time speaking to a crowd, I thanked the stool for coming. It was closest. [once]
+There's always somebody who jumps every puddle. I like walking with them. They find the deep ones.
+People who say it's just up ahead tend to have lovely long strides.
+Quiet types point out the good views with an elbow. I like that arrangement.
+Some folks fold a borrowed blanket better than I fold my own. I lend those folks the good one.
+Funny how the loudest thing in that fight was my buckle coming loose. [if not in_combat]
+My feet drew a neat little circle back there. Shame the rest of me was improvising.
+That last swing parted my hair. Handy, since I left my comb behind.
+Turns out I can duck faster than I can say duck. Somebody else ought to say it.
+We traded places so often I nearly thanked the mob for keeping my spot.
+Best part of a two-hander is when the swing gets easy and the axe does the walking.
+My knees heard us stop. They've already made other plans. [if not in_combat]
+I'll take the path with the wildflowers. The short one's mostly ankles and mud.
+I don't mind a hurry, pal, if it can wait till my other boot's on.
+Imps could stand to knock before they start chewing on the door.
+I once carried a chest so heavy they asked me to put it back and guard it.
+I like when folks ask me to stay. Easier than asking myself, eh. Anyway, nice breeze.
+I've been patching this bedroll so long I think the patches own it now.
+Back when I delivered parcels, I got waved at halfway there and welcomed back on arrival. [once]
+Some folks check every barrel. I like those folks. I get to lean on the ones they've finished.
+That thing went around my left side every time. Awful polite aboot passing. [if recent kill]
+
 ~ reply greeting
 Hey there, {0}. Pull up a rock, eh. No rush.
 Oh hi, {0}. Sorry, didn't see you there. I was thinking aboot lunch.
 Hey there, {0}. How's your day going, eh? No rush.
 Oh hi, {0}. Sorry, I was miles away, thinking aboot fishing.
 
+Well, look who found my good side. That's the side with the empty bench.
+Good to see you, {0}. I'd wave higher, but you'd get a sleeve full of dust.
+Welcome, pal. I was just deciding which way looked least uphill.
+Made it over, eh? I left a gap in the shade for you.
+Morning, pal. I'm coaxing last night's embers back to work. [if time_of_day morning]
+You're early, {0}. I'm still lacing yesterday's mud into my boots. [if time_of_day morning]
+Sun's barely up and I've already put the bedroll away crooked. Good morning. [if time_of_day morning]
+How do, {0}? I'm drying my cloak in this skinny bit of sunrise. [if time_of_day morning]
+Pretty good, pal. Though I've been hoping somebody would ask me along today.
+Can't complain, eh? I could use a kind word, if you've got a spare.
+Mostly upright, buddy. Truth is, I still get butterflies before the first pull.
+I'm well enough. Been talking to my boots for company, so this is an improvement.
+Well now, {0}, it's been long enough for my spare boots to become my good boots.
+So that's where you've been. Somewhere out of waving distance, eh?
+I was starting to think I'd have to learn to write letters, buddy.
+Been a fair stretch, pal. Your spot by the fire's got grass growing in it.
+There's a face I haven't seen in an age. Give me a minute to finish grinning. [if mood warm]
+Morning, pal. I'm shaking the dew off my cloak. Stand back if you're already dry. [if time_of_day morning]
+Doing all right, eh. I did practice saying hello first, and you still beat me to it.
+Well, {0}. I started waving at somebody else last week and had to pretend I was stretching.
+
 ~ reply grouping
 Sure, {0}. I'll tank. A bit. Hand me your bags while we're at it.
 Count me in, buddy. Just don't pull the whole room, eh.
+
+Count me in, pal. Tell me which shoulder you want me following.
+I'll join if somebody remembers to holler when we're done looking at the map.
+Make room for me at the back till we get there. My stride takes a while to wake up.
+I'm in, {0}. Can I call the first stretch of level ground a rest stop?
+I'll join. With nobody patching us up, I'd like to meet the smallest one first.
+No healer, eh? I'm game if we pick a bench before we pick a fight.
+Happy to come, pal. I'll stand up front if somebody keeps an eye on my limp.
+That's all right, {0}. I'll join, and we can turn home while we've still got matching eyebrows.
+That's a fair crowd. I'll come if somebody can point out which wave means follow. [if group_size >= 4]
+Room for me in that crowd? Fine by me if one of you keeps track of the names. [if group_size >= 4]
+I'll join the crowd. By the time everybody's ready, I might be too. [if group_size >= 4]
+Sounds like enough boots to drown out my squeaky one. I'm in, pal. [if group_size >= 4]
+With that many folks, count me in. I'll bring an extra strip of bandage for whoever says they're fine. [if group_size >= 4]
+I'm in if I can walk at the back. Makes it easier to spot what we drop.
+I can come, buddy. With no healer, let's turn around while turning's still the easy part.
+That's a fair crowd, eh. I'll come if somebody else does the introductions. [if group_size >= 4]
 
 ~ reply abuse
 Oof. Okay, {0}. I'll just be over here, being sorry aboot it.
 Hey now, guy. No need for that. Want a snack?
 Sorry to hear you feel that way, pal. No hard feelings, eh?
 
+Fair enough, pal. I'll try standing where you'd rather have a sturdy object.
+Tell me what you needed, {0}. I do better with a finger pointing at the thing.
+I reckon I've got one good use left in me. Mind if I save it for when you need it?
+Even my old boots get called useless till the ground gets cold.
+All right, pal. I'll leave a little room for the wind.
+You got it, {0}. I'll put the rest of that sentence away for later.
+Quiet suits me fine, buddy. You can have first turn breaking it.
+There goes my speech. It was mostly aboot the bench anyway.
+Fair enough, pal. I'll give my jaw a little time off.
+Sorry, {0}. I can wear out a welcome standing perfectly still.
+I'll take a step back, eh. I've got a pretty wide step.
+You can have the quiet end of the bench, buddy. I'll scoot.
+I've been called worse by a buckle, pal. Still got it done up.
+Fair enough, buddy. I'll let my boots do the squeaking. [cooldown 30m]
+Sorry, {0}. Give me a wave when I'm wanted. A little one'll do.
+I can move downwind, pal. Works for campfire smoke, so there's a chance. [cooldown 30m]
+
 ~ reply jokequit
 Oh, buddy, that was rough. I'm gonna go walk that one off, eh.
 Sorry, {0}, that one hurt. I need some air aboot it, back in a bit.
 Okay, I'm out, pal, and I'm taking my snacks with me.
+
+That's it, I'm leaving. Imagine a door slamming, pal. I'm outside and doing my best.
+You'll have to tell the next one to my footprints, {0}.
+I can take a hit, buddy. That was a whole different kind of punishment. I'm off.
+I'm going round the corner, pal. If the joke follows me, give it the wrong directions.
+I'm leaving, pal. If there's another punchline coming, give it my regards.
 
 ~ reply jokereturn
 Alright, I'm back, eh. Still thinking aboot that joke, though.
 Sorry I left, guy. It was a real stinker, but I missed you all.
 Back, buddy. I ate a snack and feel much better aboot it now.
 
+See, {0}? A good entrance needs a little room, so I went and made some.
+Right on time, eh. I meant to give that punchline a head start.
+Well, that was my scheduled dramatic exit. I even closed the door softly, eh.
+
 ~ reply compliment
 Ah, thanks, {0}. It's my aunt's sweater, though. She's convinced chunky is charming.
+
+Thanks, pal. I mostly stand where there's room for something to bump into me.
+That's kind, {0}. I was hoping the second swing looked like part of the first.
+Glad you think so. I'll take the compliment while I've got both hands free.
+You think so? I polished the buckle you can see from here.
+Why, thanks. This coat usually does better from a distance.
+Really, {0}? I'll stop tugging the sleeves down, then.
+I liked being in your group too. I was hoping somebody would ask me to stay.
+Save me a spot next time, eh? Anywhere I can hear you laugh. [if mood warm]
+My feet were sore an hour ago, {0}. I only just remembered.
+Funny how a long day can feel short with the right company.
+Thanks, pal. I still look surprised when the big swing goes where I meant.
+Well, thanks. I polished the buckle and hoped the rest would take the hint.
+That means a fair bit, {0}. I was hoping you'd ask me along again.
 
 ~ reply banter
 Ah, the sweater's fault, {0}. My aunt knits me stuff that makes me look chunky. Eh, I wear it anyway, to be nice.
 No rush, pal. Slow and steady wins the race, even if I'm the tortoise.
 
+Slow? Sure. If I hurry, all this armour makes a terrible racket.
+You can always spot me bringing up the rear. Handy when you need to count heads.
+I've got a steady pace, {0}. It steadies up nicely whenever there's a bench.
+My boots came as a pair, buddy. I like to give each one its turn.
+I can live with second, pal. Does it come with somewhere to sit?
+They earned it. I was still deciding which way to face.
+Fair call, {0}. I'll do the clapping. I've got the big gloves for it.
+I sit down early so there's a warm spot when you finally stop pacing.
+Somebody's got to carry the spare gear, pal. It looks lonesome down there.
+I take the long way so you've got time to miss me, eh.
+Both hands on the axe, buddy. Keeps me from pointing out your footwork.
+A two-hander's got character, pal. Mine announces me every time I go through a doorway.
+There's a lovely little moment when the swing carries itself. That's what I like, {0}.
+I like its company. You can lean on a big axe when the ground's wet.
+Twice, pal. The second time I knew exactly what I'd done, so that's progress.
+I quit counting after the chalk broke. That felt like a sign.
+Four by my reckoning. I've made peace with three of them.
+That's a rough day they've had. Should we make some room by the fire?
+I'm doing fine, pal. How aboot we give them a hand with that pack?
+I'd have been in the same spot if somebody hadn't held the gate for me.
+Well, I'll lend them my spare gloves. A bad day feels worse with cold fingers.
+These boots look silly standing still. Give them a puddle and they'll win you over.
+I picked this hat for the shade, buddy. The shape was a surprise.
+The elbow patches are meant to be there. One's just a little ambitious.
+You're on, pal. Can we start when my buckle stops swinging?
+I'll have a go. If we tie, I reckon that calls for a sit.
+All right, buddy. You pick the stakes. I've got a very ordinary pebble.
+Yep, I'm slow. Gives everybody time to change their mind aboot leaving without me.
+Good on them, eh. I hope they got to see how well they did.
+A two-hander's lovely, pal. Even when I miss, I get a little breeze.
+I counted two before breakfast. After that I put the tally away and had a pretty good day.
+Sounds like they could use a hand. Want to come lend mine with me, pal?
+The hat's doing its best, {0}. I gave it a lot of head to cover.
+You're on, buddy. Can we make the finish line somewhere nice to sit?
+
 ~ reply trading
 Is it a two-hander, eh? If not, at least it's a snack, right?
+
+Spread it out, pal. I've got a knee that makes a halfway decent table.
+Sure, {0}. Tell me what you'd like for it before I fall in love.
+I'll hear your offer once I've got both feet under me. Hard to haggle sideways. [if in_combat]
+If it's bread, name your price quick. I make poor decisions around a crust like that.
+Coin's fine, pal. What are you after? I've got a few things worth untying.
+Depends which thing, {0}. Point with one finger or I'll unpack the whole lot.
+For you, I'll knock a little off. You waited while I counted last time. [if mood warm]
+Give it a look in daylight first, eh. Firelight makes all my junk look expensive. [if time_of_day night]
+I'd trade this belt, sure. It's been giving me its opinion all day.
+Tempting, {0}, but my old blade fits my hands like they grew around it.
+Soon as the fighting stops, pal. I'd feel silly getting caught with one boot off. [if in_combat]
+Try my cloak on first, eh. On most folks it's a little more cloak than they bargained for.
+Rare, you say? I'll just happen to stand where the light's better.
+I'm perfectly content with my gear, {0}. How much does yours weigh?
+Carry on. I was leaning over your shoulder for my posture, anyhow.
+I'd swap, sure. Mind if I say goodbye to my old gloves? They've been very patient.
+Rare, eh? I can keep walking. Though I could keep walking a little slower past your pack.
 
 ~ reply travel
 Sure thing, pal. I know a scenic route that takes a while, but it's worth it. Eh, no rush.
 
+That's a fair way, pal. Give your boots a kind word from me.
+Safe travels, {0}. Hope the wind's at your back for the uphill parts.
+You'll have a good sit coming after that walk, eh. Take mine if I'm up.
+I'll come along. If I start waving at sheep, feel free to keep walking.
+Sure, buddy. Let me walk on the windy side. I've got a broad coat.
+I'd like that. Mind if we start at a pace my knees can agree to?
+What was the last landmark, pal? Even a funny stump gives me somewhere to start.
+Stay put a minute, {0}. It's easier to find you if only one of us wanders.
+Let's head back to the fork, eh. I'll put a stone by the turn we take.
+Bandits, eh? I'll walk on the ditch side. My boots are already a mess.
+That road can wait till morning. I like seeing what's trying to bite me. [if time_of_day night]
+Stick beside me, pal. Two sets of ears ought to make up for mine.
+Give me your pack for this stretch. I'd rather you had both hands free.
+That's a fair walk. Take my spare socks, pal. Dry feet make the last hill shorter.
+I'll come, {0}. I like to wave at folks, so leave me a hand free.
+Let's walk back to the last place you recognized. I'll be relieved to see it too.
+I'll take the road side, buddy. Anything in the ditch can come say hello to me first.
+
 ~ reply dungeon
 Sure thing, pal. I'm bringing snacks. No rush getting in, eh?
+
+Count me in, {0}, if we give the short ceilings a little respect.
+I'll come if you bring something to mark the turns. Every left looks familiar down there.
+Sure, but let me snug these straps first. Sounds like a cupboard falling down when I walk.
+Happy to come if we stop where there's a draft. I like to know the outside's still there.
+Dangerous suits the look of it, eh. Even the entrance seems to be clenching its teeth.
+I'll mind the corners, {0}. Last one I rounded took a little off my shoulder.
+Stay close enough to hear me, pal. If I whisper any harder I'll have to shout.
+We can still head back, buddy. The stairs work both ways if you take them easy.
+Let me get in front while you've got that limp, eh. I've got two good legs to be slow on. [if health < 30]
+I'll peek around the bend, pal. If it's clear, you'll hear my regular walk again.
+Leave that light where I can see it, eh. Gives me something friendly to walk back to.
+Give me a minute to set my pack down. It's got opinions about narrow doorways. [if not in_combat]
+Alright, I'll look. If I come back walking briskly, you can ask aboot it later.
+The dark's fine, pal. It's a wet sock in the dark that gets to me.
+Some days I like it. Nobody can see me taking a second try at looking brave.
+I'd be happier with a candle, {0}. Even a stub's got a cheerful face.
+Funny thing is, I can sleep in pitch dark. Soon as I'm standing up I get fussy.
+I'm in if you hold the torch high. Low ceilings and I have a history.
+Dangerous, eh? I'll go first. If the floor gives, you'll get plenty of notice.
+I'll take a look alone. If you hear me say sorry, I've bumped into somebody.
+Dark's fine, pal. It's when the dark clears its throat that I get particular.
 
 ~ reply help
 Need a hand, {0}? Hand it here, pal, I'll carry it.
 
+I'll come, pal. Let me get my feet under me before you invite it over.
+Happy to take the front. If I ask how many, round down so I keep smiling.
+Point it out, buddy. I'll put myself where it has to take the long way to you.
+Give me the height of it first, eh? I like to know whether to tuck my chin.
+Give me a doorway and I'll hold it. Ask me which doorway and we've got trouble.
+I'm handy with a long blade. Getting it off my back indoors takes a minute.
+Heavy packs are my thing, pal. The little clasps are where I call for backup.
+Let me finish this knot, buddy. There. Now the strap can hold itself while I help.
+I had one boot full of gravel. It's empty now, so point me where you need me.
+I'll step in, {0}. Give me a little elbow room and I'll make you a lot. [if in_combat]
+I'm good at keeping a doorway clear. Bit worse at getting my axe through one sideways.
+Let me tuck this loose strap in, pal. Last time it came along, so did the bench.
+One stitch left and I'm yours. I'd do it on the way, but my sleeve's still attached.
+
 ~ reply joke
 Heh. Heh heh. Oh, I get it. That's a good one, {0}.
 
+Ha, that's a keeper. Mind if I borrow it and give you the credit?
+Hah. That's worth a full mug of something warm, pal.
+Heh, excellent. The words are over and my shoulders are still going.
+Well, ha. I'd give that a ribbon if I knew how to tie one.
+Ah, clever. I always laugh a little quieter at the clever ones.
+Ha, exactly. I'd explain it back, but you've already told it so well.
+Mm, that's a thinker. I've done my thinking for the day, but I enjoyed it.
+Oof, {0}. I felt that pun all the way down in my greaves.
+Mercy, pal. That word was minding its own business.
+Ugh. Give me a second. My smile and my groan got stuck in the doorway.
+Ha! Nine out of ten, pal. I'd give it ten if my ribs would quit hurting.
+Oh, that's clever, eh? Tell it to someone else. I'll laugh from over here.
+Oof, {0}. My knees made that noise getting up this morning.
+
 ~ reply farewell
 See ya, {0}. Take the long way. It's nicer.
+
+Good fight, pal. Even my boots look pleased with themselves.
+Take care, buddy. That's the sort of scrap I'll be smiling aboot tomorrow.
+I liked how we handled that one. My shoulders can come down now.
+Sleep easy, pal. I'll sit up till the fire settles. [if time_of_day night]
+I'm off to find a pillow with fewer corners than this helmet.
+Rest well, {0}. I'll oil the buckles that have been talking all day.
+Night, buddy. I'll leave the lantern where you can find it. [if time_of_day night]
+Right, of course. I had a goodbye ready and everything. There it went.
+Off you go, pal. Sorry, I waved with the hand holding my axe.
+Already? Oh, sure, buddy. I was having a nice time is all.
+Tomorrow sounds good, {0}. I'll leave room on the bench.
+I'll look forward to that, pal. Things go sideways nicer with you around.
+That was a good scrap, {0}. I'll grin aboot it when I find all the dents. [if recent kill]
+Right, well. I had a better goodbye ready, but I reckon a wave'll do.
+Tomorrow sounds good, buddy. I'll leave the good side of the fire for you.
+See you then, {0}. I've got a story that takes a while to get to the good bit. [if mood warm]
 
 ~ opener gear
 Saw a guy with {item} today. Nice. Is it two-handed? It should be two-handed.
 A shield would leave one hand free for a sandwich. Tempting, but I'd miss my two-hander's hug.
 
+My new gauntlets are splendid, eh. Anybody know how to unbuckle them with gauntlets on?
+This two-hander swings so smooth I nearly thanked it for leading.
+I like armour that rattles a little. Gives folks time to move before I sit down.
+
 ~ opener dungeons
 Dungeons are okay, but where can I cast my line around here? Eh.
 
+Dungeons make me miss the wind. Never thought I'd say a nice thing aboot wind.
+I like a dungeon with wide stairs. Gives my elbows a chance to come along.
+Funny how a dungeon makes me grateful for a breeze through my boots.
+
 ~ opener fun
 The best part of a fight is the sit-down after, eh. No rush.
+
+I like getting my boots off while the laces are still tied. Feels like I won something.
+Give me a little patch of sun and I'll warm both sides, eh.
+My favourite sound is a big axe settling into a stump. Just a nice solid thunk.
+Sometimes I polish one buckle and leave the rest. That one's having a lovely day.
+There's a bit of bread I save to wipe the pan. Best part of cooking, pal.
+I like watching rain run off my sleeves. Two little waterfalls and I get to wear them.
 
 ~ opener life
 My aunt set me up with someone again. We talked aboot sweaters. Went okay, I think.
@@ -87,16 +373,34 @@ Used to deliver parcels before all this. Always got there. In the end.
 Early shift tomorrow, pals. I'm off at the bell, same as always.
 Poured myself a little cognac. Long shift. Good stuff, eh.
 
+I mend my socks with whatever thread I find. That heel's getting pretty colourful.
+Took my fishing line out to untangle it. The knot and I are taking a break.
+Caught myself humming at the armorer's. Sorry, I get nervous when somebody measures my neck.
+I turn my pillow over before I go to sleep. Nice to start on the cool side.
+
 ~ opener zones
 Took the long way through {zone}. Scenic. Got a bit lost. Still scenic.
 {zone} has a nice spot to sit and watch the clouds drift by, eh.
 
+I like the light in {zone}. Makes even my dented buckle look well cared for.
+These paths in {zone} keep offering me another bend. Polite of them, eh.
+If I ever go missing in {zone}, check the sunny side of the nearest wall.
+
 ~ ding
 Level {level}? Oh, nice. When did that happen, eh?
+
+Up a level, eh? My knees are taking the news pretty well.
+Would you look at that. I got better while I was busy having a nice time.
+I got a level and the ground stayed put. Very considerate of it.
 
 ~ grats
 Level up, {0}? Now that's what I call... fast delivery.
 Well done, {0}. Here's to the next level. Hand me that cake, pal, I'll carry it.
+
+Nice work, {0}. Want to lead for a bit? I'll keep the branches off your back.
+That's a level worth putting a clean shirt on for, {0}. I've got one somewhere.
+Look at you, {0}. I remember when that next level felt a whole hill away.
+Good going, {0}. Go on and grin. We can spare a minute.
 
 ~ own_death
 Eh, it's fine. It'll buff right out.
@@ -104,21 +408,331 @@ Ooohhh.... Thaaaaaat's not gonna buff out.
 Floor's comfy. I'll get up in a minute. Or five.
 Sorry, pal. I was a bit slow there. No harm done, eh.
 
+Well, I died with both boots on. That's tidy by my standards.
+Sorry, pals. If you go around the spot where I dropped, the footing's better.
+I think I'll let my axe go first next time. It's got the harder head.
+Huh. The sky's a lovely colour from down here. Bit of luck there, eh.
+
 ~ other_death
 Oh no, {0}. Sorry, buddy. I'll carry your stuff back, eh.
+
+Stay put, {0}. I'll find us a way back with fewer teeth on it.
+Sorry you went down, {0}. I can sit here a spell if you'd like company.
+That was a rotten spot to fall, {0}. I'll try to stand in it first next time.
+I've seen you pull off harder things than getting back up, {0}. Easy does it.
+{0}, if anybody asks, you were checking whether the ground was safe. Thorough job, pal.
+Easy there, {0}. I'll keep watch till someone can get you back on your feet.
 
 ~ drop
 {item}? Delivered. Eventually.
 Hand it here, pal, I'll carry it. This {item} is heavy, which is great. I love carrying things.
 Found {item}; hope it's a two-hander. If not, makes a great doorstop, eh?
 
+Oh, {item}. I was about to walk right past. Good thing I walk slow.
+Well hello, {item}. I do like a surprise that holds still.
+I'll take {item}, eh. I had a pocket that wasn't pulling its weight.
+Maybe the armorer can tell me what {item} is worth. I'll wipe the mud off first.
+Anybody want {item} for a swap? I'd take a dry pair of socks.
+I had my heart set on a two-hander. Come on then, {item}, you're coming anyway.
+Fancy getting {item} when I was hoping for boots. Guess I've got another walk in these.
+I'll wrap {item} in my spare shirt. Finally packed that thing for a reason.
+I was hoping for something with a longer handle. Maybe somebody's hoping for {item}.
+
 ~ cheeky_reply banter [if tone_down off]
 Too big to swing, eh, {0}? That's what she said. Sorry.
+
+Needs a firmer grip, eh? That's what she said. Sorry, pal.
+Mind how you say that, {0}. Even my helmet's getting warm.
+Easy, buddy. My eyebrows only go up so far in this helmet.
+Well, I heard it too. I was just giving it a chance to walk home.
+Sorry, I had a polite answer ready before you said deeper, eh.
 
 ~ cheeky_reply grouping [if tone_down off]
 Grouping up, eh? No rush, pal. That's what she said. Sorry, couldn't help it.
 
 # Midgard: Shempenstein, Valkyn Warrior, from Gna Faste. His heckler is the wee wolf.
+Sure, I'll join. We'd better leave room for my axe. It takes up most of a bench.
+If we're pairing up, pal, you should know I let the other person pick the road.
+Save me a slot, eh. Preferably one where I can get my shoulders through.
+Count me in, buddy. I'll keep a straight face till the first pull, probably.
+Room for one more, eh? I can stand sideways.
+If we're getting close, pal, give my axe a little room too.
+
+~ reply thank
+Anytime, pal. My sleeves were rolled up anyway.
+Glad it helped. I was standing on that end of the rope by accident at first.
+You're welcome, {0}. I get fidgety when I see a loose end I can tie.
+That one had a fair bit to say. My axe and I listened for as long as we could. [if recent kill]
+You're welcome, pal. For a second there I thought I'd have to sharpen the other edge.
+It came all that way to meet me. Seemed rude to make you walk over too.
+Wear it out, buddy. That's a better thank you than keeping it polished.
+Glad it suits you, {0}. On me it kept catching the door latch. [if recent loot]
+Consider it rent for all the room my elbows take up, pal.
+You'd have done the same, buddy. Might've got your sleeve caught less, though.
+Glad I could, pal. That thing had a look like it would've followed you home. [if recent kill]
+Wear it in good health, eh. It was getting terribly good at being a doorstop.
+
+~ fallback
+Pardon, pal? My helmet caught more of that than I did.
+Could you run that by me again? The last bit went round the corner.
+Sorry, {0}. I was scraping a boot. Would you say it once more?
+I caught a word and a half there. Can I have the rest, eh?
+Beg your pardon, pal. I leaned in with the ear that hears worse.
+You sailed right past me there. How aboot the balance on a good two-hander, though?
+I lost the thread, pal. Speaking of threads, a robe ought to have deeper pockets.
+That's beyond me, eh. Give me a pack to carry and I'm on firmer ground.
+My head's full, buddy. There's room by the fire if you fancy a sit.
+Beats me, {0}. I can tell you which end of this axe goes forward.
+Sorry, I caught the bit where you took a breath. Could you say the rest again?
+My helmet's got opinions aboot what I get to hear. Say that again, pal?
+You've lost me, buddy. Here, feel the balance on this axe.
+I might need a sit to make sense of that. See any rocks with a backrest?
+
+~ reply grinding
+Give your hands a shake between pulls, {0}. Mine go right to sleep otherwise.
+Pick a good patch, eh. A little shade makes a long hunt feel shorter.
+I'll be nearby, buddy. Wave if your pack starts making decisions for you.
+Pretty smooth, eh. I've finally stopped apologizing every time I step on that root.
+The pack's filling up, pal. It used to make a much quieter landing.
+Slow going, {0}. I caught myself waving at the next pull. They looked familiar.
+Let's find a fresh patch, pal. I've worn a little hollow where I stand.
+Call the next pull like you're announcing a parade. I'll try to look dignified.
+Fancy a break, {0}? I'll see how flat I can get this patch of grass.
+Go on, pal. If your pack starts pulling you sideways, I'll take a turn with it.
+Steady, eh. I'm starting to recognize the patch of dirt I keep falling on.
+Pick one with a funny walk, pal. I like to see how long I can match it.
+We could leave one standing and go find a view. It'll keep our place.
+
+~ reply question
+Absolutely, pal. I'd put my best left boot on it, and that's the waterproof one.
+Glad you asked, {0}. I can answer that without even standing up.
+You can count on me for that answer, eh. I learned it the expensive way. [once]
+I've got two guesses, pal, and they're both giving each other a funny look.
+That's aboot one hill past what I know. Want to see who's over there?
+Sorry, {0}, I'd have to ask around. I know who gives the short answers.
+Oh, absolutely. I'd put my good boots on it, and I've only got the pair.
+I'd ask somebody who knows, pal. Want me to stand there and nod while you do?
+
+~ reply grumble
+That was a rough one, eh. I think my elbows are still having it. [if not in_combat]
+You felt it too? Good. I thought I'd just forgotten how knees worked.
+We earned a long look at the sky after that, pal. Lie back a minute.
+Lean on me, {0}. I don't steer especially well, but I'm steady enough.
+Pick a patch of grass, buddy. I'll take the lumpy side.
+Save your breath. I'll complain for both of us, nice and quiet.
+Here, let me carry the water too. You just tell me when to stop for a sip.
+Yeah, my hands are still gripping the axe and I put it down a minute ago.
+
+~ reply smalltalk
+Sunny enough to air out my boots. I'll set them a polite distance away.
+Bit of fog, eh? I like a walk where the hill keeps its height to itself. [if time_of_day morning]
+Cool out. Makes me want to get a pot going and see who wanders over. [if time_of_day evening]
+Funny how a bench looks lonely till you sit on one end of it.
+Go on, pal. I've got enough walking left in me for a long story.
+I like gates that swing easy. Somebody cared enough to get that right, eh?
+We can talk aboot absolutely nothing, {0}. I'm having a pretty good time with it. [if mood warm]
+Fine day for it, eh. By it I mean finding a warm stone and sitting on it.
+I like a chat that can wander a bit, eh. Mine usually does.
+
+~ reply agree
+There we go. I can quit practicing the rest of my argument.
+Glad you see it that way, pal. I almost talked myself out of it.
+Knew you'd get it. You gave me time to finish thinking out loud. [if mood warm]
+That settles it, eh. My forehead can stop doing that little wrinkle.
+Good, {0}. I'll get us started soon as I turn myself the right way.
+Lovely. Last time I made a plan for one, I had nobody to hold the map.
+Right then, I'll go first. Gives you time to change your mind while I'm still in sight.
+Mind if I sit for half a breath before we start? I do my best getting up slowly. [if not in_combat]
+Ah, good. I was running out of ways to nod at my own point.
+That settles it, pal. I'll carry the gear if you remember where we're going.
+
+~ reply rvr
+Frontier, eh? Leave me a spot on the outside. I've got wide shoulders and very little sense of occasion.
+Safe going, {0}. I'll keep an ear out for your boots on the way back.
+Take the spare bandage, pal. I brought enough to wrap a fence post.
+A keep, eh? I hope whoever built it had to carry at least one of those stones.
+Hold up, {0}. I'll get down low soon as I work out where to put my knees.
+Anybody at the gate? I always feel a little rude walking up with this much axe.
+Those torches make it look cozy from here. That's a very convincing wall. [if time_of_day night]
+Coming this way, eh? I'll save you the spot behind my big shoulder.
+How many, pal? A rough count's fine. I don't need their birthdays.
+Keep your feet under you, buddy. I'll do my best to be the bigger distraction. [if health < 30]
+I wonder if being famous makes it harder to find a quiet place to sit.
+Big name, eh? Mine still gets spelled wrong when I say it twice.
+I'd give them a little nod if we crossed paths. From a nice long way off.
+I'll come to the frontier, eh. Give me a minute to lace the quiet boots.
+That's close enough to see the banners, eh. I'll wave from down here.
+Behind me, buddy. Might as well get some use out of my width.
+Famous, eh? I'll ask for a signature if we both get a breather.
+
+~ reply quote
+I know that bit. I've been waiting years for somebody to give me a cue. [once]
+Good line, {0}. I always remember the good ones right after everybody goes home.
+Somebody ought to put that in a play. Again, I mean. I'd buy a seat.
+Oh, I liked that part. You left just enough room for the pause, too.
+As you wish. Does that include carrying the saddle, or just the horse?
+I know that one. If a bridge keeper asks my favourite colour, it's gravy brown.
+
+~ reply orderfollow
+After you, {0}. I'll take the tall grass and leave you the good footing.
+Lead on, pal. If the path splits, give me a wave big enough to see.
+I'll keep behind you. Sorry if my boots make it sound like there's more of us.
+Right behind you, buddy. You've got a better eye for puddles than I do.
+Lead on, pal. If my axe scrapes the wall, you'll know I'm close.
+
+~ reply orderstay
+I'll stay put. This stone and I were just getting comfortable. [if not in_combat]
+You go on, pal. I'll keep a hand on the latch in case you come back loaded.
+Leave it with me, {0}. I've got all day and a good view of the path.
+
+~ reply ordercome
+Made it, pal. That last stair had a little more height than advertised.
+I'm beside you, {0}. Sorry, I'll move over so you can see again.
+Made it, {0}. I nearly waved from over there and called it close enough.
+
+~ reply orderassist
+Yep, I see the one. Hard to miss something making that face at you.
+On your target, {0}. I'll come in from the side where there's room for the handle.
+Point again, buddy. I'll get the right one, even if I have to squint.
+Same target, got it. I'll take the side with room for my elbows.
+
+~ reply orderrest
+Gladly. I'll give this little bit of shade somebody to look after. [if not in_combat]
+I'll rest my feet first. They can pass the word up to my back.
+That's a fine order, {0}. I'll obey it all the way down to the grass.
+Set my pack where I can lean on it, eh? I'll be twice as easy to get up.
+
+~ reply orderleave
+I'll step out, pal. Thanks for making a gap big enough for me in the first place.
+Fair enough, {0}. I'll leave you the dry spot by the fire.
+Good hunting, eh. If anyone asks, tell them I finally got out of the way.
+That was a good stretch of road with you lot. I'll take the next bit on my own.
+
+~ reply orderpull
+Yep, I'll pull that one. I'll give it a second to notice me.
+I'll bring it over, pal. Save me a patch of ground with room to swing.
+Sure, {0}. I'll go see if it's as grumpy up close.
+I'll get its attention. Anybody mind if I start with a polite cough?
+
+~ reply orderno
+Sorry, pal, I'll pass. I finally found a spot where both boots are dry.
+I'd rather stay put, {0}. Took me a while to get this comfortable.
+Can I sit that one out? My shoulders just stopped having opinions.
+
+~ reply orderbusy
+Bit busy trading blows, pal. I'll hear you better when the ringing stops. [if in_combat]
+Sorry, I've got the reins. This horse takes suggestions worse than I do.
+Give me a moment, eh. This one keeps interrupting with its elbows. [if in_combat]
+Ask me when I get down, {0}. So far the saddle's winning.
+
+~ reply ordernot
+I'll wait for the group leader, pal. One set of directions is plenty for me.
+Our leader gets to call it, {0}. I'm good at carrying things once I know where.
+My group lead gets first call, buddy. I can still give you a wave.
+
+~ reply ordernotarget
+Pick someone for me to assist on, pal. I'd hate to swing at a bystander.
+I can back you up, {0}. Give me a target before I start guessing.
+Which one, pal? I can swing at the air, but it takes that personal.
+
+~ reply orderfull
+Health and power are full, pal. I'd only be sitting for the view.
+Nothing to fill up, {0}. My health and power beat me to the rest stop.
+Both bars are full already. I could rest my boots, I suppose.
+I'm topped up all round. I can keep watch while you get your wind back.
+
+~ reply orderaway
+Fine, I'll do it. I'm taking the scenic route past my hurt feelings.
+You got it, {0}. I'll get it done before I get cheerful aboot it.
+I'll see to it, pal. Still saving the big smile for later.
+
+~ reply orderpullwhat
+Which one am I bringing over, pal? They all look equally impolite from here.
+Point me at the one you want, {0}. I'd like to make one introduction at a time.
+Who am I pulling, eh? I can wait till you've had a good look.
+Got a target for me? My idea of the nearest one changes when it looks back.
+
+~ reply orderpulleasy
+That one's grey, pal. I'll try to get it here before the fight's over.
+I can pull it, eh. Might leave the two-hander on my shoulder for this one.
+I'll fetch the grey one. Feels like I ought to bring it a step stool.
+
+~ reply jokeask
+Why'd I bring a ladder to the tavern? I heard the chairs were on the house.
+How does a blacksmith apologize? Sorry, pal, that came out a bit sharp.
+Why'd the blacksmith take his hammer to bed? The pillow needed a good flattening.
+
+~ reply jokeguess
+Look at you, {0}. I had a whole hint ready and everything.
+That's a fair guess, pal. Better than the one I tried on myself.
+Hang on, does your answer work too? I may owe you a second riddle.
+You got there while I was still getting comfy, eh.
+That's a better answer than mine. Can I borrow it next time, eh?
+Well, you got it before I could do my thoughtful face. Want to see it anyway?
+
+~ reply jokelaugh
+Heh. Took me a breath, then it got me right in the ribs.
+Oh, that's good, {0}. I nearly dropped the buckle I was fixing.
+There goes my serious face, pal. I had it on nice and straight, too.
+All right, buddy, that's a laugh worth sitting down for.
+Ha. Sorry for the pause, pal. It took the long way round and got me.
+
+~ reply groan
+Mercy, pal. I felt that clear down in my boot buckles.
+Ehh, that punchline took the long way and still missed the turn.
+I'd groan louder, {0}, but I'd hate to encourage you.
+My knees make that sound when I stand up, eh. I'd rather hear them.
+Oof. I felt that one all the way down in my boot buckles.
+
+~ reply jokeback
+My turn, eh. Why'd the tailor quit making capes? Too many people talked behind his back.
+What do you call a sword with no edge? A second opinion.
+Why'd the skeleton bring a blanket? The draft kept going right through it.
+
+~ reply laugh
+Heh. There go my shoulders again.
+Ha, now you've got me wheezing, pal.
+Hang on, {0}, I'm still catching up. Heh.
+Heh heh. Oh, that last bit just caught up.
+Ha! Sorry, pal, I scared myself with that one.
+
+~ cheeky_reply greeting [if tone_down off]
+That's quite a hello, pal. Mine usually comes with a little wave.
+Evening, {0}. I'd wink back, but it looks like I've got dust in my eye. [if time_of_day evening]
+Well hello to you too. I ought to polish my boots for a welcome like that.
+Starting warm today, eh? I haven't even taken my cloak off.
+
+~ opener xp
+Gained a level, eh. Felt it right away. Stood a little taller under the same old pack.
+Funny how a new level makes yesterday's hill look a little shorter.
+I like watching the next level creep up while I'm busy enjoying the walk.
+
+~ opener trading
+Sold my old boots, eh. Nearly told the buyer which puddles they liked.
+Saw a rare piece for sale. The price made me put it down very gently.
+I brought exact change, then found a buckle I liked better. So much for exact.
+I'd trade for a roomier pack. Mine's started making a sound like it's holding its breath.
+
+~ opener rvr
+I can spot a keep from miles away. Finding the entrance is where I slow down.
+Saw someone across the frontier stop to fix a boot. I gave them a minute.
+Out on the frontier, I wave first. Sometimes that's how I find the archers.
+
+~ opener classes
+I like watching a good {class} work. Half the time I forget to swing.
+I'd ask a {class} how they make it look easy, but I suspect the answer is practice.
+I ought to ask a {class} how they pack. My spare boots take up half the bag.
+
+~ opener gripes
+My buckle catches on every bench, eh. One of these days a bench is coming with me.
+I wish cloaks dried from the bottom up. That's the bit that keeps slapping my calves.
+Something in my boot is very sure it belongs there. We've been discussing it for miles.
+
+~ opener questions
+Anybody need their straps checked before we go? I tie a pretty patient knot.
+Which way are we headed, pals? I like to face it while I'm getting up.
+Mind if I take the front? I can clear the cobwebs with my shoulders.
+
 === midgard
 ~ ambient
 Big two-handed axe, happy Valkyn. Life is good, eh.

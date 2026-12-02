@@ -24,43 +24,258 @@ The lawn's looking sharp. Now if the neighbours could just keep their weeds on t
 Well, that's a heck of a thing. Did anyone bring a lunch? Might as well eat while we can.
 Snake gave me a funny look earlier. I haven't forgotten.
 
+I put the porch bench where the sun hits. Now I have somewhere to sit and notice the weeds.
+The gate shuts with a little click. Took all afternoon to get that click.
+I keep the good mugs on the low shelf. Seems silly to make company reach.
+My trophy wall could use a little breathing room. I suppose I could build another wall.
+When the fighting lets up, I like to picture my yard with somebody else doing the raking. [if not in_combat]
+I put a thumb on every buckle before a pull. Found one yesterday that was just for show.
+Before we move, I check which way the stream runs. Then I check from the other bank.
+Anybody coming over later? I can set the extra chair out now. It takes a minute to unfold.
+Ope, was that my elbow? I tuck them in at home. Narrow hall.
+I wipe my weapon down before I eat. Learned what that grit does to a sandwich.
+An unattended ladder makes me nervous even when it's lying down. Somebody always gets an idea.
+I can forgive muddy boots. It's the little turn people do on the mat that gets me.
+A dull tool makes extra work, and somehow I'm always the one it gets handed to.
+Folks say a crooked shelf has character. So does a goose, and I wouldn't put dishes on one.
+I can get a table level on packed dirt. The trick is bringing a table worth the trouble.
+You could roll a marble down my fence rail. Well, you'd have to give it a push.
+I patched that cuff so neatly I had to check which sleeve I'd torn.
+The cellar stays cool all summer. Sometimes I go down for a pickle and take my time choosing.
+Some days I like hearing my name called. Even if it's just my turn to haul something.
+I left a cup out for company again. Saves opening the cupboard, is all.
+There are evenings I take the long way home. Gives the stew another minute.
+I wonder if anyone will tell stories about me. I ought to give them something short to remember.
+It's easier to ask folks over while I'm leaving. Gives me a chance to say it quickly.
+Sometimes I wish somebody would tell me to sit down. I've got a perfectly good chair.
+My peg rack's got room for more coats than I own. I went ahead and spaced them evenly.
+I've been saving the bent nails from my porch. They'll hold a row of garden string just fine.
+There's a stone on my mantel from the day I moved in. Nearly broke my toe on it.
+I'm making a boot scraper out of an old hinge. It'll get more use than the door did.
+The quilt on my bench has a patch from my first work apron. That's the pocket, if you look close.
+Dew like this makes every patch of grass look well cared for. Mine has to earn it by noon. [if time_of_day morning]
+It's getting dark enough to make that stump look like a chair. I nearly offered somebody a seat. [if time_of_day evening]
+This rain's got a steady beat. I could fall asleep to it if it were hitting my roof.
+Back when I caught rats, I'd leave the good cheese at home. I had to draw a line somewhere.
+Dad used to save the shop stool for me. I got pretty good at finding things to do standing up.
+After the snake got into my garden, I finished weeding from the path. Longest my hoe ever had to reach.
+My first weapon was called Dot. Fitted on the handle without making the letters too small.
+I once sent a birthday card early. Turns out it was still late for the year I'd missed.
+I cut the hotdish into smaller squares one winter. That just made seconds easier to justify.
+I like folks who ask before moving a chair. They've probably had to fix a floor.
+The quiet ones often know where everyone went. I suppose they've had a chance to listen.
+I keep meeting folks who test every door. I'd give them a cup of tea if they'd knock first.
+People who wrap their lunch in cloth always seem to have a clean corner left. I've been watching.
+I ducked late enough to feel a breeze. I'd have come in from the yard for less.
+The big one stopped at the puddle. Funny what still matters when you're that worked up.
+My lunch made it through without losing its crust. I wrapped it better than I wrapped my wrist.
+Halfway through that fight I caught myself brushing dirt off my knee. That's a porch habit.
+It's quiet enough to hear my buckle squeak again. I missed it for about half a breath. [if not in_combat]
+I checked the way home twice. Funny how both times I stopped to admire my gate. [if not in_combat]
+That ladder's up again with nobody holding it. I can feel my shoulders climbing right along with it.
+I hung my gate so it shuts with a thumb. Been offering to carry groceries just to demonstrate.
+That's a steady rain. I'll find out which gutter I fixed and which one I just painted.
+Evening already? The porch boards creak around this time. From the kitchen it sounds like company's coming. [if time_of_day evening]
+
 ~ reply greeting
 Well hey, {0}! You should come by the house. I'll show you the porch.
 Oh, hi {0}. Wipe your feet. Habit. We're outside, I know.
 Hi there, {0}! Come take a look at the trophy wall. Real nice.
 Hi there, {0}! How's the housekeeping going at your place?
 
+Good to see you, {0}. I was about to eat the corner piece. Want half?
+There you are, {0}. I was saving this dry spot for whoever said hello first.
+Hello from this side of the puddle, {0}. I can recommend the stepping stone on the left.
+Look who stopped to say hello. That puts you ahead of my whole street, {0}. [if mood warm]
+{0}, hello. I nearly waved with the hand holding my lunch.
+Morning, {0}. I'm turning the bread out before the bottom goes soft. [if time_of_day morning]
+Ope, you've caught me sorting screws, {0}. The small ones always make a break for it.
+Good morning, {0}. I'm scraping yesterday's mud off my boots before it starts counting as leather. [if time_of_day morning]
+Come say hello over here, {0}. I'm oiling a hinge and the other end of the bench is dry.
+Doing all right, {0}. I keep setting two places out of habit, and I live by myself.
+Pretty fair today, {0}. The bruise only bothers me when I check whether it still hurts.
+Can't complain, {0}. Well, I could, but I'd have to admit I hung that door upside down.
+Better now, {0}. I was starting to take the creaking floor personally.
+It's been a while, {0}. The sapling out front can shade a chair now.
+Well, now. I finally wore out those boots you used to hear coming, {0}.
+Look at that, {0}. Last time I saw you I still thought the cellar was dry.
+Goodness, {0}. I almost forgot how nice it is when somebody stops just to say hello. [if mood warm]
+{0}, you've been gone long enough for me to finish the pantry. I finally started it, too.
+Look who's back! That bench you watched me sand has had time to need sanding again. [once]
+
 ~ reply grouping
 Oh, for sure, {0}. Let me just check my gloves are on. Okay. Ready.
 Oh, for sure, {0}. Just let me know who's bringing the snacks, okay?
+
+I'll join, {0}. Tell me who sets the pace so I know whose heels to stay off.
+You can count me in. If we're out past supper, {0}, I've got enough bread to split.
+I'd like that, {0}. Say my name if you need me. I tend to answer to a squeaky latch, too.
+Oh, for sure. If we stop by my place afterward, {0}, somebody remind me to bring out the good jam.
+I'll come, {0}. With no healer, I'd like us to take breaks before anybody has to ask.
+How about we pick a spot to fall back to, {0}? If there's no healer, I'd rather settle that now.
+I can join you. I've got bandages, {0}, but I've only got the one roll.
+Put me down for a cautious yes, {0}. With no healer I'd like to start with something that looks tired.
+That's quite a crowd, {0}. I'll join if we're taking turns talking. I've only got the two ears. [if group_size >= 4]
+I can join, {0}. With this many boots, let's let the folks in back know before we stop. [if group_size >= 4]
+Sounds good, {0}. That many people would fill my porch. I've been wondering what that would look like.
+I'll take a place near the back, {0}. Big groups make it easy to miss who's gone quiet.
+Count me in, {0}, if I can take the rear. I like to see what everybody dropped.
+Without a healer, {0}, I'm calling the first limp a lunch break. Mine counts too.
+I'll join if we can stay close to the exit, {0}. I feel the same way about crowded kitchens.
 
 ~ reply abuse
 Well, that's a heck of a thing to say, {0}. I'll pretend I didn't hear it.
 Well, now. I hope you find somewhere friendlier, {0}. The porch is a bit quiet, but at least it's peaceful.
 
+I've heard worse from a drawer that wouldn't open. What needs doing, {0}?
+I'll give that some thought when I get home, {0}. The porch step gets first turn.
+Suppose I'll go do something I know I can finish. That bread board could use another coat of oil.
+I can give you some quiet, {0}. You can ask for it a little nicer.
+Ope. I was halfway through that sentence, too. I'll put the rest away for later.
+Fair enough, {0}. I'll let the kettle do the whistling from now on.
+You could've just held up a hand, {0}. Works fine when I've got my hands full.
+Quiet it is. I suppose the fence can wait for its turn in the conversation.
+I do go on, {0}. You asked about one hinge and I gave you the whole gate.
+That's fair. I usually give people a minute to sit down before I get to the drainage.
+There I go fussing again. You've got two good hands and I'm giving instructions to both.
+Even my gate gets a drop of oil when it starts grating. I'll see what I can do.
+That'll come as news to my downspout, {0}. It was halfway across the yard when I found it.
+Maybe I missed a spot, {0}. I usually get a finger pointed at the spot. [if mood cool]
+All right, {0}. I'll save the part about the hinges. That's the short part.
+
 ~ reply joke
 Ha! Oh, that's a good one, {0}. I'm gonna tell that one at the barbecue.
 Ha, {0}, that's a doozy. I'll tell it to the neighbours tomorrow.
+
+Hah! That's a full laugh, {0}. I usually make people earn the second breath.
+You got me with that one. Top marks for catching me halfway through a sip.
+That earned a knee slap. I'd have given it two, but this knee has had a day.
+I got it, {0}. Go ahead and tell it again so I can laugh in the right spot.
+That's clever. Which part do you usually find yourself explaining to people?
+Heh. I nodded too early there, didn't I? I do that when the carpenter talks prices.
+You can tell I got it by how quietly I'm enjoying it over here.
+Oof. I'd have left that one out in the rain to see if it improved.
+That pun's got a squeak in it, {0}, and no amount of oil will help.
+I felt that in a tooth I thought I'd had fixed.
+Ha! Top shelf, {0}. I'd get the stepladder down for that one.
+Heh, that second part got me, {0}. Go on and tell it again so I can laugh sooner.
+Uff da, {0}. I felt that one in the knee that tells me when it's going to rain.
 
 ~ reply compliment
 Oh, stop it, {0}. You haven't even seen the porch yet.
 Oh, well now, {0}. Thank you. It's just a house.
 
+That's kind of you. I did go back and do the wobbly part over when nobody was watching.
+I take some pride in it. Funny how the hours spent putting things away never make the story.
+Coming from you, I'll take that. I was about to point out the bit I'd fix next time.
+That's kind of you, {0}. I brushed the dust off the front, so let's stay facing this way.
+Much obliged. This is the first time I've got dressed in a hurry and had it pay off.
+Flannel does clean up nicely. This one's still got all the buttons it came with.
+I liked it too, {0}. I caught myself setting out an extra cup when I got home. [if mood warm]
+That means a fair bit. I usually go home wondering if I talked right through the good parts.
+I had a good time myself. First time in a while I forgot to think about what needed fixing.
+Thanks for saying so, {0}. I nearly asked when we were doing it again before we'd even finished.
+Thanks, {0}. You caught me on the pass where all the practice started to look like it was worth it.
+Well, thank you, {0}. I nearly wore the good gloves, but these still have both thumbs.
+
 ~ reply help
 Sure thing, {0}. Hold on, let me get the right tool for it.
 
+I'll pitch in, {0}. Point out which one you want distracted before I volunteer for the whole crowd.
+I can help, {0}. If you need me to stop swinging, use my name. I answer to Barb.
+Count me in, {0}. Let's leave the path behind us clear. I keep the hallway clear for the same reason.
+I'll step in, {0}, once you're clear of my reach. I've clipped enough doorframes to know my limits.
+I can fit a door that swings in a storm. Ask me to pick its color and we'll be here awhile.
+Give me a fight with room to move, {0}. I still back into things when somebody says there's plenty.
+My pastry comes out crisp every time. I get impatient about letting the filling cool, though.
+I can hang a shelf straight by eye. Hand me a picture to center on it and I lose the afternoon.
+Let me set this edge cover back on, {0}. Then I can give you both hands.
+Give me till I've swallowed this bite, {0}. I took a bigger one than I had any business taking.
+As soon as I wipe this grease off my hands, I'll help. I've already got enough of it on my trousers.
+I'll come, {0}. Show me where we're backing up before you show me what we're fighting.
+Let me get the lid on this paint, {0}. One spill and I've got two jobs.
+
 ~ reply travel
 Lead the way, {0}. I'll count the turns. So we can find the way back.
+
+That's a fair hike, {0}. Put the dry socks somewhere you can reach without unpacking supper.
+If you're going now, take a lantern. You'd be surprised how early the road disappears in the evening. [if time_of_day evening]
+Have a good trip. I always leave a bit of water by the door for when I get back.
+Tell me what the fences look like out there. There's bound to be somebody doing corners better than me.
+I'll come, {0}. Just give me a moment to hang the wet towel where it can dry.
+I'm in. I walk slower past a good stone wall, so feel free to get a little ahead.
+Let's go. I brought an extra scarf and I'd rather you wore it than made me carry it.
+Happy to come along. Could we stop at the first decent bridge? I'd like to see how it's braced.
+Show me the last place you knew, {0}. Even an ugly stump makes a good landmark.
+I'll walk with you to the next signpost. Whoever hung it owes us both an arrow.
+Dangerous, huh? I've got lunch wrapped. I can afford to take the long way.
+I'll wait till daylight, {0}. I like to see what's making that noise in the ditch. [if time_of_day night]
+Roads ought to come with a notice when they're in that shape. I'd put mine at both ends.
+If we're going that way, tuck your loose straps in. A bramble can hold you up all by itself.
+That's a fair haul, {0}. Take the good bread. The heel can stay and hold down my recipes.
+Which way's the water running, {0}? I can usually find a crossing, even if it's somebody's laundry spot.
+Stay put a minute. Tell me what you can see, even if it's just a stump with character.
 
 ~ reply banter
 Rush in, {0}? Maybe not. Let's think about it a minute first.
 Well, now. Take a step back and let's look at the best way to tackle this, {0}.
 Ope! Last week I reorganised the tool shed. Found a wrench I thought was lost. That's fun for me, {0}.
 
+Yes, I've mentioned the house before. In fairness, it keeps having sides I haven't described yet.
+I can turn a quick hello into a tour without either of us leaving the road.
+You caught me, {0}. I ask where people live so there's a polite way to get to where I live.
+Good for them, {0}. Ask how they did it while I find something to write on.
+Second place suits me fine. I'd have to dust whatever they give out for first.
+I'll give them that. Now, if there's a prize for leaving the place tidy, I have a case.
+You laughed when I packed spare socks. I notice you knew exactly who to ask for a pair.
+I do straighten pictures in other people's houses. A crooked one will follow me around the room.
+Call it fussing if you like, {0}. You're welcome to lean on the railing I fussed over.
+Rubbish? That porch has shade at the exact hour I want to sit down. I planned that.
+Come inside on a cold day, {0}. I'll let the kitchen make my case.
+You can say what you like about the paint. I picked it so I'd be glad to come home.
+It took me a whole summer to get the yard that flat. Put a full cup down anywhere.
+I'll give you the chimney. The rest of the house does its job with considerably less smoke.
+Once so far. I spent the rest of the morning fixing it, which ought to count for something.
+I make it three, {0}, if we're including the shelf I had to take down before breakfast.
+None till I decided to save time. Then they came close enough to count as one big job.
+Enough that I fetched the stool. If I'm going to do it again, I'm sitting down.
+That's a low rail to clear, {0}. I suppose I should be pleased I cleared it without snagging.
+I hope nobody's giving them a hard time. It's bad enough when a job goes wrong in private.
+I'll take the kind part of that, if you can point to where you put it.
+Be fair. There are days I'd be grateful to hear I'd managed as well as they did.
+Silly's fine, {0}. I've got a pocket for absolutely everything, including my spare pocket.
+I dressed for the weather I expected. The weather had the good sense to stay home.
+You're on, {0}. Let's move that loose stone first so it doesn't get a vote.
+I'll have a go. Winner gets the last biscuit, assuming we start before I finish chewing.
+Count me in. I'd better take my coat off before I find out whether that's my excuse.
+Sounds good. We'll pick a finish line we can both see, preferably from somewhere with a seat.
+All right, keep score. I want something I can pin up even if the numbers go against me.
+Yes, I can turn anything into a story about my house. This one starts in the pantry.
+Good for them, {0}. If they do it again, I'll ask what they're using.
+I do label every shelf. Funny how nobody laughs when they need the spare hinges.
+I picked this coat for the pockets. Go on, name something you need.
+That hat keeps the rain off my neck, {0}. It can do whatever it likes up top.
+
 ~ reply farewell
 Bye now, {0}! Door's always open. Boots off, though.
 Well, that was a real nice night, {0}. The house feels a bit quieter without you. The hotdish is waiting, and I'll pretend it's a diet success this time.
 Well, that was a night, {0}. My dad wanted me to run the family shop. I bought a house instead. I think it turned out all right. Now, where'd I put that hotdish?
+
+Good fight, {0}. I think I can unclench my jaw in time for supper.
+We did good work out there. I'll leave the mud on my boots till I've finished bragging.
+That was worth coming out for, {0}. I may give the dents a day before I hammer them out.
+Sleep well, {0}. I'll bring in the porch cushions before the dew gets to them.
+Rest easy. I'll set the bread to rise and try to give it the same courtesy.
+The moon's up, so I'll check whether that new latch is as quiet as I paid for. [if time_of_day night]
+See you in the morning, {0}. I'll put another blanket on the bed and probably kick it off.
+Already? Sure, {0}. I had a bit more to say, but it'll keep better than the biscuits.
+Go on ahead. I was about to show you something, and I've forgotten which pocket it's in.
+Right, goodbye. I always start tidying before people are all the way down the steps.
+I'd walk you out, {0}, but we're already outside and I'm doing this all backwards.
+Tomorrow sounds good, {0}. I'll leave the good apples on the tree till you get here.
+That's a plan. I'll try to leave one little job undone so I can say you're helping.
+See you then. There's a chair that catches the morning sun, and I suppose I can share.
+Good fight, {0}. I've got mud clear up to my elbows, and I'm leaving it there till I get home. [if recent kill]
 
 ~ opener life
 Forgot my cousin's birthday again. Sent a card late. Real nice card, though.
@@ -71,24 +286,48 @@ It's two in the morning and I'm still up. Again. Real nice.
 Rats know which houses to avoid, and mine is one of them.
 Afraid of getting lost and not finding my way back. But I always find my way home, one way or another.
 
+I started keeping spare buttons in a little jar. Now the jar needs a bigger jar.
+My dad wanted me to take over the shop. I still straighten the price tags when I visit.
+There's a good towel in my kitchen that I keep saving for company. It's held up beautifully.
+
 ~ opener gear
 Gloves first, then everything else. You can't fix a fence without your fingers.
 A good roof is like solid armour: not fancy, but it keeps the rain out and the comfort in.
+
+I check every clasp before I set out. The one I skip always introduces itself on a hill.
+New armour always sounds louder to me. I can hear what I paid for every time I sit.
+I keep my weapon clean. If I've got time to fuss over the doorknob, I've got time for that.
 
 ~ ding
 Level {level}! Gonna put a little plaque up by the door.
 Level {level}. Time for some home improvement. The house always needs a little something.
 Ope, that's one more board down. Real nice.
 
+New level! I might sit on the porch awhile before I find another job to do.
+Made it up a level. Now if my bread would rise half as reliably, I'd be set.
+Well, now. I can do more than I could this morning, and my knees feel exactly the same.
+That's a level earned. I was starting to think the next one was waiting for a written request.
+Another level. I'll tell the house when I get home. It likes to know where I've been.
+
 ~ grats
 Grats, {0}! Come by the house, we'll have bars to celebrate.
 Grats, {0}! Come by the house and I'll hang your portrait on the trophy wall.
 Grats, {0}! Swing by the house and I'll add your name to the guestbook.
 
+Look at you, {0}. Another level, and you made the hard part look like regular work.
+Nicely done, {0}! If I had a bell on the porch, I'd ring it for that.
+I'd have brought the good cider, {0}, if I'd known you were this close to a level.
+Look at you go, {0}. I'll carry the heavy stuff for one pull in honor of your new level.
+
 ~ own_death
 Ope. Down. Shoulda measured twice.
 Ope. Well, that's a heck of a thing. Guess it's time for a hotdish when I get back.
 Ope. Not on my floors, at least. The new planks are still too shiny to stain.
+
+Well, I had an exit picked out. Next time I'll pick one I can actually reach.
+Down I go. My last thought ought to be something better than whether I shut the pantry.
+That's me done. I hope whoever finds my lunch knows the cloth is reusable.
+Well, I'm dead. That's going to put me behind on the things I said I'd get to today.
 
 ~ other_death
 Oh, {0}! Okay. Deep breath. Let's get you back up, nice and easy.
@@ -96,55 +335,180 @@ Ope, {0}. Down, but not out. I'll have a warm bed ready at the house.
 Ope, {0}. You should've worn gloves. It's a slippery world out there.
 Ope, {0}. The floor's no place for you. Up and at 'em, now.
 
+We'll be right here, {0}. Anybody in a hurry can take it up with me.
+That was a rough one, {0}. I'll watch the corner while we get you back on your feet.
+The kettle can wait, {0}. I told everyone I'd get us home before supper, and I meant everyone.
+Take your time coming back, {0}. I've got your place saved and the loud opinions handled.
+You took a hard fall, {0}. I'm staying close. The porch can wait.
+
 ~ drop
 {item}! That's going on the wall. I've got just the spot.
 Got a spot on the trophy wall for {item}. Gerald will have company.
 Ope, found {item}. Well made, that one. Built to last.
 {item}, huh? That'd make a real nice housewarming gift for someone.
 
+I found {item}, and for once the thing that caught my eye wasn't just a wet rock.
+Well, now. {item}. I'd already talked myself into being happy with the walk.
+There's {item}. I'm going to enjoy this for a minute before I start wondering what it's worth.
+I'll put {item} by the front door so I remember to ask who could use it.
+If {item} brings a fair price, I'm buying enough hinges to finish the cupboard.
+Let me wrap {item} in my spare cloth. I only just mended the bottom of this pack.
+I was hoping to cross something off my list. Where am I supposed to put {item} on it?
+I made a nice clear spot for what I wanted. {item} can sit there until I think of somewhere better.
+I found {item}. For once I have something worth showing off that doesn't need a coat of paint.
+I was hoping for something else, but I'll take {item}. I have a drawer for that feeling.
+
 ~ reply rvr
 Sure thing, {0}. Just hope nobody messes with my place while I'm gone.
+
+I'll come to the frontier, {0}. Give me a moment to change out of my good socks.
+Out to the frontier? I packed enough sandwiches for a siege, mostly by habit.
+Save me a spot. I'd like a story worth telling while I scrape the frontier off my boots.
+Frontier after dark, huh? I'll leave a dry towel by the door for when I get back. [if time_of_day night]
+That's the enemy keep? I was just admiring the stonework. I'll do it more quietly.
+So that's what's been casting the shadow. I was about to complain about someone's tree.
+Incoming? I'll put my cup down somewhere I can find it again.
+Ope, they're early. I was just about to tie this boot properly.
+More coming in? I was already using up my good manners on this lot. [if in_combat]
+I'd like to be that well known someday. Preferably for something I meant to do. [once]
+That name sounds familiar, {0}. I wonder if they've ever had to spell it for a trophy plaque.
+Famous enough to get a warning before they show up? I barely get that when company comes.
+I'll take your word for it. I usually recognize folks by whose fence I've helped put up.
+Do they get a little peace at supper, or is that part of being famous too?
+So that's their keep. I wonder how many people it takes to clear those gutters.
+I'd stop short of their gate, {0}. From up there they can see a loose button on your coat.
+I see them, {0}. Give each other a little room. We aren't all trying to get through my front door.
 
 ~ opener xp
 Building a house, one board at a time. Same as levelling up.
 Every board I nail down is another level under my belt. No shortcuts here.
 
+Nearly at the next level. I keep checking like that ever made a pie bake faster.
+Getting stronger feels good. I'd like to carry the whole stack of firewood in one trip someday.
+The last level snuck up on me. This time I've got the kettle ready.
+
 ~ opener zones
 The view from {zone} is real nice, but the wind? Uff da, it likes to play tricks on ya.
 {zone} is real nice, but I'd want to check the drainage first.
+
+I like the breeze in {zone}. I'd hang laundry out here if I could trust the neighbours.
+The ground in {zone} makes me grateful I broke these boots in at home.
+A spot like {zone} makes me want to unfold a chair and see who comes by.
+I'd put a bench in {zone}. A person ought to be able to admire the view sitting down.
 
 ~ opener dungeons
 Dungeons could use better lighting and a handrail.
 Dungeons are fine for adventuring, but I'd never live in one. The damp would ruin my floors.
 
+I never trust a dungeon door that swings shut behind me all by itself. A good wedge earns its keep.
+Funny how far a whisper carries underground. I'd have to give up talking to myself down here.
+I hope whoever laid these dungeon stairs got paid by the step. They certainly made the most of it.
+
 ~ opener fun
 Fixing the fence on a quiet Saturday, now that's my idea of fun.
 A quiet barbecue with everyone sounds nice. No dying involved. Uff da.
+
+I save the smoothest bit of scrap wood for sanding when I've had a long day.
+Rain sounds best from my kitchen. I leave one window cracked and move the flour.
+Sometimes I take my tea out front and watch the shade make it all the way to the gate.
+I like peeling an apple in one strip. That's a good morning, right there.
+Warming my gloves by the stove is half the reason I go out on cold mornings.
+First snow, I leave the yard alone until I've had breakfast. It's nice seeing it without my footprints.
 
 ~ opener questions
 Anybody know a good way to keep moss off a roof? I've tried everything, but it keeps coming back.
 Do you folks remember whose birthday is this week? I feel like it's somebody's.
 
+How do you tell when you've packed too much lunch? I can still close the bag.
+Would anybody sit on a porch swing that leans a little? I'm trying to decide which end to fix.
+What's everybody's trick for keeping a cloak dry? Mine's starting to qualify as a roof.
+
 ~ opener classes
 Every {class} should own a house, dontcha know. It settles you right down.
+
+A {class} in the group? Good. I can stop volunteering for every job I barely understand.
+Grouping with a {class} is a treat. I get to see how somebody else lays out their tools.
+I like having a {class} along. I can finish tying my boot without feeling like the whole plan's on hold.
 
 ~ cheeky_reply banter [if tone_down off]
 Ope! Well. Let's talk about my fence instead. It's really something, dontcha know.
 
+That sentence could use a railing, {0}. It got a little close to the edge.
+My eyebrows went up all on their own. They've got good judgment, usually.
+I'll give that remark the good chair. It can sit there and think about itself.
+Ope. I heard the second meaning arrive just after I'd nodded at the first.
+Well, now. I heard that, {0}, and I'm giving it the good china silence.
+
 ~ reply thank
 You betcha, {0}. That's what neighbours do.
+
+Anytime, {0}. That was easier than getting the second pillow into its case.
+I'll take a thank you, {0}. That's about all I've got room for in these pockets.
+Happy to lend a hand, {0}. Gives me a reason to put off folding that fitted sheet.
+Glad that's over, {0}. I can finally straighten the sock that slipped down.
+My pleasure, {0}. I'd just swept the dirt out of my cuffs, but it was worth it.
+Enjoy it, {0}. I had it on the shelf so long I started dusting around it.
+That suits you better, {0}. I could tell by how quick you found a pocket for it. [if recent loot]
+You're welcome to it. I had the good part already, {0}, watching you open it. [if mood warm]
+Glad I could save you a trip, {0}. I was already wearing my outside boots.
+Anytime, {0}. It was making a noise I couldn't have eaten lunch through. [if recent kill]
+All settled, {0}. I even set the stone it tripped over back where it belonged.
+That was yours the minute you held it up and smiled, {0}. I was just carrying it. [if recent loot, mood warm]
 
 ~ reply dungeon
 Let's go, {0}, but take it slow. Nobody needs a tumble in there.
 
+I'm in, {0}, if we agree where to meet should the place turn out to have too many doors.
+I'll come along once we've eaten. I won't put a sandwich down on a dungeon floor.
+Count me in if you call out before opening anything. Some lids deserve a little notice.
+Glad to come. Can we wait till morning? I've done my share of going from dark to darker. [if time_of_day night]
+Dangerous, you say? The stairs already looked like they'd been put in by somebody in a hurry.
+That explains why my voice came back sounding like it wanted me to leave.
+Anybody ever put a sign up? I'd have started with the biggest letters I could fit.
+If that dungeon's as bad as you say, finish your bandaging out here. The light's better anyway. [if health < 30]
+I can look around the corner, {0}. Anything farther and I expect a forwarding address.
+I'd rather have you at the doorway. Someone ought to know which way I went without having to guess.
+Just me? I'll leave my pack with you. It's got my lunch, so you know I'm coming back.
+Let me put this loose buckle right first. It's been announcing me to empty rooms.
+Before I go, tell me what you want spotted. I'll come back with a report on the masonry otherwise.
+I'm fine with dark. It's when something in it politely waits for me to stop moving.
+At home I can find the kettle without a light. That's the full extent of my training.
+Depends, {0}. Did I put out the lamp myself?
+A little. I like to know what's brushing my shoulder before I say excuse me.
+I'll come if we mark the forks. I brought chalk, and I'd like to use it on something besides shelves.
+I believe you, {0}. Anything that leaves that much loose stone on the stairs gets my full attention.
+I'll take a look. If I go past where I can hear you, give me your best supper yell.
+Dark's fine by me. It's when the floor and the next step look exactly alike that I get particular.
+
 ~ reply grinding
 Grinding's like mowing on a nice summer day, {0}. Takes a while, but it's steady work.
+
+Have a good run, {0}. Pick a dry spot to sit before you need one.
+That's a decent way to spend an afternoon. I pack lunch for those and then eat it standing up.
+Leave yourself a stopping point. I always say one more and somehow come home ready for breakfast.
+If you find a good stretch, save me a spot. I'll bring enough water to make stopping worthwhile.
+Steady so far. I can tell how long I've been at it by how flat my sandwich is.
+I'm getting through them, {0}. The first few were work, and now the boots know where to go.
+Slow going. I've had enough time between monsters to pick burrs off both cuffs.
+Try changing where you start, {0}. I do that with the weeding when I get sick of one view.
+Boring is when I start making mistakes. That's usually a good time to unwrap something to eat.
+I'd keep count on pebbles. Gives you something satisfying to tip out when you've had enough.
+Steady enough. I brought lunch in a little tin, and I'm down to the emergency biscuit.
+I give myself something small to get right on each pass. Today I'm trying to keep my cuffs clean.
 
 ~ opener rvr
 Well, now. I should be focused on the fight, but did I leave the stove on back home?
 
+A keep changes hands so often, I'd leave the nameplate off until things settle.
+I pack an extra lunch for the frontier. Everybody says it'll be quick, even people who know better.
+I pack a second lunch for the frontier. Every time I unwrap the first one, somebody charges.
+
 ~ opener trading
 I only buy things built to last, like a solid porch.
+
+I sold something rare once. Spent the afternoon reaching for the pocket where I'd kept it.
+The seller said the scuff was character. I've got a whole shed full of character at that price.
+I talked the price down on a good shovel once. Then I paid extra for the nice handle.
 
 ~ opener gripes
 Ope. That neighbour's dog has been digging up my flower bed again. Real nice.
@@ -152,6 +516,250 @@ Ope. That neighbour's dog has been digging up my flower bed again. Real nice.
 
 
 # Midgard: Barbalicious, Troll Savage, from Fort Atla. Big, rough, gentle underneath; house is a cosy hall in Jordheim housing.
+My gate only squeaks when I've got both hands full. It's got a good sense of timing.
+I bought a broom that sheds more than it sweeps. That's a heck of a thing to pay for.
+One seed packet said full sun. I'd like it to come explain that to my clouds.
+The rain waits till I've filled the watering can. I've started leaving it full out of spite.
+
+~ fallback
+One more time, please. I was trying to listen and work a buckle, and the buckle won.
+Pardon me? I heard the end clear as a bell and the beginning clear as a bucket.
+Back up a little, {0}. My mind was out by the clothesline for a second.
+Try me again. I turned to see what creaked, which is how I miss half the news at home.
+I can't find a handle on that, {0}. Speaking of which, I finally found one that fits my shed.
+That went past me. The nice thing about a fence post is you know which end goes down.
+You've lost me somewhere in the middle. Want to see how the porch looks with the lamp lit? [if time_of_day evening]
+My head's full enough already. I've been deciding where the downspout ought to go since breakfast.
+There's probably a good point in there. Mine today was getting the front door to close without a shove.
+I can't quite picture it. Come see the kitchen sometime, {0}. That I can show you with my hands.
+I had my head in the rain barrel checking for a leak. Say that again, {0}?
+Could you run that by me again? I stopped listening at about the same time my boot started squeaking.
+The kettle got the last word there. What was yours, {0}?
+I can't make heads or tails of that. Want to see how I got my gate to shut quietly?
+You lost me there, {0}. Now, if you want an opinion on drawer pulls, I've got several.
+
+~ reply question
+Absolutely, {0}. I'd put that answer in ink, and I hardly put anything in ink.
+I can settle that. Clear a spot in the dirt and I'll draw it to scale.
+Funny you should ask. I settled that one while the bread was rising this morning. [if time_of_day morning]
+Oh, for sure. I've had enough practice giving that answer that I could do it while grouting.
+That's beyond me, {0}. Now, if it had a hinge, we'd be getting somewhere.
+I'd be guessing. I charge exactly what a guess is worth, so you can put your purse away.
+Give me an evening to think it over. The dishes are where I do my best figuring. [if time_of_day evening]
+Oh, for sure, {0}. I'd put it in writing if my good pencil weren't behind my ear.
+I'd have to look that up, {0}. I have a whole kitchen drawer for questions like that.
+
+~ reply trading
+Set your offer on this cloth, {0}. Small pieces have a way of finding the only crack.
+You can have a look at mine first. I already turned the scuffed side up.
+Tell me what you'd get some use out of. I've got a cupboard full of things I meant to use.
+Once we're done fighting, I'll trade. Right now I'd hand you my lunch by mistake. [if in_combat]
+I'll give you a price, {0}. Let me check what I paid before I start rounding out of kindness.
+What were you going to use it for? I might have something cheaper that'll do the job.
+Buying can wait till this fight's over. I'd hate to charge you for something with a fresh dent. [if in_combat]
+I could swap, but this gear's just stopped pinching. We worked that out over a whole winter.
+Your spare looks promising, {0}. Can I sit down in it? That's where most fittings go wrong.
+I'm game if we can swap back after a walk. The first hill usually has an opinion.
+Before we trade, I should tell you my buckle sticks. Give it a little lift and it'll behave.
+A gear swap sounds good once this fight's done. I'd like both sleeves on for the rest of it. [if in_combat]
+Rare, you say? I'm only leaning closer because the light's better over there.
+Keep it wrapped if you like. I can wait a perfectly ordinary amount of time to see it.
+Where'd you find it? I ask that about common things too. Sometimes.
+I'll sell it if you're sure it'll fit. I keep a tape in this pocket for just this occasion.
+I can take it or leave it, {0}. Would you mind turning the shiny side toward me?
+
+~ reply grumble
+That fight was a job. I'd have put it off till spring if it were on my list.
+My shoulders agree with you, {0}. They're making a formal complaint every time I reach for something.
+Uff da. That one took more out of me than hauling a full rain barrel uphill. [if recent kill]
+Sit down a spell, {0}. I'll test the other end of the bench for you.
+I can take the heavy end. You can tell me when I'm setting it down crooked.
+Tired already? Good. I was about to claim I needed to stop and polish a buckle.
+Unlace those boots while you rest. Your feet have been keeping their opinions to themselves all day.
+That was a rough one. I caught myself thinking about my nice, uneventful kitchen floor halfway through.
+Take my spot, {0}. I found the one rock around here that doesn't lean.
+
+~ reply smalltalk
+A breeze like this dries the wash beautifully, right up until I have to go fetch it.
+All that rain and my new gutter emptied exactly where I meant it to. I went out to watch.
+A morning like this makes me want to oil the porch swing and call that a full day's work. [if time_of_day morning]
+Clear night, {0}. I can see every little gap where I meant to fix the shutters. [if time_of_day night]
+I've been thinking about moving the kitchen table. It's the only big decision I've got left today.
+Funny how a hinge can squeak for months, then go quiet the minute you bring somebody over.
+Have you ever sharpened a pencil so nicely you hated to start the list?
+Pull up a chair, {0}. I just fixed the wobble and could use a second opinion.
+
+~ reply agree
+Glad you see it that way, {0}. I was about to start explaining with spoons.
+That settles it for me. I can rub out the little question mark I put beside it.
+I'm pleased to hear it. Usually I have to sleep on my own opinions before anybody joins me.
+Well, now. I had a whole second argument ready, and it was mostly about paving stones.
+Makes me feel better, {0}. I was beginning to think I'd been nodding hard enough for both of us.
+Good, I'll get what we need. I put it by the door in case you said yes.
+Let's do it, {0}. I left some room in the plan for a decent lunch.
+That's a yes I'll take. Point out any wobbly parts before I put my weight on them.
+While it's still morning, let's get the noisy part done. I've promised myself a quiet afternoon. [if time_of_day morning]
+You said yes quicker than I expected. Give me a second to fold away the longer explanation.
+That settles it. I can finally take the little question mark off my sketch.
+
+~ reply quote
+That's a good line. I always remember it just after the moment I could've used it.
+Well, I know that speech. I had time to put the kettle on before it was over.
+I know that one. There's no place like home, especially after you get the draft under the door sorted.
+I remember that little green teacher. I'd still read the instructions before I tried lifting anything that heavy.
+So we're hunting a shark now? I hope somebody brought more than the little net I use for leaves.
+Elementary, my dear Watson. I found the missing screw right where I'd swept it.
+
+~ reply orderfollow
+Right behind you, {0}. I'll give you enough room to stop without wearing me.
+I'm with you. If I start looking at the stonework, just keep talking.
+Lead on. I'll bring up the rear and pick up whatever falls out of anybody's pockets.
+You set the pace. I get enough practice telling people where to step when the porch is wet.
+Following close after dark, {0}. I can make out your shoulders, which is plenty. [if time_of_day night]
+
+~ reply orderstay
+I'll guard this spot, {0}. I found the one bit of wall that doesn't drip down my collar.
+Staying put. Anybody who comes through can tell me what they're doing here while I finish my apple.
+I've got this doorway. I spend half my time at home keeping one from swinging open.
+
+~ reply ordercome
+Made it, {0}. I took the dry way around and saved us both a set of wet footprints.
+I'm here. I was close enough to hear you over the buckle I've been meaning to fix.
+There we are. Turns out walking straight to you was quicker than looking for a proper path.
+
+~ reply orderassist
+I've got your target, {0}. I'll work from this side so you can keep your feet where they are.
+Same target it is. I was giving the one over there more attention than it deserved.
+I'll follow the leader's target. I do like a job where somebody's already put a mark on the right spot.
+Point me at the same one, {0}. I'll give the leader room to finish the swing.
+
+~ reply orderrest
+I'll sit a spell. That rock looks about as comfortable as the bench I built.
+Good call, {0}. I'll put my feet up before they put me down.
+Time for a breather. I packed a sandwich for just such an emergency.
+I'll rest. Funny how I need somebody to tell me, even with a perfectly good chair at home.
+You betcha. Give me a minute to find out which buckle's been poking me.
+
+~ reply orderleave
+I'll take my leave, {0}. If you need me later, knock hard. The door sticks.
+Thanks for having me along. I'll head home and put the kettle on for whoever gets there first.
+I'll step out, {0}. If you hear the kettle from the road, that's your invitation.
+
+~ reply orderpull
+I'll bring it over. Leave me a clear aisle, same as you would for somebody carrying soup.
+On it, {0}. Pick a dry patch to stand on. I'll steer it your way.
+I'll get its attention. Save the waving for when I'm safely past you.
+I'll bring one over. Give me a clear path back, like when you're carrying a full pot.
+
+~ reply orderno
+I'll pass, {0}. I like to get home with the same number of buttons I left with.
+Maybe another day. I'd like a second opinion before I volunteer to be the first thing through.
+I'll sit this one out. My shoulders went up just listening to the plan.
+I'll pass, {0}. That's the sort of job I'd want a second ladder for.
+
+~ reply orderbusy
+Give me a moment, {0}. I've got something trying to undo my armour from the outside. [if in_combat]
+I'd answer properly, but I'm down to the sort of breath I save for hauling furniture. [if in_combat]
+Hold that thought. I'm fighting on gravel and I've already used up my fancy footwork. [if in_combat]
+I'm still in the saddle. Ask me again when my teeth quit rattling.
+Once I'm off this horse, sure. I've got both hands spoken for and I'd like to keep them.
+
+~ reply ordernot
+Could you run it by our leader? I get turned around when two people point at once.
+Our leader has the say on that. My own porch is about the only place I get final say.
+I take orders from our group leader, {0}. Suggestions can go right here in my pocket.
+
+~ reply ordernotarget
+I can lend a hand. Which one are we working on? They all look equally put out.
+Pick your target first. I'd hate to be useful in entirely the wrong direction.
+Point out who needs a hand, {0}. I came over with both hands free.
+
+~ reply orderfull
+Health and power are full, {0}. I haven't even worked up a respectable thirst.
+Everything's topped up. I could use a stretch, but that's mostly my belt talking.
+I've got all my strength and all my power. If it's a lunch break, though, I'm listening.
+Full health, full power. I could rest, but then I'd have to admit this bench is comfortable.
+
+~ reply orderaway
+I'll do it, {0}. I can hold a grudge and still do a tidy job. [if mood cool]
+Consider it done. I was planning to spend that minute being quiet at you. [if mood cool]
+I'll do it, {0}. I'm putting a little extra care into the part where I don't sigh.
+There, done. I can do a tidy job in a sour mood.
+
+~ reply orderpullwhat
+Which one do you want me to bring over, {0}? I'd like to be precise about who I offend.
+Give me a target and I'll do the fetching. I prefer a name on the work order.
+Point out the one you mean. From here they look like a whole committee.
+Which one am I pulling, {0}? I'd like to bring back exactly what you ordered.
+Pick a target for me first. I leave the guessing for covered dishes.
+
+~ reply orderpulleasy
+That one's grey, {0}. I've had cupboard doors put up more of a fuss.
+I can bring it over. Might have to slow down so it can keep up.
+Seems a bit small for a group job. Can I at least count it as a warmup?
+
+~ reply jokeask
+What did I call the leak I couldn't find? An indoor water feature, once company arrived.
+Why'd I put a roof on the well? The bucket looked like it needed a place of its own.
+My rake asked for the day off. I said fine, but who's covering your leaves?
+
+~ reply jokeguess
+That's it, {0}. I had a perfectly good hint ready and everything.
+That's close enough for me. I'd call that a fit and put the tools away.
+Now there's an answer I'd never considered. Mind if I make that the right one next time?
+Right on the nose. I should've put a plate of bars on the line.
+You got it, {0}. I had a perfectly good hint ready and everything.
+
+~ reply jokelaugh
+Ha! I had a sip halfway down when you said that, {0}. Fine timing.
+You got me right at the end. Here I thought I had that whole thing measured out.
+There it is. I just made the same noise my gate makes in a high wind.
+Well, that's a heck of a thing. I needed that laugh more than I needed lunch.
+Ha! I set my cup down just in time for that one.
+That got me, {0}. I was all set to give you practical advice.
+
+~ reply groan
+Uff da. I felt that one all the way down in my boot soles.
+I'd give that punchline a minute to settle, {0}. Some things improve as they cool.
+I think I heard my good chair creak in sympathy, clear from here.
+That groan was mine. I'll own up to it if you'll own up to the joke.
+
+~ reply jokeback
+Try mine, {0}. I bought a bargain clock. It saves time by skipping every third minute.
+My turn. The window stuck all summer, so I called it a picture and charged admission.
+I've got one for you. Why'd I number my fence posts? So the corner post knows where it stands.
+
+~ reply jokequit
+I'm leaving, {0}. I've got a load of wet laundry at home with better timing. [cooldown 30m]
+Enjoy the rest of your set. I'm taking my laugh home before it starts to rust.
+I'll see myself out. Somebody ought to get a clean exit around here.
+I'm off to weed the yard. Even the thistles know when to quit for the day.
+I'm going home, {0}. If you think of another one, let it sit overnight.
+
+~ reply jokereturn
+Back right on schedule, {0}. I allowed just enough time for the air to clear.
+That was the intermission. I like to get a little walk in while everybody finds their seats.
+That was my scheduled walk, {0}. I usually get a little farther.
+
+~ reply laugh
+Ha! I nearly dropped my cup at that.
+Oh, there goes my nice quiet chuckle.
+Hah! I felt that in my belt buckle.
+Ha! There goes my nice quiet porch voice.
+Oh, I laughed hard enough to spill my tea.
+
+~ cheeky_reply greeting [if tone_down off]
+Hello to you too, {0}. I usually get a wave before the fancy entrance. [if mood warm]
+Come on in. I'll put that greeting down as enthusiasm and get another cup.
+Hi there. That's quite a hello for somebody still standing on the mat.
+A greeting like that deserves a pause. Gives me time to set down the pie.
+
+~ cheeky_reply grouping [if tone_down off]
+I'll group with you, {0}. We'll put the headcount down in plain numbers. [cooldown 30m]
+You betcha. I've got room in the group and a perfectly innocent spare sandwich.
+I'll join, provided we're all thinking of the same sort of party when we pack.
+Make room for me. We can sort out what you meant when I'm done checking everyone's supplies.
+
 === midgard
 ~ ambient
 Grew up in Fort Atla. Cold, windy, real nice. Built the hall with the door a little taller, though.

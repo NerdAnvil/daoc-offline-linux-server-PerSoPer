@@ -17,39 +17,222 @@ Keep your stance proud, like a hero carved in stone. My back reminds me I am not
 Chapter fifty-two: The Triumph of the Bravehearted. Or, The Wolf That Wouldn't Die.
 By decree, all campfires must be put out with a flourish of one's cloak. No fire without drama.
 
+I like lore books with maps. They let me point firmly at places I've never been.
+A proper title should fit on a shield. Mine needs the back as well.
+Put me in a good tavern and I'll give the speech of my life, provided my soup stays warm.
+My favorite sagas leave room for quiet deeds. I wish they'd say where to put my hands during them.
+I've called that creature the Keeper of the Bend. It keeps walking away from the bend.
+The last fight gets a title as soon as I find a grander word for tripped. [if recent kill]
+Whenever someone calls it a costume, I correct them. Then I check whether the clasp is on backward.
+This camp needs a name that looks good on a sign. I should have checked whether we had a sign.
+Someone said gg after my speech. I gave them three paragraphs and got two letters back.
+I can take laughter during a scene. I'd just like to know which bit was funny.
+Please save questions about the plan until morning. At this hour the plan is morning. [if time_of_day night]
+I can put an arrow through a hanging ring. My triumphal bow is harder, especially under a low roof.
+At my finest, I can hold a room silent. It helps if the room is waiting for supper.
+Watch how steadily I draw. The stern look took longer to learn than the bow did.
+I wish someone would ask me to stay. That would make a fine line for a minor character.
+Some days I like the part better than I like myself. The cape gets most of the credit.
+Tonight I'd give up my title for a little company. I'd need the title back by breakfast. [if time_of_day night]
+I keep broken arrowheads from good fights. Odd how many of my best shots ended in stone.
+The ribbon on my bow is an award for perseverance. I awarded it while untangling it from the string.
+Here's my book of spare titles. The grandest one is holding a place for the shopping list.
+This cloak pin has come loose in every important scene. By now I'd miss the sound it makes.
+Fog is very generous to a hero. It lets me make an entrance twice. [cooldown 30m]
+At dusk every hill looks like the setting for a final speech. I wish one had a bench. [if time_of_day evening]
+Under that tree I'll be dry enough to look defiant. Out here I mostly look absorbent. [cooldown 30m]
+The morning sun makes my shadow look heroic. By noon I'll have to supply my own height. [if time_of_day morning]
+Back when I copied contracts, I saved my best handwriting for the words nobody read.
+The last letter from home is still sealed. I keep moving it somewhere more important.
+Once a wisp followed me for half a mile. I'd practiced a speech for an enemy with ears.
+Years ago I practiced one dance step by moonlight. I can still do it if nobody needs the second.
+Last time my mount coughed, I stopped midvow. I finished the vow much closer to its ear.
+Quiet travelers make excellent mysterious figures. I suspect some of them simply want their lunch.
+Some people go in before I've finished saying what we're facing. I've learned to put the noun first.
+People who answer in character always catch me off guard. I spend so long preparing for the other sort.
+I said stand firm just as my boot came off. The boot followed orders.
+Funny how that last opponent let me finish the opening speech. I wish I'd thought of a closing one. [if recent kill]
+Somewhere between the first arrow and the last, my battle cry turned into an apology to a shrub.
+Victory has a smell. This time I think most of it came from my gloves. [if recent kill]
+I've named this camp Last Stop Before Glory. I may have to move the sign. [if not in_combat]
+I can live with a laugh at my speech. It's the laugh before I've started that bothers me.
+My signature looks very imposing at the bottom of a decree. Mostly because I leave myself half the page.
+I'm binding my saga in leather. The good cover might persuade me to finish the middle.
+I keep meeting people who ask where the danger is. Then they leave before I can give directions.
+I lost a button in that fight. Funny how that's the bit I want avenged. [if not in_combat]
+
 ~ reply greeting
 {0}! Well met. Now you say "well met" back. That's how it works.
 Ah, {0}. Stand a little taller. Heroes are being watched.
+
+Welcome, {0}. I'd rise to greet you, but I've only just mastered sitting with a bow.
+Good to see you, {0}. I was rehearsing a warmer greeting and may have overshot.
+There's a face I hoped to see. Give me a moment to look suitably unsurprised, {0}.
+Morning, {0}. I'm sorting arrows by straightness. The crooked ones have asked for a recount. [if time_of_day morning]
+You're up early, {0}. I'm getting the mud off my cloak before it becomes part of my heraldry. [if time_of_day morning]
+In fine spirits, {0}. I was beginning to think I'd be eating alone again.
+Fit for a portrait, if I can sit for it. My feet are sore, {0}.
+Still equal to the demands of the part, {0}. I wish the part had fewer speeches today.
+So you do remember the way, {0}. I was about to give your empty seat a title.
+Look who's back. I'd worked out a dignified speech for this, {0}, and all I have is hello.
+Your absence was beginning to look like a whole volume, {0}. Come tell me what fits on a page.
+Welcome, {0}. I'd offer you the seat of honor, but every rock here is equally sharp.
+Morning, {0}. I'm patching my cloak before the sun gets high enough to shine through it. [if time_of_day morning]
+Come see what I'm making for breakfast, {0}. It started as toast. I'm calling it a test of resolve. [if time_of_day morning]
+In fine form, {0}. I could use a minute to sit down and be in fine form from there.
+I'm bearing up, {0}. It's good to be asked by someone who waits for the answer.
+You've been gone so long, {0}, I was about to give your square of tent floor a memorial plaque.
 
 ~ reply grouping
 I'll join, {0}. You'll need a title first. Shield-of-the-Morning? We'll work on it.
 Let us form a fellowship, {0}. But first, a name. The Order of the Silver Arrow, perhaps?
 
+You've got my bow, {0}, and my solemn promise to leave the speeches to whoever invited me.
+I'll come on one condition, {0}. If we stop for food, give it the dignity of a proper stop.
+Make room for me, {0}. I can march in step if everyone picks a foot and sticks with it.
+Without someone to tend wounds, {0}, I'd rather save the grand charge for a chapter with a bigger cast.
+I'll come, {0}, if we stop and rest when someone needs it. Heroes can sit down between deeds.
+A group without a healer calls for a modest quest, {0}. How threatening is the walk there?
+I'm in if we can recruit someone to mend wounds, {0}. I'd like the plot to survive the first surprise.
+An invitation from a whole company, {0}! I accept, if someone will point out where the company ends. [if group_size >= 4]
+With this many people, {0}, I'll gladly be a supporting character. Give me a good place to stand.
+Save me a spot in the company, {0}. I've always wondered what my entrance looks like from a distance.
+Count me in, {0}, if I can object to a plan without having to supply a better one.
+With nobody to patch us up, {0}, I propose we save the brave last words for a rehearsal.
+
 ~ reply abuse
 That stung, {0}. My hero didn't flinch. I flinched a little.
 That hurt, {0}. My hero would rise above it. I am not my hero.
 
+Even the least useful figure in a saga gets to hold the lantern, {0}. Hand it over.
+I accept the review, {0}. I had rather hoped you'd wait until the end of the scene.
+There's a better way to say that in character, {0}. I'd rather you didn't find it just now.
+By decree, I get one more chance before you give my part to a coat rack.
+Call my contribution modest, {0}. That's the word I was saving for myself.
+Very well, {0}. I'll give the silence a proper beginning. There.
+My decree will have to wait, {0}. It was about making room for other voices.
+Point taken. I'll keep the rest of the speech in my head, where I can finally get the ending right.
+I may have mistaken your patience for an invitation to continue, {0}. I do that around patient people.
+That's fair, {0}. I can keep the character and lose the commentary.
+Next time I'll ask if you want the lore, {0}. Asking after the lesson has certain drawbacks.
+Silence it is, {0}. I had a whole speech about the dignity of silence, but fine.
+I can give you some room, {0}. I'd have liked to hear that as a request.
+
 ~ reply joke
 Ha! That's good, {0}. Now say it again, the way your hero would.
 
+That gets full marks, {0}. I laughed before I could decide whether it was dignified.
+I'd rank that above the innkeeper's best, and I say that as someone who wants a room.
+Very clever. I especially liked the part everyone else seems to have heard.
+My character would laugh at that. I'm giving the laugh a little dramatic pause.
+The connection is obvious, {0}. I'd hate to spoil it by saying what it is.
+I felt that pun in my teeth, {0}. One of them may have come loose.
+By decree, that word is to spend the rest of the evening apart from its twin. [cooldown 30m]
+Ha! Full marks, {0}. I was halfway through an offended look before I realized I'd laughed.
+Naturally, {0}, I got it. I like a joke that rewards the fifth or sixth hearing.
+Oh, {0}. I felt that pun in an old injury.
+
 ~ reply compliment
 You've made a weary hero very happy, {0}. Don't tell anyone. It ruins the brooding.
+
+I accept your praise, {0}. Could you say it again while I'm facing the light?
+That's going in the saga under Reliable Witnesses. The section has been rather thin.
+A hero takes a compliment with quiet grace. I'd also like to know which part impressed you.
+It's the collar, {0}. I've been holding my chin like this since breakfast.
+You noticed the outfit! I can finally stop walking past you in it. [once]
+I was aiming for mysterious. Looking good will do, and I can take the hood off.
+I liked having you there, {0}. I even forgot to wonder how I looked from behind. [if mood warm]
+When you waited for me to catch up, I had a whole speech ready. Thanks will do.
+Being asked back would mean quite a lot, {0}. There, I've gone and invited myself.
+I liked being asked what I thought, {0}. Even when my answer was mostly about the curtains.
 
 ~ reply thank
 No thanks needed, {0}. A hero asks only for a mention in the saga. A big mention.
 A hero seeks no thanks, {0}. Shout it if you must.
 
+Call it a small courtesy, {0}. I only took a bow because I'd already bent down.
+Any decent hero would have done it, {0}. Mine just likes to announce the obvious.
+Put it down as a favor, {0}. Good deeds sound like a lot of work when you capitalize them.
+That last shot was my pleasure, {0}. I'd been waiting for something to stand still that long. [if recent kill]
+You did the hard part, {0}. My arrow had the shorter walk.
+The deed is done, {0}. I can stop making that face now. It was beginning to hurt.
+Keep it, {0}. I like a gift best before anyone asks me to make a speech.
+May it serve you well, {0}. It served admirably as a lump in my pack.
+My decree says it's yours, {0}. I thought about a ceremony, but it's your gift and your afternoon.
+It was a small act of service, {0}. I only rolled up both sleeves for symmetry.
+I give freely, {0}. In this case I gave so freely you can have the ugly wrapping too. [if recent loot]
+
 ~ reply travel
 Lead on, {0}. I'll narrate.
 Shall we journey forth, {0}? I trust the road will wind past a fine tavern for a brief scene.
 
+That's a long road, {0}. Save your best walking speech until you find someone going the same way.
+I salute your resolve. I'd salute the distance too, but my arm would get tired.
+Mark where you started on the map. I like to see how far I've earned the right to complain.
+Gladly, {0}. I walk very well beside people once we've agreed which side looks better.
+I'll come. If we reach a fork, give me time to look as if I expected it.
+Count me in. I'm calling it an expedition so I can justify the extra lunch.
+Tell me the last thing you recognised, {0}. I'll resist the urge to give it a grander name.
+Look for your footprints. If they make a circle, put a stone where the tour starts.
+Then I shall proceed with great resolve and very little jewellery that makes a noise.
+Danger suits the opening of a saga. I'd prefer we get through to the bit with chairs.
+I'll take the road seriously. Can my silhouette be heroic from a little farther below the ridge?
+I'll come, if you'll let me take the left side. That's where my cloak looks best.
+Show me the last thing you recognized. If it was me, we're in worse trouble.
+Dangerous roads deserve heroic names. I'll name this one when I can see the far end.
+
 ~ reply banter
 Retreat, {0}? Never. A strategic withdrawal. They look the same from a distance.
+
+I take the part seriously, {0}. The part is taking your remark surprisingly well.
+My dignity requires that I laugh. Could you look elsewhere while I get it started?
+Credit where it's due, {0}. Could you deliver it a little farther from me?
+I'll put their achievement in the saga. Mine can have the illustration.
+Of course they did better. It's very hard to excel and look this gracious about coming second.
+Yes, I name every camp. You can sleep at Camp Apparently It Doesn't Matter.
+I do rehearse my entrances, {0}. Yours could use a rehearsal if that was your opening line.
+Rubbish? That lore book has held up the short leg of this table for years.
+This tavern has atmosphere, {0}. If you shut the door, most of it stays inside.
+The saga is worth reading. If you're pressed for time, I've folded the corner at my best bit.
+Twice, if the second attempt at fixing the first counts. I can see from your face it does.
+I stopped counting at lunch, {0}. That was a good decision, so I'm counting it.
+Please don't tell them I'm the bright side. They have enough going on.
+I accept the comparison, {0}. Just leave enough room on the pedestal for both of us.
+If that's a compliment, I think it came down the stairs on its backside.
+This hat makes sense from the front. Would you mind coming round to the front?
+I'm dressed for a mural, {0}. The colours will settle once I'm painted.
+The sash is meant to draw the eye. I could do with it letting go of yours.
+Challenge accepted. For the record, is there a ceremonial seat for second place?
+I accept your terms, {0}. I was hoping they'd include a short practice round.
+Put my name down. Spell it very small until we know how I do.
+I take the saga exactly seriously enough, {0}. The preface could stand to lose a page.
+Then they get the ballad. I'd like a small part in it where I take the news well.
+Of course I name every road, {0}. How else will I know which one to blame?
+A good tavern is worth defending. I can do it sitting down, which proves my point.
+Six times, if we're counting today. I had hoped the saga could start after lunch.
+That makes me feel better, {0}, which seems a poor reason to feel better.
+I accept. Let's settle how I congratulate you now, while I can still say it graciously.
 
 ~ reply farewell
 Go well, {0}. Your chapter ends here. A good one, mostly.
 Farewell, {0}. Until the next chapter, when the wolves arrive. Come back, won't you?
 You did well tonight, {0}. I enjoyed our chapters, even if I stumbled over a few lines. Let's keep the saga going, shall we?
+
+Safe travels, {0}. That was a fine fight. I only wish I'd seen more of it with both eyes open.
+Go proudly, {0}. We earned a victory speech, and for once I'll let the victory speak.
+Off you go, {0}. We made that look almost rehearsed, which is more than I can say for my rehearsals.
+Sleep well, {0}. I'll mend my cloak by the fire. The tear was beginning to look like a second collar.
+Goodnight, {0}. I'll go over tomorrow's speech until it sounds like I just thought of it. [if time_of_day night]
+Rest easy, {0}. I'll take first watch and give the night a solemn warning about keeping quiet. [if time_of_day night]
+Leave the fire to me, {0}. I'll bank it and see whether a hero can make toast on what's left.
+Of course, {0}. I'd give you the formal farewell, but you look like you actually need to go.
+I'll wave when you turn the corner. If you look back now, I'm just standing oddly.
+You can go, {0}. I had a closing speech, but the short version is I'll miss you.
+Tomorrow it is. I'll save you a seat and resist giving it a title. [cooldown 30m]
+I'll pretend to be surprised when you arrive, {0}. I've already started practicing.
+Good. I was about to do the two-person scene with a stump.
+That was a fine fight, {0}. Good night. If I tell it tomorrow, remind me whose shot actually landed. [if recent kill]
+I'll see you tomorrow, {0}. I'll try to leave you something more exciting than a share of the washing up.
 
 ~ opener life
 Couldn't sleep again. Lay awake planning the next chapter. It has a dance in it.
@@ -61,49 +244,136 @@ Up at five to farm before work. That's why I yawn in boss fights.
 Once I copied contracts all day. Now I pen sagas of valour and lore.
 My mount's cough worries me. It sounds like a chapter title for a sad ending.
 
+My mount coughed during my vow this morning. I paused, so now it sounds like we both swore it.
+The letter from home is under my cup. I've managed to give it a very official ring.
+I used to copy contracts. I still leave room for a witness when I write a shopping list.
+
 ~ opener fun
 A decree: tonight the camp is a kingdom, and everyone gets a title. Mine is King.
+
+I like buttering bread right to the edges. There ought to be one deed I can finish properly.
+My favorite part of polishing a buckle is watching my expression grow less heroic.
+Give me a good puddle and I'll test my entrance in the reflection when nobody's looking.
+I like the first crack in a fresh loaf. For that sound alone, I'd pardon a thief.
+Sometimes I read the villain's part aloud. It's a relief to sit badly on purpose.
 
 ~ opener dungeons
 Down below, I always go in first. Bravely. And come out first. Strategerically.
 Every dungeon has its hero and its moment of retreat. Let us find both today.
 
+I lower my voice in dungeons. The echo tends to make my promises sound binding.
+A dungeon entrance calls for a steady gaze. I give the ceiling most of mine.
+
 ~ ding
 Level {level}. A new chapter! I've already written the title.
 The next chapter begins. I dub it The Dawn of Resolve.
 
+A level up! I always pictured trumpets. That was my knee.
+There it is. I feel wiser already, although I could have used that one fight sooner.
+I gained a level and immediately checked whether anyone saw. The humility comes later, apparently.
+
 ~ grats
 Grats, {0}! Kneel. No, really, kneel. I want to do this properly.
 Grats, {0}! From this day forward, you shall be known as the Valorous Defender!
+
+A new level, {0}! Take a bow. I'll applaud for the whole hall if I have to.
+I was saving the good toast for my own level, {0}. You've caught me with the cup in hand.
+That's another level earned, {0}. I'll put your name above mine on the bill. Just this once.
+A new level, {0}! Let me look impressed before I start looking worried you'll pass me.
 
 ~ own_death
 Dead. My hero would want you to know it was very brave.
 Dead. My hero would say it was a noble sacrifice... though it was just a misstep.
 The saga needed a sad bit. This was it.
 
+I had a speech ready for the fatal blow. I got as far as taking a breath.
+Would somebody turn me over? I meant to die looking at the sky.
+If you're staging my death, cast someone with a better grip on the bow.
+I've fallen in the service of glory. Can glory come round and get this stone out of my ribs?
+
 ~ other_death
 {0} has fallen! Don't worry, this is the middle of the saga, not the end.
 A hero falls, only to rise again with glory. Make your resurrection dramatic, {0}.
+
+{0}, I had a fine speech prepared for this. I'd much rather you got up and interrupted it.
+I'll keep your place by the fire, {0}. Anyone who sits there gets the whole story.
+There's a rule against stepping over a fallen hero, {0}. I just made it, and I'm enforcing it.
+When you get back up, {0}, ask me how composed I was. Give me a moment to practice.
 
 ~ drop
 {item}. It goes in the saga first. Then I'll check what it does.
 Found {item}? It needs a name and a legend before I wield it.
 The {item}, surely wielded by a mighty hero of old... Oh. It's just a common trinket.
 
+I uncovered {item} with my own hands. One of them was looking for a sandwich.
+Behold, {item}! I should have waited for everyone to turn around before I said that.
+I'll present {item} to the first person who remembers my full title. I may be carrying it a while.
+Come the feast, I'll auction {item} for the good of the camp. Is it bad form to bid?
+I was expecting a sign that I'm on the right road. {item} could stand to be more specific.
+My oath called for a worthy prize. I'll read it back and see if {item} qualifies.
+Of all the things I could bring back, {item} will take the longest to explain.
+I found {item}. My first thought was glory. My second was whether it'd fit in my pack.
+
 ~ reply dungeon
 A hero goes first, {0}? Very well, lead on. I shall hold the door and await your signal.
+
+I'll come below if we agree the first dry step counts as a camp.
+Count me in, {0}, provided whispers carry the same authority as speeches.
+I'll enter on one condition. If there's a door with a warning, give me time to read the whole thing.
+Take me with you if there's room to draw my bow. I can do without room for the flourish.
+Danger lends a place stature. It could have lent this one a handrail.
+I heard you, {0}. That's why I took my hand off the latch with such dignity.
+Put the warning in the saga before my speech. I'd like the reader to know I had a choice.
+I'll go ahead alone, {0}. Give me time to get beyond the reach of your encouraging remarks.
+A solo part at last. Naturally it's the one where I'm supposed to make no sound.
+Let me borrow the lantern till the bend. I'll make my grand entrance with the shutter closed.
+Afraid? I just like to see what I'm being brave about.
+Give me a candle, {0}. My posture does most of the work and it's wasted in there.
+I can handle the dark. It's that bit of masonry that keeps touching my elbow.
+My character has excellent night vision. I gave him that when I could still see the page.
+I'll remember the way out. It's a small part, but I intend to play it beautifully.
+Even the echo sounds unfriendly. I'll give my speech outside, where it can't interrupt.
+I'll scout alone. If I find a second passage, I reserve the right to report the first.
+Does the dark frighten me? Only the part beyond the torch. Unfortunately, it moves with me.
 
 ~ reply rvr
 The saga shall record this day, {0}. Who will be the scribe?
 
+I'll come to the frontier, {0}. How far out do people stop introducing themselves?
+Save me a place in the line. I look quite forbidding when someone else sets the pace.
+The frontier deserves a farewell. If we're back by supper, I'll pretend I was addressing the road.
+That keep looked much more vulnerable when it was a square on your map.
+I'd give the walls a proper name, {0}, but I suspect they already have opinions about ownership.
+Close enough to admire the stonework. I was hoping to admire it at a greater distance.
+From here the gate looks small enough for one hero. I understand perspective. Let me enjoy it.
+They picked a poor moment. I was just getting to the part where we look ready.
+I'll stand tall, {0}. Tell me when they're close enough for it to make a difference.
+How famous, {0}? Have people started claiming they lost on purpose?
+I hope they introduce themselves. I'd hate to find out afterward I'd been impressive in front of somebody.
+Let them have their reputation. Mine still fits on a single page, which is handy in the rain.
+Have I heard of them? Possibly. Give me a moment to arrange my face into recognition.
+Take this spare bowstring to the frontier, {0}. I'd give you a vow, but you can't mend a bow with it.
+If they're coming this way, {0}, save your breath. I can look defiant without a speech.
+
 ~ opener xp
 A level is but a number, but a chapter in the saga is forever, marked by deeds, not digits.
+
+Every level I gain raises expectations. I'd like a few levels in managing those.
+I keep getting better at things I used to claim I could already do.
 
 ~ opener gear
 My hero would never wear that, no matter how much it boosts stats. It must look the part.
 
+My breastplate looks magnificent from the front. From the side you can see where I ate lunch.
+I bought a quieter quiver. Now I can hear everything else I'm doing wrong.
+The smith called this blade well balanced. I wish some of that had rubbed off on me.
+
 ~ opener questions
 Does anyone know how to dance, properly? My hero needs to learn it for the next chapter.
+
+Who wants to give the stirring speech? I can nod at the right places with very little notice.
+Would anyone object if our marching order took my good side into account?
+Do we have a signal for trouble? I've been using the same face for trouble and hills.
 
 ~ opener classes
 Every {class} carries a noble saga within, if only they'd speak the old tongue properly.
@@ -111,6 +381,271 @@ Every {class} carries a noble saga within, if only they'd speak the old tongue p
 
 # Midgard: Hunterson, Norseman Hunter, from Mularn. Norse-era speech; gets the history a bit
 # wrong (horned helmets, Odin's eyes).
+I like seeing {class} in the party. It makes my first draft of the plan look wonderfully modest.
+Whenever I ask what {class} does, I get an answer that makes me hold my bow more tightly.
+
+~ reply help
+I'll take the shot, {0}. Give me a nod when you're ready. I've had trouble with dramatic pauses.
+Count me in, {0}, provided we agree on which opponent gets the opening speech.
+Yes, {0}. Point out what's after you. I make a better entrance when I know which way to face. [if in_combat]
+I accept the challenge, {0}. If we need a rallying cry, keep it to something I can say in one breath.
+I can shoot through a gap in a fence, {0}. Climbing the fence is where I lose my dignity.
+Ask me for a title and you'll have one before supper. Ask me to remember it after supper and we'll see.
+I'm good at making a small company feel grand, {0}. I do sometimes forget how far my voice carries.
+There, the knot's tied. I'm all yours, {0}, unless the knot has a second act.
+That buckle can shine on one side, {0}. I'm coming before I start on the other.
+I'll put a full stop on this decree and come, {0}. It was about making people wait.
+I'll tie off this bandage, {0}. There. You have my full attention and one usable thumb.
+
+~ fallback
+Say that again, {0}. I nodded at the start and couldn't find a good place to stop.
+I caught a word in the middle and built a whole speech around it. What did you say?
+Could you repeat that when the fighting lets up? The clangs have all the best lines. [if in_combat]
+My serious face got ahead of my ears. Once more, please.
+I'm going to set those words down gently. Now, what makes a good title for a gatekeeper?
+That sounds like a question for a council. I've got a much shorter question about tavern chairs.
+I'll give that a page to itself, {0}. In the meantime, how should a hero enter an empty room?
+My thoughts have taken a side road. On the subject of roads, should this one have a name?
+One more time, {0}? My hood is excellent at keeping out the wind and most of a sentence.
+Could you give me that line again, {0}? I was busy getting my thoughtful face ready.
+That went right past me, {0}. I've got a title for you, though. Keeper of the Missing Explanation.
+I may need a glossary, {0}. While we wait for one, show me how you'd stand for your portrait.
+You've lost me, {0}. In character, please. I find bad news easier to follow when it arrives on horseback.
+
+~ reply grinding
+Give the first monster a title, {0}. By the tenth you'll be glad you started with something short.
+I'll leave you to it. May the last one have the decency to look surprised.
+Take a breather when you start recognising the monsters by their posture. I once caught myself correcting one.
+Steady progress. I've got the opening speech down to a nod.
+So far I've won every fight and lost the argument with my bowstring about which finger it likes.
+Try giving the next one a motive. I usually go with wanting me off its hill.
+I know the feeling, {0}. Yesterday I made a formal introduction just to hear something new.
+Shall I announce the next contest? I'll try to make the audience sound larger than me.
+Go well, {0}. If you're hunting the same beasts all afternoon, only the first needs a speech.
+Steady work. I'm starting to recognize the beasts by which part of my coat they go for.
+Give the next beast a secret, {0}. Mine looked like it knew who watered the beer.
+
+~ reply question
+Certainly, {0}. I settled this in a tavern debate, and the table next to us eventually gave in.
+The answer is easy to remember. I once got it wrong in front of a full room.
+I'd need to consult an authority. I usually am the authority, which is awkward today.
+That falls outside my character's experience, {0}. Mine too, if we're being thorough.
+I could give you a long answer. It would start well and leave by a side door.
+Naturally, {0}. I can give you the short answer if you'll hear it standing up.
+My oath forbids me to answer. I can give you the wording as soon as I've written it.
+
+~ reply trading
+A fair offer. I had a hard bargaining face ready and everything.
+I'll hear your terms. If you include a cloak, I reserve the right to try the entrance first.
+Deal. I was going to propose a formal exchange of gifts, but you've already got yours out.
+I can sell it, {0}. For another copper I'll tell you why I was reluctant.
+Silver will do. I was going to ask for a favor, but those are murder to make change for.
+Name your price, {0}. Give me a moment to look nobly torn before I take it.
+These boots and I have history, {0}. Most of it happened to my left heel.
+I'll trade if that buckle works. I've been holding my dignity up with one hand all day.
+Let me try yours on. I need to know if I can make an entrance without turning sideways.
+Rare things hold no power over me. Turn it a little so I can see the clasp.
+I have all the gear my part requires, {0}. Who did you say had it before you?
+Keep it wrapped. I was only clearing this patch of table in case you needed somewhere to set it.
+Put your offer where I can see it, {0}. I need to practice looking hard to impress.
+I'll swap cloaks if mine gets a proper farewell. It can be brief. There's a draft.
+
+~ reply grumble
+I'll call that fight a trial of patience. Mine gave out several blows before the end. [if recent kill]
+I've got a speech about perseverance, {0}. Give me a minute to believe it.
+The saga can have that fight when it learns to spell the noise I just made.
+My hero can keep watch through anything. I just caught myself nodding at a fence post.
+Let the silence be part of the scene. I was about to give it a speech.
+That fight had plenty of stakes. I'd have settled for one fewer and a chair.
+Sit a while, {0}. I'll keep watch from down here, where the view is surprisingly good.
+
+~ reply smalltalk
+Morning suits a hero, {0}. There's nobody up yet to see me practice my entrance. [if time_of_day morning]
+Rain gives a speech more weight. Mostly around the shoulders.
+I'd call this wind a herald if it would let me finish a sentence.
+Sun's out. I'll have to move my brooding somewhere people can take it seriously.
+I've been giving that bench a title. It has served longer than most of us.
+Tell me something small, {0}. I promise to leave it the size I found it.
+An inn ought to have a corner where nobody expects a speech. I keep getting the middle.
+Do you ever practice a stern look in a puddle? Mine always comes out concerned.
+
+~ reply agree
+Your judgment is excellent, {0}. I was about to revise my own.
+Well, there goes the speech I prepared to win you over. It had a very good middle.
+I'll remember you said that. It's difficult to look wise when you're the only witness.
+Excellent. I put a pause in the plan for objections, and now I'm standing in it.
+Give the signal when you're ready, {0}. I've practiced looking surprised and decisive.
+I accept your pledge. A nod would have done, but I wanted to say that.
+You agree? I had a whole speech ready. Would you mind looking doubtful for a moment?
+Good. You have the place of honor when we carry it out. That's the bit I left blank.
+
+~ reply quote
+I know that prince's speech, {0}. I'd give him a chair before he gets to the question.
+That ring story again. I'd have made the whole journey with one hand checking my pocket.
+I've heard that speech about the shark. In my version we get a bigger boat before the speech.
+I recognize that bit about the cupboard. I'd have knocked on the back panel and gone home.
+That's the one with the glass shoe. I'd have recognized the person who danced with me. Probably.
+
+~ reply orderfollow
+Lead the way, {0}. If I match your stride, people might think we rehearsed.
+I'll follow close enough to hear you and far enough to preserve the sweep of your cloak.
+Right behind you. I saved a good entrance for this, and now I get to make it at your pace.
+
+~ reply orderstay
+I'll guard this spot. By decree, it's a post now, even if it looks like a puddle.
+Leave it to me. I'll try out my stern face on anyone who asks what I'm guarding.
+
+~ reply ordercome
+Present, {0}. I had a line for my arrival, but the last few steps took the breath for it.
+Made it. I even remembered to stop before I passed you this time.
+You called and I came. If there's a formal part, let me get this pebble out first.
+
+~ reply orderassist
+Your target, {0}. I can share a scene without asking for a speech.
+I'll put an arrow where you're looking. Try to look a little less broadly.
+Understood. I had a grand title for the other one, but I suppose it can wait.
+
+~ reply orderrest
+A rest by order of the leader. That's a far better excuse than the one I had.
+I'll sit, {0}. Give me a moment before you ask me to make it look graceful.
+I accept a pause in the saga. Leave the page open so nobody thinks that's the ending.
+Very well, I'll rest. If my eyes close, you may assume the scene is over.
+
+~ reply orderleave
+I'll take my leave, {0}. I had a longer farewell ready for when it was my idea.
+Out of the group, then. If anyone asks, I'd already turned to admire the view.
+May your road be easy. Mine starts wherever I can stop looking like I'm waiting to be called back.
+
+~ reply orderpull
+I'll draw it over, {0}. I hope it takes the arrow as an invitation to come alone.
+One monster coming. I rehearsed that with a great deal more certainty than I feel now.
+I'll get its attention. If it looks offended, tell it I was told to make an entrance.
+
+~ reply orderno
+Please strike that order from the record. I sat up straighter before I understood it.
+I'll have to pass. I make enough trouble carrying out my own ideas.
+I owe you a plain answer, so no. It took me three drafts to get it that short.
+With respect, {0}, I must decline. That's the shortest speech I've ever given.
+
+~ reply orderbusy
+Hold that order, {0}. I'm in the middle of a very physical objection. [if in_combat]
+One moment. I'd raise a finger to ask for it, but this bow wants the whole hand. [if in_combat]
+The beast has the floor, {0}. I'll take your order when it stops biting. [if in_combat]
+
+~ reply ordernot
+I'll take that as a suggestion, {0}. The difference is I get to finish hearing it.
+Our leader gives the orders. I know because I made quite a ceremony of agreeing to that.
+You have the tone for it. I'll look suitably impressed while I wait for our leader.
+
+~ reply ordernotarget
+Point out the foe, {0}. I can only look fiercely in so many directions.
+Give me a target before I promise aid to whichever bush you're facing.
+Point out the villain, {0}. I've drawn my bow and I'd rather stop posing.
+
+~ reply orderfull
+I'm at full health and power. I can sit down ceremonially if that helps.
+Every wound is closed, every reserve restored. You'll have to invent a reason to give me a break.
+
+~ reply orderaway
+Consider it done, {0}. I made a point of looking unhappy the entire time. [if mood cool]
+I did as you asked. My objection is in the margin, where there's more room.
+Duty prevailed. I was rather hoping it would take my side for once.
+I'll do it, {0}. Any smiling you need done is a separate order.
+
+~ reply orderpullwhat
+Which one am I drawing out? I'd like to make eye contact with the correct mistake.
+Choose our quarry, {0}. So far I've only managed to provoke the silence.
+My opening shot awaits a target. I can keep this pose for another breath, perhaps two.
+
+~ reply orderpulleasy
+We're calling this a hunt, {0}? I can still put the big letters on the page.
+That grey one? I had a speech ready, but I may just clear my throat.
+I'll draw that little thing over. If it brings its mother, we may have a chapter.
+
+~ reply jokeask
+I asked for a sword fit for a king. The smith wanted proof of income.
+Why did I give my shield a title? It had already inherited most of the dents.
+I promised to defend the inn with my life. The innkeeper asked for a deposit instead.
+
+~ reply jokeguess
+That fits better than my answer, {0}. I'd like a moment to resent it.
+I had a second clue prepared. Could you look puzzled long enough for me to use it?
+You're close enough that I'd give you the prize, if I'd thought to bring one.
+I'd accept that in open court. In private I'd look up whether it's even possible.
+
+~ reply jokelaugh
+You got me, {0}. I was halfway through a disapproving breath.
+That's going in the saga. I'll give you credit if anyone asks twice. [once]
+Oh, I laughed hard enough to spoil the entrance I'd been practicing.
+Well struck. I think my dignity just made that little noise again.
+Ha! I had a very dignified sip in my mouth, {0}. I hope you're pleased.
+
+~ reply groan
+Ugh. I could feel the punchline coming and still hoped it would go around me.
+My groan is part of the official record, {0}. The joke may appeal.
+Even my bowstring sounds less strained than that ending.
+I need a quiet moment to forgive the setup for bringing us here. [cooldown 30m]
+
+~ reply jokeback
+All right, mine. I challenged a tailor to a duel. The tailor took my measure.
+Why did I give the innkeeper a title? I thought Your Grace might extend me some credit.
+Know why I wear a cape, {0}? The back of my shirt has a worse story.
+
+~ reply jokequit
+I'm leaving, {0}. If that joke has a second ending, kindly tell it to my footprints.
+By my own decree, I am excused from whatever you were about to say next.
+Take my seat. It's had more practice keeping a straight face.
+
+~ reply jokereturn
+I timed that entrance precisely. The first seven steps back were rehearsal.
+The departure was deliberate, {0}. Even the part where I went the wrong way.
+I came back on cue. I gave the cue myself, very quietly, when nobody followed.
+
+~ reply laugh
+Ha! There goes my solemn expression.
+I laughed, {0}. Strike it from the record.
+That snort belongs to my character.
+Ha! My noble composure lasted half a breath.
+
+~ opener zones
+I practiced saying {zone} like it held a terrible secret. It comes out like directions.
+If {zone} is where my saga takes a turn, I'd like there to be a sign.
+I came to {zone} to make a name for myself. So far I've had to introduce myself.
+
+~ opener trading
+The merchant said it was rare. I asked to see the other one and flustered us both.
+I've learned to haggle in character. I still surrender in my own voice.
+I'm selling a shield with a fine story. The dent tells it better than I do.
+
+~ opener rvr
+On the frontier, I like to make my intentions clear. Preferably from behind a stone wall.
+I practiced a speech for the siege. Whoever built that gate had a shorter speech in mind.
+I rehearsed my frontier speech facing the wind. It was stirring from about a foot away.
+
+~ opener gripes
+I wish tavern benches slid back quietly. Every time I stand, people expect a speech.
+Rain in my collar would bother me less if it knew when the scene was over.
+I keep asking for silence before a vow. That's when everyone remembers they have buckles.
+
+~ cheeky_reply banter [if tone_down off]
+Careful, {0}. The way you said that, I'd have to close the tavern shutters.
+I heard the innocent version first, which is a small victory for my upbringing.
+That sounded quite proper until you looked to see if I'd noticed.
+I'll raise one eyebrow, {0}. The other has sworn to give you the benefit of the doubt.
+In my official account, you paused for breath in a much safer place.
+
+~ cheeky_reply greeting [if tone_down off]
+What a welcome, {0}. I'd bow, but you'd only make something of it.
+Good evening. I see the moon has been giving you ideas above its station. [if time_of_day evening]
+Come in, {0}. I can offer you a seat and a very convincing blush.
+
+~ cheeky_reply grouping [if tone_down off]
+There's room in the group, {0}. The invitation comes without candlelight.
+I'll take the left flank. You can tell me how terribly you missed me afterward.
+Count me in. With this many witnesses, you can call it whatever you like. [if group_size >= 4]
+Save that tone for the villain, {0}. I'd like to see whether they lose their place too.
+Of course I'll join. I practiced a speech about being hard to persuade, but it's very long.
+
 === midgard
 ~ ambient
 Mularn, a town of wolves and clerks. I was a clerk. Now I hunt wolves, they're less aggressive than the paperwork

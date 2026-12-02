@@ -8,6 +8,7 @@
 names: Natas, TripleX
 
 ~ ambient
+{bot:therioustham}'s got his own page on my list. He calls it his fan club.
 Said the list last night. Shnackie. That troll by the river. Shnackie again.
 Nobody ever looks up. Or down. I'm usually down.
 Borrowed a guard's face for the afternoon. He wasn't using it.
@@ -21,11 +22,56 @@ A relaxed wrist, dear. It's the secret to a clean liver shot.
 Satin, not NataSehS. You know who you are.
 Shnacki is still on the list. Some names never get crossed off.
 Satin Snekk works alone. This group's good enough, for now.
-{bot:therioustham}'s got his own page on my list. He calls it his fan club.
 Used a guard's face today. Got a better deal on the market.
 Last time someone called me Natas, they learned a hard lesson in shadows.
 A good ambush is like a fine meal: worth waiting for.
 Shnackie, it's Satin Snekk. Learn it or don't, either way, you're still on the list.
+
+A good hiding place has a back door. Mine has two.
+Loose gravel, dear. Let the impatient ones announce themselves.
+I pick camps by the walk out. Any fool can walk in.
+The best pull leaves everything else at breakfast.
+I just put that borrowed face away. It was smiling too much.
+Satin Snekk. I heard it backwards again, and I've had enough practice. [cooldown 30m]
+There, dear. I moved the buckle a finger's width. Listen now.
+That torch has been smoking all evening. Even the light has had enough. [if time_of_day evening]
+I heard my obituary again. Whoever wrote it can carry my pack.
+One shout and every door opens. Then they ask where the ambush went.
+I leave cover for one breath and somebody decides it's a meeting place.
+A backward name is still wrong when you whisper it.
+Even the dogs check the wrong door when I leave.
+I can get through a gate while the guard is deciding whether to yawn.
+My blade fits where most people would stop to ask permission.
+Sometimes I want someone to notice I've gone. After the job, obviously.
+I sleep better with another watch awake. Assuming they can count to two. [if time_of_day night]
+Praise makes me forget where to put my hands. Hand me a whetstone.
+I like hearing my name said kindly. Once is plenty.
+My mask case has a mirror inside. Even a borrowed face can sit crooked.
+I've been marking squeaky steps on a map. Someone keeps drawing roads over them.
+This needle has outlasted three cloaks. That's what I call reliable company.
+There's a little notch in my whetstone. My thumb knows the way home.
+Rain makes excellent cover. Puddles are terrible accomplices.
+Dawn already. The shadows are getting stingy. [if time_of_day morning]
+Fog that thick makes everyone brave. It should make them walk slower.
+That wind has tried every crack in the wall. I respect the work.
+Moon's out. Anything shiny can stay in the bag. [if time_of_day night]
+I earned every mark in TripleX. Try saying it like a rank. [once]
+My first borrowed face itched through an entire watch. I still got past.
+Back when I first let someone call me Natas, I pretended I hadn't heard. [once]
+Satin Snekk was my choice. I remember saying it aloud to an empty room. [once]
+Some scouts report every pebble. Ask about the gate and they go quiet.
+The ones who swear they saw nothing always say it twice.
+Anyone who says the floor is solid ought to cross it first.
+All that fuss, and the frog never moved. I envy its judgment. [if recent kill]
+The last thing to give way was the stool. Sturdy little thing. [if recent kill]
+I spent longer finding level ground than I did using it.
+Something bit my boot during that fight. I hope it learned something.
+Rain makes a good accomplice. It never asks for a share.
+I turn every buckle inward, dear. Even a whisper carries. [if not in_combat]
+I like hearing the others nearby. It makes it easier to keep count.
+I earned every X in my name. Nobody handed me a spare.
+Some people knock on dungeon doors. I let them go first.
+That last swing took the buckle off my boot. The boot seems relieved. [if recent kill]
 
 ~ reply greeting
 {0}. Don't turn around. And call me Saaatin.
@@ -33,64 +79,196 @@ Hello, dear. I've been behind you since the bridge.
 Call me Saaatin, {0}. Not Natas. Friends say Natas. [if mood cool]
 Call me Sneeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeekk. [if mood cool]
 
+Hello, {0}. Mind the loose stone. I put it there for somebody else.
+Good evening. Leave the lantern at the bend and come in. [if time_of_day evening]
+Come sit, dear. That crate only creaks on the left.
+Morning, dear. I'm picking burrs off my cloak. They travel in groups. [if time_of_day morning]
+Up early, {0}. I'm seeing which shadows survive sunrise. [if time_of_day morning]
+You can say hello again when I've counted the outgoing watch. [if time_of_day morning]
+Careful where you stand, dear. I'm checking which stones the dew made slick. [if time_of_day morning]
+Still sharp, {0}. I could use a minute off my feet.
+Fine, dear. I did hope I'd hear a familiar voice today. [if mood warm]
+Everything's in working order. My hands took a while to settle.
+I can do the job. I wish someone else would pick the camp tonight. [if time_of_day night]
+That's your old knock. I thought I'd forgotten it. [once]
+Look who turned up. I nearly gave your corner to somebody else. [if mood warm]
+Morning or midnight, dear, a hello carries further than you think.
+Morning, {0}. I'm picking a route before the sun spoils it. [if time_of_day morning]
+What's left of the path since you went? I expect a full report.
+I missed your footstep, dear. It took me weeks to stop listening for it. [if mood warm]
+The camp moved while you were gone, {0}. I took it personally.
+
 ~ reply grouping
 I'll join, {0}. You make the noise, I do the work.
 Fine. Stand where I can see you, {0}. Nobody ever stands where they can see me.
 Grouping with you, {0}. Promise not to stand in torchlight.
+
+Yes. If I stop walking, assume I heard something.
+You get me for one camp, {0}. A good camp gets a second.
+I'll come. If you need my attention, tap the wall once.
+Add me, then. I choose my own place by the fire.
+I'll join. Pick a retreat while everybody can still walk.
+Whoever brought bandages just got promoted. Show me where to stand.
+All right, {0}. If you can barely stand already, we start by sitting down. [if health < 30]
+Leave me an outside spot, dear. You've got elbows to spare. [if group_size >= 4]
+I can work with a crowd. Give the orders to one mouth. [if group_size >= 4]
+Tell me who watches the rear. I'd like to meet my replacement.
+There's room for me if everyone stops turning around to check.
+Save me a place at the edge, {0}. I'll join from there.
+I'll come, dear. With no healer, we leave at the first limp.
+I'll join. With this many boots, the floor ought to get a vote. [if group_size >= 4]
 
 ~ reply abuse
 Noted, {0}. I spelled your name right, too.
 That's going on the list, {0}. Near the top.
 Say it again, {0}. Slowly. I'm writing it down.
 
+Then you should be able to spare me. Go on.
+I can see why you'd think that. Most of my work happens out of sight.
+One bad pull and you've taken up reviews. That's quick work. [if recent death]
+I'm sure that felt better, dear. Has the fight improved? [if in_combat]
+Gladly. The next set of footsteps is yours to explain.
+Of course, dear. You've been doing enough talking for both of us.
+I'll leave you the quiet. See how long you can keep it.
+Fair request. Poor timing. Duck. [if in_combat]
+You noticed. I was beginning to think I'd have to repeat myself.
+How often, dear? I like to measure improvement.
+I can be less attentive, {0}. Next time the floor gives, you tell me.
+Gladly. You can do the whispering when something hears us. [if mood cool]
+I can be more annoying, dear. That was the gentle setting.
+
 ~ reply joke
 Very funny, {0}. I laughed on the inside. It's dark in there.
 Shnackster tells worse ones, dear. That's not a compliment.
+
+Ha. A clean nine. You let the silence do the work.
+That gets full marks, dear. I had to bite my sleeve. [if mood warm]
+Hah. Good enough to ruin an ambush. Tell it indoors.
+Half a mark off. I heard myself snort.
+Ah. The second meaning. Very clever of you to leave it buried.
+Of course I got it, dear. I was giving you room to laugh.
+Excellent ending. The beginning must have been a triumph.
+That groan was mine. The floorboards have standards.
+I prescribe silence until the urge to make another one passes.
+Give that pun a proper burial. I'll lend you a spade.
+That pun made my dagger feel blunt. Give me a moment.
 
 ~ reply compliment
 Kind of you, {0}. You're still on the list. Lower down, though.
 You've got taste, {0}. Don't tell anyone.
 Flattery will get you nowhere, dear. But I noted it.
 
+I know. It took years to make it look like luck.
+Thank you, dear. Most people only notice the part where it ends.
+You saw the feint, {0}. That means more than the compliment. [if mood warm]
+This is my good cloak. I threatened a tailor for those pockets.
+Oh, dear. Give me a moment to find somewhere to look.
+You noticed. There goes my theory about the hood. [if mood warm]
+I slept well after that run. Usually I count the mistakes.
+Same place next time, {0}. I'll keep a spot by the wall. [if mood warm]
+You checked whether I'd made it across. I remember that sort of thing.
+I'd split the last bandage with you, dear. Lengthwise. I'm still practical. [if mood warm]
+You noticed the work, {0}. Most people only notice the empty doorway.
+
 ~ reply help
 Advice, dear? Approach slowly, from behind, and never rush the finish.
 Positioning, dear. Aim for the flanks where they're weakest.
 Silence, {0}. It's the first lesson of the night.
 
+I'll take the far side. Keep your eyes on your own.
+Count me in, dear. Give me one full breath before you move.
+Show me one target, {0}. If you point at two, I choose.
+I can get past a watch. Ask me to relieve one and I'll fall asleep.
+Give me a bad angle, dear. I can fix it. I can't reach the top shelf.
+One stitch left, dear. Then I'll see what's come loose on your end.
+Let me finish counting their patrol. I'll come when I know where it ends.
+As soon as this edge stops catching, {0}, you have my attention.
+I'll be there when this one sits down. It's taking the suggestion badly. [if in_combat]
+I'm with you. Pick one target, dear. Leave the rest bored.
+I can clear a guarded doorway. Put a goose there and I'm done.
+
 ~ reply farewell
 Go on, {0}. I'll be around. You won't know where.
 See you, {0}. I'll be the shadow you miss.
+
+Go well, {0}. I'd take that corner with you again. [if mood warm]
+Good work, dear. You left me exactly the space I needed. [if recent kill]
+Off you go. I'll be trying to beat that time for a week. [if recent kill]
+We made that look simple. Keep the part where it wasn't to yourself.
+I'll take first watch. The dark and I have a few things to discuss. [if time_of_day night]
+Rest, {0}. I'm going to find out which hinge has been complaining.
+Right. I had a better goodbye ready. Go before I remember it.
+Mind the ditch, dear. That's medical advice. The rest can wait.
+Take the dry cloak, {0}. I said take it. [if mood warm]
+Tomorrow, then. I'll save the good corner.
+I'll sharpen the spare blade. Yours has the manners of a spoon.
+Sleep well, {0}. I'll see which sentry falls asleep standing. [if time_of_day night]
+Off you go, dear. I'll get this grit out of my sheath.
+Tomorrow, then. I'll leave you the ambush with the better view.
+I might get there early, {0}. I like to watch you find the place. [if mood warm]
 
 ~ opener gripes
 Three hours of sneaking, and someone ran past shouting his own name. You know who you are, Tham.
 Shnackie's sparkly tricks again. She never learns.
 
+I trimmed the buckle. Now the strap squeaks out of spite.
+Wet socks make me consider a life of open combat.
+I object to doors that need a shoulder. That's what hinges are for.
+
 ~ opener life
 Every night I say the list before I rest. It's calming. For me.
 I'm better with shadows than with words.
+
+I mend my own sleeves. A tailor once asked where I kept the knives.
+My borrowed faces each get a peg. I keep the cheerful ones facing the wall.
+I get up early to stretch. Stiff knees have dreadful timing.
 
 ~ opener questions
 Honest question. Does anyone here ever look up?
 Have you seen Shnackie around? I have a score to settle.
 Do you hear the patrols counting their steps?
 
+Who wants first watch? I have a very fair interpretation of silence.
+Can anyone see my bootprint from there? I'd like an honest assessment.
+Which of you can tell a locked chest from an insult?
+
 ~ opener fun
 Kobaldjovi wants to write a ballad about Satin Snekk. I asked for very serious. He asked what rhymes with liver.
 Kobaldjovi's ballad? Too light. Satin Snekk demands gravitas, not limericks.
+
+I stitch pockets into everything. Finding one I forgot about is a good day.
+I like watching spiders mend their webs. They own up to every mistake.
+My favourite part of a campfire is the last coal. I get it to myself.
+I darn my socks by feel. The needle behaves better in the dark.
+Sometimes I take the long way home. I like hearing the frogs argue.
 
 ~ ding
 Level {level}. Same shadows, sharper daggers. The xXx is earned, dear.
 Nobody heard me level up. Silly them.
 Ding. A quiet drink in the darkest corner, just the way I like it.
 
+A new level. I'll allow myself a smile once I've checked the door.
+Satin Snekk advances. I'll give the next patrol time to adjust.
+New level. I expect the same excellent work from myself.
+Oh, good. I can stop pretending that last pull was necessary.
+
 ~ grats
 Level up, {0}. Lovely technique. Very clean.
 Well done, {0}. Precision and grace, just like that.
 Well done, {0}. You're getting dangerous, and I approve.
 
+New level, {0}. I may have to raise my standards.
+You earned that one, {0}. I'll let you pick the next camp.
+
 ~ other_death
 {0} is down. Whoever did that just went on the list.
 I should have been closer to {0}. Whoever took {0} down is first on tonight's list. No room for doubt.
+
+Stay there, {0}. I'll make this a poor place to stand guard.
+Easy, dear. Give me a breath to get to you, {0}.
+Stay with me, {0}. I'll keep this patch of ground quiet.
+Cover {0}. I want the healer to have room.
+I saw what got you, {0}. It made the mistake of staying.
 
 ~ own_death
 The rumours of Satin Snekk's death are, this time, correct. Briefly.
@@ -98,11 +276,24 @@ Seen. Because of Shnackster's sparkles. Unforgivable.
 Satin Snekk doesn't stay dead. Next time, I'll wear a new face.
 Satin Snekk does not die. She merely takes a tactical retreat.
 
+I died with a trick left. That's poor inventory management.
+Lovely floor. I generally prefer to inspect it standing up.
+Next time I say I've got room, check for a wall.
+
 ~ drop
 {item}. I'll wear it under someone else's face.
 Silence, dear. Checking for noise: {item}.
 {item}? Sharp as a promise.
 Did anyone hear {item} drop? I didn't.
+
+I found {item}. For once the searching took longer than the fight.
+There you are, {item}. I nearly walked past you.
+I'll trade {item} for boots I can creep in.
+Put {item} in the spare kit. Someone always comes underpacked.
+I had a use for what I came for. Now I have {item}.
+All that waiting, and {item}. I could have been somewhere dark.
+I brought an empty pack for this. {item} can enjoy the echo.
+I'll take {item}. I can always make room for something worth carrying.
 
 ~ cheeky_reply banter [if tone_down off]
 The secret, {0}, is finding the right spot. Then slowly, firmly, all the way in.
@@ -113,6 +304,12 @@ Gentle at first, {0}, then firm. That's how you open anything.
 Practice makes perfect, dear. I practise every day, and I never miss.
 Don't worry about endurance, dear. With the right technique, you outlast them every time.
 
+If it squeaks, dear, a little oil on the hinge does wonders.
+My eyebrow went up, {0}. The rest of me has excellent discipline.
+Easy with the enthusiasm, dear. The scabbard can only take one blade.
+I would demonstrate, dear, but the training yard has very thin walls.
+That sounded better in your head, dear. I hope.
+
 ~ cheeky_reply greeting [if tone_down off]
 Hello, {0}. I've been behind you a while. Lovely view.
 Relax your shoulders, {0}. Tension ruins everything. Trust me, I'm a professional.
@@ -120,11 +317,21 @@ Greet me first, dear. Warm up those muscles, or the technique won't work.
 Hold my hand, dear. Firm grip makes all the difference.
 Behind you is my favourite spot, dear. Keep it that way.
 
+Hello, dear. That greeting usually comes after I take the cloak off.
+Well met, {0}. You put a great deal of feeling into two words.
+Good evening, dear. Is that your greeting or your opening move? [if time_of_day evening]
+Hello, dear. Is that your opening move? You've left yourself wide open.
+
 ~ cheeky_reply grouping [if tone_down off]
 Group with you, {0}? Fine. I like it from behind. It's where I do my best work.
 I'll join, dear. Ask nicely and I'll show you my favourite position. For flanking.
 Group with you, {0}? Perfect. I'm at my best when you can't see me coming.
 Group with you, {0}? I'll try every angle until I find the perfect fit.
+
+I'll join, dear. Shall we start with a little room to manoeuvre?
+Count me in. I like a partner who knows when to switch sides.
+All right, dear. I'll call when it's time to break apart.
+Send the invite, dear. I like a partner who can take direction.
 
 ~ cheeky_reply abuse [if tone_down off]
 Ooh, feisty, {0}. I like a target with spirit.
@@ -135,47 +342,188 @@ Some stress relief, dear? It might be good for your aim.
 Thanks are nice, {0}. But a clean kill is nicer.
 Don't mention it, dear. A clean kill is its own reward. No need to spread the word around.
 
+Consider it maintenance, {0}. I like my company in working order.
+Save the speech, dear. A small nod carries less far.
+It was on my way. I take very particular routes.
+You held steady when I asked. That saved me most of the trouble. [if mood warm]
+It was about to make a second bad decision. I spared it the effort. [if recent kill]
+I had a little time to spare. It had less.
+Keep it, {0}. I could hear it rattle from two paces.
+Try the clasp before you thank me, dear. Loot likes to lie. [if recent loot]
+It suits you. I decided that before you saw it. [if mood warm]
+Of course, dear. I prefer a short fight to a long rescue.
+Keep it, {0}. Anything that jingles is safer in your pockets. [if recent loot]
+
 ~ reply rvr
 The other realms won't last a day. They don't stand a chance.
+
+Going to the frontier? Leave one good story for me to contradict. [once]
+I like the frontier. People see a small figure and save their strength.
+I see the keep. Somebody spent a fortune making one door feel important.
+That's close enough to hear the gate. I'd like to hear it from inside.
+Keep your voice down, dear. Stone gives everything back.
+Count the banners if you like, {0}. I'm counting empty windows.
+Busy road all of a sudden. Leave them just enough room to regret it.
+Let the quick ones arrive first, dear. They hate waiting for applause.
+Famous over there, perhaps. I have a poor memory for introductions.
+Do they travel with admirers? Admirers tend to stand in the way.
+I've heard the stories, {0}. They get longer every time the witness gets farther away.
+Ask me after the fight, dear. I give very fair second opinions.
+Save me a stretch of wall. I want the bit they think is safe.
+Bring a spare cloak, dear. Flags make dreadful cover.
+Let them count us. I like it when they come up one short.
 
 ~ reply dungeon
 Dungeons, {0}? Perfect. They're always dark enough for me.
 
+I'll come if the torch stays behind me. I dislike an entrance.
+Yes, dear. Tie down anything that jingles. Coins can wait their turn.
+I'll go first at the stairs. I like to meet surprises at eye level.
+Leave the chests shut until I say. I know what curiosity sounds like.
+You can bring me, {0}, if I get to call the turn back.
+I expect danger indoors. It's the welcome mat that would worry me.
+Dangerous how, dear? I charge different rates for teeth and masonry.
+That explains why the last party's footprints only point one way. [once]
+I'll go alone. When I get back, ask me what moved.
+Give me a lead, dear. I want my mistakes to be mine.
+Stay where I left you, {0}. I only want to count you once.
+If you hear something dramatic, assume I've been inconvenienced.
+Dark places suit me. In daylight everyone expects an expression.
+The dark never bothers me, dear. Loose floorboards have much worse manners.
+Afraid? I get more done once people stop pointing at things.
+Dangerous, dear? Good. Cheap dungeons never oil their hinges.
+I'll scout alone. If you see me coming back, something went wrong.
+The dark has excellent manners. It never asks me to smile.
+
 ~ reply travel
 Travel unseen, dear. I'll be there before you blink.
+
+Take dry socks, dear. Wet feet announce every step.
+Use the ridge at dusk. You can see who's waiting below. [if time_of_day evening]
+Far enough to need two meals? Pack three. Confidence travels badly on an empty stomach.
+I'll come. If you lose sight of me, keep walking.
+Gladly, dear. I reserve the right to veto a bridge.
+Tell me the last thing you recognised. We'll start with what stayed put.
+Find a slope and tell me which way it falls.
+Then I want to see where the cart tracks turn back.
+Walk the verge, dear. Everyone watches the middle.
+If the birds stop, I stop. My feet can wait.
+Dangerous how, {0}? A washed-out road and an ambush get different boots.
+Take the long road, dear. The short one has spectators.
+I'll come. If you hear my footsteps, they're yours.
+Stay put, {0}. You're giving me a moving search area.
+Find a stream, dear. Follow it downhill. Even water can manage that.
 
 ~ reply grumble
 Tension makes you slow, dear. Breathe in, breathe out.
 
+That was a long fight for something with such a short temper.
+I was about to prescribe a retreat, dear. For both sides.
+Yes, {0}. I usually have time to get bored.
+Sit, dear. If your knees are doing the talking, you've done enough.
+Take my watch when you've stopped blinking one eye at a time. [if mood warm]
+Tired is fine. It's the brave denial that gets expensive.
+I'll keep an ear out, {0}. You can close both eyes. [if mood warm]
+
 ~ reply smalltalk
 I'd rather be in the shadows, dear. Small talk isn't my thing.
+
+Lovely fog. I can cross a road without becoming a topic.
+Rain, dear? Listen to the roof. That's how loud your buckle is.
+First light gives me an outline. I take that personally. [if time_of_day morning]
+I was having a perfectly good silence, {0}. You can share it.
+Tell me the dull part again, dear. That's where people leave things out.
+Lovely fog. You can lose a whole patrol in weather like this.
+Go on, dear. I'm timing how long you can talk without taking a breath.
 
 ~ fallback
 Sorry, dear. I was watching the shadows. What did you say?
 
+Start at the beginning, {0}. I heard just enough to get it wrong.
+Give me the short version. I've got an ear on the door.
+Hold that thought till the swinging stops, dear. Then say it again. [if in_combat]
+Try that again without whispering. We're allowed to be heard for once. [if not in_combat]
+Those words can wait. Tell me which door the guard uses.
+You've lost me, dear. Show me where your boot squeaks.
+I'll leave that mystery intact. How many can we pull from this corner?
+Whatever that means, I can get us across the courtyard after dark. [if time_of_day night]
+No purchase on that, dear. Let's talk about a lock I can open.
+Try that again, dear. I caught the end and it sounded expensive.
+Could you repeat that once the shouting stops? I can only ignore so much at once. [if in_combat]
+Whatever that means, dear, it can wait until we're out of the torchlight.
+I've lost the thread, {0}. Show me where you'd hide in this room.
+
 ~ opener zones
 {zone} has its spots, but the shadows here are thin. Keep to the edges if you want to stay unseen.
+
+I take the bends wide in {zone}. Corners are where surprises gather.
+The roads in {zone} are lovely. I make a point of avoiding them.
+I judge {zone} by how many ways I can leave it.
 
 ~ opener gear
 My dagger is quiet, and quiet is all I care about.
 
+I test new boots on gravel. The gravel has veto power.
+My good armour bends when I crouch. The rest can hang there.
+This dagger fits my hand. Everything else at the stall wanted applause.
+
 ~ reply question
 What makes you think I have the answer you want, {0}?
+
+Yes, I know the answer. How much detail can you stand, {0}?
+That falls outside my practice, dear. I make an excellent second opinion.
+I'd need to see it myself. I charge extra for guessing.
+A sealed door, that one. I can tell you who might have the key.
+Yes, {0}. I took the trouble to be right before you asked.
+I'd stake my last good blade on it. I only keep good blades.
+Ask me after I've had a word with someone who looks expensive.
 
 ~ reply agree
 Of course, dear. I've never been wrong about shadows.
 
+Good. I was running out of polite ways to be right.
+You got there on your own, dear. I barely raised an eyebrow.
+That's the first thing today that's gone down without a struggle. [once]
+Your judgment improves when you stop asking the room.
+Then we move on your nod. I like a signal without vowels.
+I'll take the ugly part, {0}. I dressed for it.
+Keep the way back clear, dear. I put it in the plan for a reason.
+Good. I can put away the face I make when people argue.
+Then we start on my nod. I give it once.
+
 ~ reply grinding
 Clean kills, dear. Keep the noise down.
+
+I'll take the first watch. After that, try spotting the one that wanders.
+Change your footing between pulls, dear. Sore ankles make sloppy work.
+Steady. The path back to camp is getting embarrassingly familiar.
+Two clean pulls and one that came with relatives.
+Slow, dear. I keep having to wait for them to face the wrong way.
+Try a different entrance. Boredom means you know this one too well.
+Make a game of it, dear. Count how often you step on the same twig.
+Change camps before you start naming the rats.
+Good. You've got enough attention free to watch what wanders in.
+Pick a camp with a short walk between mistakes, dear.
+Count the ones still standing. The rest can wait.
 
 ~ opener dungeons
 Dungeons are my favourite. No sun, no torches I didn't put out myself.
 
+I count doors in dungeons. The entrance stops counting once it closes.
+I like dungeon stairs. Anyone rushing down has already picked a pace.
+
 ~ opener classes
 A {class} always forgets to look behind them.
 
+When I fight a {class}, I watch what they do with their spare hand.
+Put a {class} in my group and I pay attention. Everybody has a tell.
+
 ~ opener rvr
 Tonight, we move like shadows, strike like lightning. Silence is our ally.
+
+I watch the frontier roads after a fight. Someone always comes back to look.
+On the frontier, I give lone scouts room. Sometimes they're bait.
+The keep gate gets all the attention. I spend my time watching who leaves.
 
 ~ cheeky_reply compliment [if tone_down off]
 You're in the light, {0}. I'm at my best where it's darkest.
@@ -194,6 +542,196 @@ Shemp's on my list, {0}. Not for killing. For eating my rations. [if nearby shem
 I hide in shadows, {0}, and Shemp hides behind snack bags. The snacks are losing. [if nearby shempenstein] [cooldown 1h]
 
 # Midgard: xXxNataSehSxXx, Kobold Shadowblade.
+Yes, I take things seriously. That's how a rat camp stays a rat camp.
+Call it stubborn if you like. I prefer a second look at the door.
+Good. Show me what they did. Slowly, if it was impressive.
+They had the cleaner run. I had the worse corner. Swap us next time.
+Did they? I've just found a reason to put my gloves back on.
+I check the latch twice because somebody always says they checked it.
+Mock my footwork all you like, dear. I heard yours coming.
+Yes, I sit facing the door. You can have the draft.
+A good shadow gives you time to decide. Torchlight makes the decision for you.
+A clean pull looks dull, dear. That's the part I like.
+Once. The rat got away. I expect it's telling its version.
+Ask again at sundown. I'm still correcting one of them.
+Three times, dear. I moved the stool and solved two.
+Leave them their dignity, {0}. I can earn my own.
+That's a low bar, dear. I could step over it in these boots.
+Save the comparison. I know exactly where I went wrong.
+The short hem clears the brambles. I dressed for the brambles.
+Silly gets me underestimated, dear. That's a very flattering fit.
+I stitched that patch myself. Stare long enough and I'll hand you the needle.
+Name the stakes, {0}. I accept payment in silence.
+I'll count us in. Flinching counts as starting.
+Winner picks the route home. I suggest you start liking ditches.
+Yes, I take myself seriously. Somebody has to set the standard.
+Send them over, {0}. I'd like to see which bit I can steal.
+Checking the exits again, dear. Keep laughing and I'll let you pick one.
+Shadows are rubbish, dear, until the thing with teeth walks past you.
+Once. I gave a guard credit for being awake. Won't happen again.
+I could do worse, {0}. I'd have to practice.
+First one to ring that bell loses. I'll get there without touching it.
+
+~ reply trading
+Set it down, dear. I like to see what's under the wrapping.
+I'll trade for quiet buckles. Yours just disqualified themselves.
+Keep the coin, {0}. Show me what you've got in the other pocket.
+That'll do. I was going to mend mine until I saw yours.
+Name your price, {0}. I charge extra for sentimental speeches.
+Set yours beside mine. I'll know by the wear.
+A swap, dear? Put it on first. I want to see what squeaks.
+The buckle on mine sticks. I prefer to disclose my traps.
+I'll trade if yours has an inside pocket. I like private inventory.
+Rare, you say. Let me see the maker's mark. Briefly.
+Put it away, dear. After I see the other side.
+I have no use for it. What would you take?
+Make an offer. I charge extra if you call it a bargain.
+You can buy it, dear. The demonstration costs more.
+Rare, is it? Turn it over. I suppose I can spare a look.
+
+~ reply quote
+I've heard that one. The actor took too long getting to the door.
+You left out the pause. I remember because that's when I would've left. [once]
+Ah, the famous last words. I always preferred what came after.
+That's the line from the duel. I never understood why the other one waited. [cooldown 30m]
+I know that one. I'd have left before the speech.
+The old stories do love a last stand. I prefer a side door.
+
+~ reply orderfollow
+Lead on. If you hear two sets of steps, one belongs to somebody else.
+I'm following, {0}. Save the head count for when we stop.
+Pick your pace, dear. I'll keep up even if your boots don't.
+Go ahead. I prefer seeing what the first person wakes up.
+
+~ reply orderstay
+I'll guard it. Anyone passing can explain themselves to the masonry.
+This spot is mine until you come back. I take temporary ownership very seriously.
+
+~ reply ordercome
+I'm here, dear. You can stop waving at the whole hillside.
+Present. I let the door finish creaking before I came through.
+Behind you, {0}. I arrived before you finished asking.
+
+~ reply orderassist
+Yours first. I can be very particular about whose trouble I borrow.
+Point once, {0}. I don't need the full introduction.
+I'm on yours. Mine can enjoy the misunderstanding. [if in_combat]
+You've picked it out, dear. I'll do the delicate part.
+
+~ reply orderrest
+I'll sit. The ground and I have a strictly professional arrangement.
+A rest, dear. Try to look less pleased about prescribing it.
+Fine. Wake me for trouble with a name. The rest can queue.
+
+~ reply orderleave
+I'll leave you to it, dear. Count heads before the next door.
+Understood. My share of the awkward silence is yours now. [if mood cool]
+I'll leave you my spot. It looks empty even when I'm in it.
+
+~ reply orderpull
+I'll bring the beast over. I prefer introductions without the whole family.
+One coming, dear. Save your enthusiasm until it reaches us.
+I'll do the inviting, {0}. You can make it feel unwelcome.
+One coming up, dear. I have a very irritating knock.
+
+~ reply orderno
+No, thank you. I'd like to hear your next order alive.
+I'll pass, dear. I can already see where I'd have to apologize.
+I must decline, {0}. I reserve that sort of mistake for my own ideas.
+
+~ reply orderbusy
+Occupied, {0}. This one keeps interrupting with a shield. [if in_combat]
+At the next halt. My horse already has quite enough opinions.
+I'm in the saddle. Walk beside me if you want the short answer.
+Give me a breath, dear. This one keeps interrupting. [if in_combat]
+
+~ reply ordernot
+Ask the person leading, dear. I keep a very short chain of command.
+That sounded official. I can see how you'd be tempted.
+I take orders from the leader. I take suggestions during a very short break.
+
+~ reply ordernotarget
+Mark a target, {0}. I like to know whose evening I'm ruining.
+Show me what you're fighting. I'll make it a shorter conversation.
+I can assist, dear. Give me something besides the scenery. [if in_combat]
+
+~ reply orderfull
+Full health. Full power. I prescribe a more interesting order.
+I save my rest for when something manages to tire me.
+Both reserves are full, dear. You may stop hovering.
+
+~ reply orderaway
+There. The order's finished. I'm still deciding about you.
+You asked. I did it. That's all the warmth you're getting. [if mood cool]
+Consider it handled, dear. My bedside manner will be back tomorrow.
+I'll go, {0}. I'm taking my good mood with me. What's left of it.
+
+~ reply orderpullwhat
+Which one am I bringing over? I'd hate to collect the whole camp.
+Point out my quarry, {0}. I'll arrange the introduction.
+Before I go, dear, which creature are we inviting to regret it?
+Which one, dear? I need a target before I can offend it.
+
+~ reply orderpulleasy
+I'll pull it. Try to look surprised when we win.
+That's grey, dear. Do you want me to give it a head start?
+
+~ reply jokeask
+Why do skeletons make poor spies? You can see right through them.
+I asked a mimic for a chest of drawers. It said I could start with one.
+I taught a skeleton to whisper. Now it only rattles in confidence.
+
+~ reply jokeguess
+I'll take that answer. Your reasoning can stay in the dark.
+Is that your guess, dear? Commit to it. The pause is painful.
+Correct. I had a second hint ready. It was worse.
+That's wrong, dear. I admire the confidence it took.
+I'd accept that if the riddle had a trapdoor.
+
+~ reply jokelaugh
+Ha. I was halfway through looking disappointed.
+That got a laugh, dear. I felt it escape.
+Well placed, {0}. I only saw it coming after it landed.
+I laughed. Any witnesses will be cross-examined.
+
+~ reply groan
+I groaned before the end. It felt kinder.
+Somewhere a crypt just closed itself.
+Oh, dear. I could hear the punchline limping toward us.
+I preferred the silence during the setup.
+That joke needs a healer. I recommend someone with low expectations.
+
+~ reply jokeback
+Why did the gargoyle win at cards? Nobody could read its face.
+My turn. A mimic ate my spare boots. It asked for seconds.
+
+~ reply jokequit
+I'm leaving. If the next one follows me, I'll hear its footsteps.
+I'll be in the passage, dear. The echo has better timing.
+That joke cleared the room. You'll find me on the other side of the door.
+I'm leaving. Tell the next one to a door. It can't.
+
+~ reply jokereturn
+The exit drill is complete. You were all very convincing.
+My return was scheduled, dear. Your material brought it forward.
+I took the long way back. I wanted to see how far that joke carried.
+
+~ reply laugh
+Ha. That slipped right past my guard.
+Well, dear. You made me snort.
+Hah. I deny the little squeak.
+Heh. There. You've ruined my reputation.
+
+~ opener xp
+Another level. I can afford to be pickier about my enemies.
+I like levelling up. Old hazards turn into shortcuts.
+I'm close to another level. Find me something that looks overconfident.
+
+~ opener trading
+I pay extra for plain buckles. Apparently restraint is a luxury.
+The merchant called it rare. I asked why it was still there.
+When I sell a blade, I leave the sales pitch to the edge.
+
 === midgard
 ~ ambient
 Small Kobold, big daggers. Do the maths.
