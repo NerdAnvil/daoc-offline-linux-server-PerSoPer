@@ -12,7 +12,8 @@ AI, and remembers who she is between summons.
 ## What it does
 
 - **33 named personality bots**, one of each of 11 types in every realm, each with its own name,
-  class, voice, memory and patience ([the list](docs/THE-NAMED-BOTS.md)).
+  class, voice, memory and patience, and about 600 lines of its own dialogue
+  ([the list](docs/THE-NAMED-BOTS.md)).
 - **Persoper**, a summoned healer companion (`/persoper`) who reacts, takes heal requests and
   remembers who she is; and **Kobaldjovi**, a Kobold Skald who mostly sings.
 - **Personality types** for generated world bots (hardcore, casual, min/maxer, joker, loner,
@@ -21,13 +22,15 @@ AI, and remembers who she is between summons.
   questions, jokes and guild chat, answered in each bot's own voice.
 - **Scenes:** bots chat and bicker with each other in group, nearby and realm chat.
 - **Dialogue in text files** you can edit and reload in game: [how](docs/EDITING-DIALOGUE.md).
-- Everything is plain C# rules and phrase lists inside the server: no AI model, no internet.
+- Everything is plain C# rules and phrase lists inside the server: no AI model, no internet. (The
+  lines themselves were drafted offline with AI help, then checked by tools and played in game.)
 
-**Status:** Alpha 1 plus dialogue pass 1; see the [changelog](CHANGELOG.md) for what each added
+**Status:** Alpha 1 plus dialogue passes 1 and 2; see the [changelog](CHANGELOG.md) for what each added
 and what isn't checked in game yet. How to use it all: [docs/PLAYING.md](docs/PLAYING.md).
 
 **Where it's going** (goals, not built yet):
-- natural conversation, deeper memory of the players they meet, and relationships between bots;
+- bigger conversations between the bots, deeper memory of the players they meet, and
+  relationships between bots;
 - the named bots' bigger behaviours: the Crafter chasing profitable drops, the Homeowner's
   house and trophies, the Herbal Doctor's buff-then-smoke breaks;
 - optional replies from a locally hosted AI model, while the existing game AI keeps handling

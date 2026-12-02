@@ -2,6 +2,22 @@
 
 What each update added, newest first. How to use it all: [docs/PLAYING.md](docs/PLAYING.md).
 
+## Dialogue pass 2 (December 2026)
+
+- **Every named character now has about 600 lines of its own.** The 11 named types went from
+  96-201 lines each to 556-643 (Persoper and Kobaldjovi have about 700). Same voices, far less
+  repeating.
+- **How they were made:** drafted offline with AI help from each character's sheet, then
+  judged for voice and situation, de-duplicated and checked by the dialogue checker, the unit
+  tests and an in-game run. The server itself still runs no AI model.
+- **Fixes:** two bot crashes, a duplicate `&tc` command alias, missing poison rows, and a memory
+  leak in the navmesh queries.
+
+Checked in game: greetings, thanks, help, goodbyes, insults and praise for nine of the 11 named
+types. Shnacksize and Redtornader pass the checker and the unit tests but haven't been played yet.
+Not yet checked in game: the other sections (ambient chatter, openers, drops, deaths, orders), the
+realm-specific lines, and the new lines' effect on repeats over a long session (tests only).
+
 ## /grind with the PerSoPers (November 2026)
 
 - **`/grind` with any bots:** it works in a party you lead with bots of any kind (named bots,
